@@ -47,17 +47,22 @@
 		TypeDescription="Type:SovietBaseDefenseGround"
 		Description="Desc:SovietBaseDefenseGround"
 		HealthBoxHeightOffset="15">
+		
 		<DisplayName
 			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:SovietBaseDefenseGround</DisplayName>
+			
 		<GameDependency>
 			<RequiredObject>SovietPowerPlant</RequiredObject>
 		</GameDependency>
+		
 		<ObjectResourceInfo>
 			<BuildCost Account="=$ACCOUNT_ORE" Amount="800"/>
 		</ObjectResourceInfo>
+		
 		<ArmorSet
 			Armor="SovietBaseDefenseGroundArmor"
 			DamageFX="FactionStructureDamageFX" />
+			
 		<SkirmishAIInformation
 			BaseBuildingLocation="DEFENSE" >
 			<ConstructionBaseSelectionCriteria
@@ -65,6 +70,7 @@
 				PreferredBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 				SortOrder="PREFER_MOST_RECENTLY_ATTACKED" />
 		</SkirmishAIInformation>
+		
 		<Draws>
 			<!-- DRAW GUN -->
 			<ScriptedModelDraw
@@ -97,7 +103,8 @@
 					<Texture
 						Original="SBBuilding_Filler"
 						New="SBBuilding_FP" />
-				</ModelConditionState>					
+				</ModelConditionState>	
+				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING">
@@ -124,6 +131,7 @@
 						end
 					</Script>
 				</AnimationState>
+				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD"
@@ -133,7 +141,8 @@
 						AnimationMode="ONCE_BACKWARDS"
 						AnimationBlendTime="0"
 						AnimationAbsoluteTime="2s"/>
-				</AnimationState>				
+				</AnimationState>		
+				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING">
@@ -153,7 +162,8 @@
 						BoneName="NONE"
 						FXParticleSystemTemplate="Con_Flash"
 						FollowBone="true" />
-				</AnimationState>					
+				</AnimationState>	
+				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FIRING_A">
@@ -205,6 +215,7 @@
 						AnimationName="SBBaseDefenseGround_BATA"
 						AnimationMode="ONCE" />
 				</AnimationState>
+				
 				<AnimationState
 					ParseCondStateType="PARSE_TRANSITION"
 					StateName="TRANS_attentionToBored">
@@ -223,6 +234,7 @@
 					<Model
 						Name="SBBaseDefenseAir_Platform" />
 				</ModelConditionState>		
+				
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Script>
@@ -231,6 +243,7 @@
 						CurDrawableHideSubObjectPermanently("Platform_FX")
 					</Script>
 				</AnimationState>	
+				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL">
 					<Script>
@@ -239,6 +252,7 @@
 						CurDrawableHideSubObjectPermanently("Platform_FX")
 					</Script>
 				</AnimationState>	
+				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"  
 					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER">
@@ -262,6 +276,7 @@
 						FXParticleSystemTemplate="AlliedPowerPlantBuildupSparksSeed"
 						FollowBone="true" />          
 				</AnimationState>
+				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER"
@@ -277,6 +292,7 @@
 						CurDrawableHideSubObjectPermanently("Bib")
 					</Script>
 				</AnimationState>
+				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER SOLD"
@@ -300,27 +316,32 @@
 					<Model
 						Name="" />
 				</ModelConditionState>
+				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD">
 					<Model
 						Name="SSBaseDefenseAdvanced_Scaffold" />
 				</ModelConditionState>
+				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING JUST_BUILT">
 					<Model
 						Name="" />
 				</ModelConditionState>
+				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING">
 					<Model
 						Name="SSBaseDefenseAdvanced_Scaffold" />
 				</ModelConditionState>
+				
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT">
 				</AnimationState>
+				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD"
@@ -330,6 +351,7 @@
 						AnimationMode="ONCE_BACKWARDS"
 						AnimationAbsoluteTime="2s"/>
 				</AnimationState>
+				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING">
@@ -349,6 +371,7 @@
 					<Model
 						Name="SBBaseDefenseGround_FX" />
 				</ModelConditionState>
+				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DAMAGED">
@@ -367,6 +390,7 @@
  						FXParticleSystemTemplate="BuildingDamageSmoke"
 						FollowBone="true"/>
 				</ModelConditionState>
+				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="REALLYDAMAGED">
@@ -518,10 +542,12 @@
 					Index="onDeath"
 					FX="FX_YU_Hotel02_Explode" />
 			</FXListBehavior>
+			
 			<FXListBehavior xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_DieSound">
 				<DieMuxData DeathTypes="ALL" />
 				<Event Index="onDeath" FX="FX_SmallBuildingDieExplosion" />
 			</FXListBehavior>
+			
 			<CreateObjectDie
 				id="ModuleTag_CreateObjectDie"
 				CreationList="SBDefenseGround_Die_OCL">
@@ -529,15 +555,18 @@
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
 			</CreateObjectDie>
+			
 			<DestroyDie
 				id="ModuleTag_Die">
 				<DieMuxData
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
 			</DestroyDie>				
+			
 			<StructureUnpackUpdate
 				id="ModuleTag_StructureUnpackUpdate"
 				UnpackTime="=$SOVIET_BASE_DEFENSE_GROUND_LOCAL_UNPACK_TIME" />
+				
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />
 			<xi:include
