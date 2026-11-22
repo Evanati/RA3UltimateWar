@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Includes>	
+		<Include type="all" source="AUDIO:Allied/Units/AlliedSniperInfantry/AlliedSniperInfantry_Includes.xml"/>
+		
+		<!-- Base Object -->
+		<Include type="instance" source="DATA:BaseObjects/AudioEvents/BaseSoundEffect.AudioEvent.xml"/>
+    </Includes>
+	
+	<AudioEvent
+		id="ALL_AuSniper_VoiceAttack"
+		inheritFrom="BaseSoundEffect"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>AUSniper_VoiAtka</Sound>
+		<Sound>AUSniper_VoiAtkb</Sound>
+		<Sound>AUSniper_VoiAtkc</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+		id="ALL_AuSniper_VoiceCreate"
+		inheritFrom="BaseSoundEffect"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>AUSniper_VoiCrea</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+		id="ALL_AuSniper_VoiceMove"
+		inheritFrom="BaseSoundEffect"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>AUSniper_VoiMova</Sound>
+		<Sound>AUSniper_VoiMovb</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+		id="ALL_AuSniper_VoiceMoveAttack"
+		inheritFrom="BaseSoundEffect"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>AUSniper_VoiMovAtka</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+		id="ALL_AuSniper_VoiceRetreat"
+		inheritFrom="BaseSoundEffect"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>AUSniper_VoiRetreaa</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+		id="ALL_AuSniper_VoiceSelect"
+		inheritFrom="BaseSoundEffect"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>AUSniper_VoiSela</Sound>
+		<Sound>AUSniper_VoiSelb</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+		id="ALL_AuSniper_VoiceSelectUnderFire"
+		inheritFrom="BaseSoundEffect"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>AUSniper_VoiSelBata</Sound>
+		<Sound>AUSniper_VoiSelUndFira</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+		id="ALL_AuSniper_VoiceSpecial"
+		inheritFrom="BaseSoundEffect"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>AUSniper_VoiSpea</Sound>
+	</AudioEvent>
+</AssetDeclaration>

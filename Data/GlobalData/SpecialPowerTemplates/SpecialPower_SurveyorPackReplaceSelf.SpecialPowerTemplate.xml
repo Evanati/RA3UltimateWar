@@ -6,8 +6,9 @@
 		Flags="CAN_NOT_BE_SCRAMBLED" 
 		PreventConditions="SOLD BOOBY_TRAPPED IS_BEING_DRAGGED"
 		TargetType="NONE"
-		ReloadTime="5s"
+		ReloadTime="3s"
 		WaypointModeTerminal="false">
+		
 		<GameDependency
 			ForbiddenModelConditions="UNPACKING" />
 	</SpecialPowerTemplate>

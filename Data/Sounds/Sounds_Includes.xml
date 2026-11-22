@@ -3,6 +3,7 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <Includes>	
 		<!-- Audio events -->
-		<Include type="all" source="DATA:Sounds/SoundEffects/AlliedSniperInfantryGunFire.AudioEvent.xml"/>
+		<Include type="all" source="DATA:Sounds/SoundEffects/AlliedSniperInfantry/AlliedSniperInfantryGun.AudioEvent.xml"/>
+		<Include type="all" source="DATA:Sounds/SoundEffects/AlliedSniperInfantry/AlliedSniperInfantryVoice.AudioEvent.xml"/>
     </Includes>
 </AssetDeclaration>

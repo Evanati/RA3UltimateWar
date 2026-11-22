@@ -233,7 +233,7 @@
 				
 				<ToggleState>
 					<SkirmishAiInfo
-						ToggleHint="TOGGLE_TRANSFORM"
+						ToggleHint="TOGGLE_DEFAULT"
 						Location="Land Water"
 						NeverUseInState="RETREAT"
 						NeverUseDuringTask="DODGING ACTIVATING_SPECIAL_POWER CONTROLLED_BY_SPECIAL_POWER DEPLOYING"	/>
@@ -243,7 +243,7 @@
 					ModelConditions="TOPPLED"
 					DisabledType="HELD">
 					<SkirmishAiInfo
-						ToggleHint="TOGGLE_DEFENSE_SELF_ONLY"
+						ToggleHint="TOGGLE_DEFENSE_PROTECT_OTHERS"
 						Location="Land Water" />
 				</ToggleState>
 			</ToggleStatusSpecialAbilityUpdate>

@@ -8,8 +8,7 @@
 		
 		<AISpecialPowerInfo
 			Heuristic="PACK"
-			Manager="TACTIC"
-			Location="Land Water"
-			NextLogicCommand="Command_UnpackSovietSurveyor" />
+			Manager="MICRO_MANAGER"
+			Location="Land Water" />
 	</LogicCommand>
 </AssetDeclaration>

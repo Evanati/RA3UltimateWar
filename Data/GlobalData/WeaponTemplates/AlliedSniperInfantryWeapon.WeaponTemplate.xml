@@ -2,7 +2,7 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset">
 	<WeaponTemplate
-		id="AlliedSniperInfantryStand"
+		id="AlliedSniperInfantryWeaponStanding"
 		AttackRange="600.0"
 		RequestAssistRange="200"
 		WeaponSpeed="999999"
@@ -126,7 +126,7 @@
 	</WeaponTemplate>
 	
 	<WeaponTemplate
-		id="AlliedSniperInfantryCreep"
+		id="AlliedSniperInfantryWeaponProne"
 		AttackRange="900.0"
 		RequestAssistRange="200"
 		WeaponSpeed="999999"

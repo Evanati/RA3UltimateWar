@@ -2061,13 +2061,19 @@
 					ID="1">
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
-						Template="AlliedSniperInfantryStand"
-						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE"/>
+						Template="AlliedSniperInfantryWeaponStanding"
+						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE" />
 						
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
-						Template="AlliedSniperInfantryCreep"
-						ObjectStatus="GENERIC_TOGGLE_STATE" />
+						Template="AlliedSniperInfantryWeaponProne"
+						ObjectStatus="GENERIC_TOGGLE_STATE" 
+						ForbiddenObjectStatus="GARRISONED" />
+						
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="AlliedSniperInfantryWeaponProne"
+						ObjectStatus="GARRISONED" />
 				</WeaponSlotHardpoint>			
 			</WeaponSetUpdate>
 			
@@ -2283,18 +2289,20 @@
 			
 			<InvisibilityBroadcastUpdate
 				id="ModuleTag_InvisibilityBroadcastUpdate"
-				BroadcastRange="10.0"
-				UpdatePeriod="1.0s"
+				UpdatePeriod="0.5s"
+				BroadcastRange="15.0"
 				AffectsSelf="true" 
 				InvisibilityTemplate="AlliedSniperInfantryProneCamouflage">
 				<BroadcastObjectFilter
 					Rule="NONE"
 					Relationship="SAME_PLAYER"
-					StatusBitFlags="GENERIC_TOGGLE_STATE">
+					StatusBitFlags="GENERIC_TOGGLE_STATE"
+					StatusBitFlagsExclude="GARRISONED LIFTED_INTO_AIR UNDER_FROZEN">
 					<IncludeThing>AlliedSniperInfantry</IncludeThing>
 				</BroadcastObjectFilter>
 				<ObjectStatusValidation
-					RequiredStatus="GENERIC_TOGGLE_STATE" />
+					RequiredStatus="GENERIC_TOGGLE_STATE"
+					ForbiddenStatus="GARRISONED LIFTED_INTO_AIR UNDER_FROZEN" />
 			</InvisibilityBroadcastUpdate>
 			
 			<RunOffMapBehavior

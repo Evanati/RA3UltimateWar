@@ -10,7 +10,6 @@
 			Heuristic="TOGGLE"
 			Manager="MICRO_MANAGER"
 			Location="Land"
-			SearchRadius="900"
 			UseToCounterGarrison="true" />
 	</LogicCommand>
 </AssetDeclaration>

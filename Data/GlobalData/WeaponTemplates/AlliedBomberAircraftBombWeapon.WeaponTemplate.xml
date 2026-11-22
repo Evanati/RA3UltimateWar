@@ -6,8 +6,8 @@
 		AttackRange="50.0"
 		ContinueAttackRange="50.0"
 		ScaleAttackRangeByAmmoRemaining="true"
-		AcceptableAimDelta="180d"
 		FinishAttackOnceStarted="false"
+		AcceptableAimDelta="180d"
 		Flags="FORCE_EMPTY_ENTIRE_CLIP" 
 		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
 		ProjectileCollidesWith="STRUCTURES"
@@ -38,8 +38,8 @@
 	<WeaponTemplate
 		id="AlliedBomberAircraftBombWeapon_AirPower"
 		inheritFrom="AlliedBomberAircraftBombWeapon"
-		Flags="+SYNC_AMMO_ON_ACTIVATE"
 		FinishAttackOnceStarted="true"
+		Flags="+SYNC_AMMO_ON_ACTIVATE"
 		ClipSize="9">
 		
 		<ClipReloadTime

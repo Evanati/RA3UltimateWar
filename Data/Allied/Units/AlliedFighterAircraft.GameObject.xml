@@ -271,11 +271,18 @@
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedFighterAircraftCannonWeapon"
-						ForbiddenObjectStatus="WEAPON_UPGRADED_01"/>
+						ForbiddenObjectStatus="WEAPON_UPGRADED_01 WEAPON_UPGRADED_02" />
+						
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedFighterAircraftCannonWeapon_Veteran"
 						ObjectStatus="WEAPON_UPGRADED_01" />
+						
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="AlliedFighterAircraftCannonWeapon_AirPower"
+						ObjectStatus="WEAPON_UPGRADED_02" 
+						ForbiddenObjectStatus="WEAPON_UPGRADED_01" />
 				</WeaponSlotHardpoint>
 			</WeaponSetUpdate>
 			
@@ -295,16 +302,6 @@
 				SetModelCondition="USER_1"
 				SetModelConditionTime="30s"/>
 				
-			<!-- These help the AI decide when to use SUPERSONIC! -->
-			<TrackIncomingWeaponFireBehavior
-				id="TrackIncomingWeaponFireForSupersonic" />
-					 
-			<TrackDamage
-				id="TrackDamageForSupersonic"
-				TimeToTrack="1s"
-				InstantWeaponsOnly="true" />
-			<!-- These help the AI decide when to use SUPERSONIC! -->
-				
 			<TechUpgradeReceiver
 				id="ModuleTag_TechUpgradeReceiver"
 				RequiresAllTriggers="false"
@@ -320,7 +317,7 @@
 				<TriggeredBy>Upgrade_StratoFighter</TriggeredBy>
 				<ObjectFilter
 					Rule="NONE"
-					Relationship="ALLIES">
+					Relationship="SAME_PLAYER">
 					<IncludeThing>StratosphericUpgradeSeed</IncludeThing>
 				</ObjectFilter>
 			</TechUpgradeReceiver>
@@ -339,21 +336,48 @@
 			</ReplaceSelfUpgrade>
 			
 			<AttributeModifierUpgrade
-				id="ModuleTag_VeterancyUpgrade_AttributeModifier"
+				id="ModuleTag_AlliedStratosphericBombing_AttributeModifier"
 				RequiresAllTriggers="false"
 				RequiresAllConflictingTriggers="false"
 				Permanent="false"
 				WaypointMode="false"
 				WaypointModeTerminal="true"
-				AttributeModifier="AttributeModifier_AFA_VETERAN">
-				<TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+				AttributeModifier="AttributeModifer_FighterAircraftUpgrade">
+				<TriggeredBy>Upgrade_AlliedStratosphericBombing</TriggeredBy>
 			</AttributeModifierUpgrade>
 			
 			<StatusBitsUpgrade
-				id="ModuleTag_VeterancyUpgrade_StatusBitsUpgrade"
-				StatusToSet="WEAPON_UPGRADED_01">
-				<TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+				id="ModuleTag_AlliedStratosphericBombing_StatusBitsUpgrade"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				StatusToSet="PLAYER_POWER_2">
+				<TriggeredBy>Upgrade_AlliedStratosphericBombing</TriggeredBy>
 			</StatusBitsUpgrade>
+			
+			<SubObjectsUpgrade
+				id="ModuleTag_AlliedStratosphericBombing_SubObjectsUpgrade"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true">
+				<CustomAnimAndDuration
+					AnimState="USER_2"
+					Frames="0"
+					Trigger="0" />
+				<TriggeredBy>Upgrade_AlliedStratosphericBombing</TriggeredBy>
+				<Nugget
+					ShowSubObjects="Upgrade_01"
+					FadeTime="0.5s"
+					WaitBeforeFadeTime="0s"
+					Upgrade="Upgrade_AlliedStratosphericBombing"
+					SkipFadeOnCreate="false"
+					HideSubObjectsOnRemove="false"
+					UnHideSubObjectsOnRemove="false" />
+			</SubObjectsUpgrade>
 			
 			<AttributeModifierUpgrade
 				id="ModuleTag_AlliedMilitarySupplies_AttributeModifier"
@@ -373,9 +397,75 @@
 				Permanent="false"
 				WaypointMode="false"
 				WaypointModeTerminal="true"
-				StatusToSet="WEAPON_UPGRADED_01">
+				StatusToSet="PLAYER_POWER_1">
 				<TriggeredBy>Upgrade_AlliedMilitarySupplies</TriggeredBy>
 			</StatusBitsUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Veteran"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_VETERAN</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Elite"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_ELITE</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Heroic"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<AttributeModifierUpgrade
+				id="ModuleTag_VeterancyUpgrade_AttributeModifier"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifier_AFA_VETERAN">
+				<TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+			</AttributeModifierUpgrade>
+			
+			<StatusBitsUpgrade
+				id="ModuleTag_VeterancyUpgrade_StatusBitsUpgrade"
+				StatusToSet="WEAPON_UPGRADED_01">
+				<TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+			</StatusBitsUpgrade>
+			
+			<!-- These help the AI decide when to use SUPERSONIC! -->
+			<TrackIncomingWeaponFireBehavior
+				id="TrackIncomingWeaponFireForSupersonic" />
+					 
+			<TrackDamage
+				id="TrackDamageForSupersonic"
+				TimeToTrack="1s"
+				InstantWeaponsOnly="true" />
+			<!-- These help the AI decide when to use SUPERSONIC! -->
 				
 			<CreateObjectDie
 				id="ModuleTag_CreateObjectDieAir"

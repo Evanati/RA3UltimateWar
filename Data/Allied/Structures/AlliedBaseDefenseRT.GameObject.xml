@@ -379,6 +379,8 @@
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />
 			<xi:include
+				href="DATA:Includes/GenericEngineerContain.xml" />
+			<xi:include
 				href="DATA:Includes/GenericAlliedBuildingSuicideNoSpawn.xml" />			
 			<xi:include
 				href="DATA:Includes/InfantryFighting/IF_SecondaryObjectListener.xml" />

@@ -1252,7 +1252,9 @@
 				UnpackTime="2.0s" />
 				
 			<xi:include
-				href="DATA:Includes/GenericBuildingRepair.xml" />				
+				href="DATA:Includes/GenericBuildingRepair.xml" />	
+			<xi:include
+				href="DATA:Includes/GenericEngineerContain.xml" />				
 				
 			<LUAEventList
 				id="ModuleTag_LUAEventList"

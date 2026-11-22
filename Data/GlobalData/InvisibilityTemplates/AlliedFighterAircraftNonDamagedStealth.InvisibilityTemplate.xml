@@ -5,7 +5,8 @@
 		id="AlliedFighterAircraftNonDamagedStealth"
 		Options="DISCONTINUE_WHEN_REVEALED"
 		InvisibilityType="STEALTH"
-		ForbiddenStatus="REALLYDAMAGED TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD"
+		RequiredStatus="AIRBORNE_TARGET"
+		ForbiddenStatus="IS_FIRING_WEAPON REALLYDAMAGED TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD"
 		NoStealthForAttackWindow="10s"
 		EnteringStealthFX="FX_None"
 		LeavingStealthFX="FX_None" />

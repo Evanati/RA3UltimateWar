@@ -257,7 +257,7 @@
 				DamageType="EXPLOSIVE"
 				DeathType="NORMAL"> 
 				
-				<DamageScalarDetails Scalar= "30%">
+				<DamageScalarDetails Scalar= "20%">
 					<Filter
 						Rule="ALL"
 						Relationship="ALLIES" />

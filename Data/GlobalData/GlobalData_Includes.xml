@@ -27,7 +27,6 @@
 		<Include type="all" source="DATA:GlobalData/LocomotorTemplates/HumanReactiveLocomotor.LocomotorTemplate.xml"/>
 		
 		<!-- Logic commands -->
-		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_AlliedBomberAircraftStealthReturnToAirfield.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedBaseDefenseMGT.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedBaseDefenseRT.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedBomberAircraftStealth.LogicCommand.xml"/>
@@ -41,7 +40,6 @@
 		<!-- Logic command sets -->
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedAirfieldCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedBarracksCommandSet.LogicCommandSet.xml"/>
-		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedBomberAircraftStealthCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedConstructionYardCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedNewCraneCommandSet.LogicCommandSet.xml"/>	
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/JapanConstructionYardCommandSet.LogicCommandSet.xml"/>
@@ -67,7 +65,7 @@
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/AlliedBomberAircraftStealthBombWeapon.WeaponTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/AlliedFighterAircraftCannonWeapon.WeaponTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/AlliedFighterAircraftStealthCannonWeapon.WeaponTemplate.xml"/>
-		<Include type="all" source="DATA:GlobalData/WeaponTemplates/AlliedSniperInfantryGun.WeaponTemplate.xml"/>
+		<Include type="all" source="DATA:GlobalData/WeaponTemplates/AlliedSniperInfantryWeapon.WeaponTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/DefensiveTechStructureRockets.WeaponTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/ParticleAcceleratorFinalWeapon.WeaponTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/SovietHeavyWalkerRocketWeaponWarhead.WeaponTemplate.xml"/>

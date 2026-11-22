@@ -3620,7 +3620,7 @@
 	End
 	
 	Desc:AlliedDogHouseobj
-		"Home of loyal and noble German Shepherds. Dogs trained here are tougher, faster, and more alert, than the ones trained at the barracks."
+		"Home of loyal and noble German Shepherds. Attack Dogs trained here are tougher, faster, and more alert, than the ones trained at the barracks."
 	End
 
 	Type:AlliedDogHouseobj
@@ -3681,7 +3681,7 @@
 	
 // AlliedScoutInfantry
 	Desc:AlliedScoutInfantry
-		"Alert, well-trained German Shepherds. Have lethal bites and can sniff out enemy spies from afar."
+		"Alert, well-trained German Shepherds. Have lethal bites and can sniff out enemy spies from far away."
 	End
 	
 // AlliedScoutInfantryDH
@@ -3690,7 +3690,7 @@
 	End
 	
 	Desc:AlliedScoutInfantryDH
-		"Extra tough, fast, and alert, well-trained German Shepherds. Have lethal bites and can sniff out enemy spies from afar."
+		"Extra tough, fast, and alert, well-trained German Shepherds. Have lethal bites and can sniff out enemy spies from very far away."
 	End
 	
 // AlliedSniperInfantry		
@@ -3699,11 +3699,11 @@
 	End
 	
 	Type:AlliedSniperInfantry
-		"Anti-Infantry / Anti-Light Armor"
+		"Anti-Infantry / Light Anti-Armor"
 	End
 
 	Desc:AlliedSniperInfantry
-		"Sneaky and versatile infantry with .50 Cal sniper rifles. Able to strike both non-aerial and aerial targets from a long distance. Requires targets to be steady."
+		"Sneaky and versatile infantry with .50 Cal sniper rifles. Able to strike both non-aerial and aerial targets from a long distance. Camouflaged when prone."
 	End
 
 	Name:ToggleAUSniperGetDown
@@ -3737,33 +3737,33 @@
 	
 // AlliedBomberAircraftStealth
 	Name:AlliedBomberAircraftStealth
-		"Century Bomber SB-A51"
+		"Stealth Bomber"
 	End
 	
 	Type:AlliedBomberAircraftStealth
-		"Stealthed Heavy Bomber"
+		"Heavy Bomber / Troop Carrier"
 	End		
 	
 	Desc:AlliedBomberAircraftStealth
-		"The Allies' latest version of the Century Bomber. Stealthed, fast, and well-armored, these stately planes can carpet-bomb enemy bases with few repercussions."
-	End	
+		"The Allies' latest version of the Century Bomber. Stealthed and well-armored, these stately planes can carpet-bomb enemy bases before sending in paratroopers with few repercussions."
+	End
 	
 // AlliedFighterAircraftStealth
 	Name:AlliedFighterAircraftStealth
-		"Apollo Fighter SF-A51"
+		"Stealth Fighter"
 	End
 	
 	Type:AlliedFighterAircraftStealth
-		"Stealthed Anti-Air Jet"
+		"Anti-Air Jet"
 	End		
 	
 	Desc:AlliedFighterAircraftStealth
-		"The Allies' latest version of the Apollo Fighter. Stealthed, and ultrafast, air-superiority jets whose rapid-fire weapons can cut almost any hostile aicraft to ribbons."
+		"The Allies' latest version of the Apollo Fighter. Stealthed, and ultrafast, air-superiority jets whose rapid-fire weapons can cut enemy hostile aicrafts to ribbons with few repercussions."
 	End	
 	
 // AlliedTransportHelicopter
 	Name:AlliedTransportHelicopter
-		"T-93K Patriot"
+		"S-93K Patriot"
 	End
 	
 	Desc:AlliedTransportHelicopter

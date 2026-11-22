@@ -7,8 +7,9 @@
 		InvisibilityType="CAMOUFLAGE"
 		CamouflageLevel="3"
 		RequiredStatus="GENERIC_TOGGLE_STATE"
-		ForbiddenConditions="GARRISONED"
-		HintDetectableStates="IS_FIRING_WEAPON LIFTED_INTO_AIR UNDER_FROZEN"
+		ForbiddenStatus="GARRISONED LIFTED_INTO_AIR UNDER_FROZEN"
+		HintDetectableStates="GROUND_LOCOMOTOR_ACTIVE IS_FIRING_WEAPON"
+		NoStealthForAttackWindow="2s"
 		EnteringStealthFX="FX_None"
 		LeavingStealthFX="FX_None" />
 </AssetDeclaration>
