@@ -3588,12 +3588,12 @@
 
 // Version
 	Version:Format2
-		"RA3UW v0.7"
+		"RA3UW v0.8"
 	End	
 	
 // Information
 	NAME:UNITINTRO
-		"Red Alert 3: Ultimate War (v0.7)"
+		"Red Alert 3: Ultimate War"
 	End
 	
 	DESC:UNITINTRO

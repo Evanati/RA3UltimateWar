@@ -78,6 +78,10 @@
 			Distance="9999.0"
 			UpdateTime="1s"
 			Targetless="false"
+			CombatLeashSlack="1.5"
+			AestheticsManagerPatrolIdleTime="10s"
+			AestheticsManagerMinDistanceFromHarvester="300"
+			UseAestheticsManager="true"
 			UseTransports="false">
 			<TeamTemplate
 				MinUnits="1" 
@@ -175,6 +179,10 @@
 			Distance="9999.0"
 			UpdateTime="1s"
 			Targetless="false"
+			CombatLeashSlack="1.5"
+			AestheticsManagerPatrolIdleTime="10s"
+			AestheticsManagerMinDistanceFromHarvester="300"
+			UseAestheticsManager="true"
 			UseTransports="false">
 			<TeamTemplate
 				MinUnits="1" 
