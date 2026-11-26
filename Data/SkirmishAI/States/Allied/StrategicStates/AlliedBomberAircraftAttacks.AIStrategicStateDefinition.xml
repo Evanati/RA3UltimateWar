@@ -46,40 +46,40 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyTechStructureHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyRefineryHeuristic" 
+			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyPowerPlantHeuristic" 
+			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyOutpostHeuristic" 
+			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyNonMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemySuperWeaponHeuristic" 
+			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyUltimateDefenseWeaponHeuristic" 
+			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyTechnologyHeuristic" 
+			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyConstructionYardHeuristic" 
+			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyFactoryHeuristic" 
+			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
 			Priority="10"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyCivilianGarrisonHeuristic" 
+			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
 			Priority="10"/>
 		<Tactic 
 			id="AlliedBomberAircraftOffensiveBombardmentAttack" 
@@ -258,40 +258,40 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyTechStructureHeuristic" 
 			Priority="7"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyRefineryHeuristic" 
+			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
 			Priority="6"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyPowerPlantHeuristic" 
+			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
 			Priority="6"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyOutpostHeuristic" 
+			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
 			Priority="6"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			Priority="6"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyNonMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemySuperWeaponHeuristic" 
+			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyUltimateDefenseWeaponHeuristic" 
+			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyTechnologyHeuristic" 
+			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyConstructionYardHeuristic" 
+			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyFactoryHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyCivilianGarrisonHeuristic" 
+			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="AlliedBomberAircraftStealthOffensiveBombardmentAttack" 

@@ -6,7 +6,8 @@
 		Options="DISCONTINUE_WHEN_REVEALED"
 		InvisibilityType="STEALTH"
 		RequiredStatus="AIRBORNE_TARGET"
-		ForbiddenStatus="IS_FIRING_WEAPON REALLYDAMAGED TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD"
+		ForbiddenStatus="REALLYDAMAGED TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD"
+		HintDetectableStates="IS_FIRING_WEAPON IS_ATTACKING"
 		NoStealthForAttackWindow="10s"
 		EnteringStealthFX="FX_None"
 		LeavingStealthFX="FX_None" />

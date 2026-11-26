@@ -20,7 +20,7 @@
 					Rule="ANY"
 					Relationship="NEUTRAL"
 					Include="GARRISON"
-					StatusBitFlagsExclude="REALLYDAMAGED DAMAGED CONTAINER_OCCUPIED">
+					StatusBitFlagsExclude="REALLYDAMAGED CONTAINER_OCCUPIED">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
 			<PathToTargetHeuristic 
@@ -36,7 +36,7 @@
 			TargetHeuristic="ClosestCivilianGarrisonHeuristic" 
 			Priority="1"/>
 		<Tactic 
-			id="AlliedGarrisonNearbyCivilianBuildings" 
+			id="AlliedGarrisonNearbyCivilianBuildingsForDefense" 
 			Tactic="GarrisonBuilding" 
 			EndBehavior="DISBAND" 
 			EndIfStateTurnsOff="false"

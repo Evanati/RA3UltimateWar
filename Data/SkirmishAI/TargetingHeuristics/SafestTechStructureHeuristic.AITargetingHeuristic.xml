@@ -7,7 +7,7 @@
 		VitalKindOf="SUPPLY_SOURCE"
 		Relationship="NEUTRAL ENEMIES"
 		RequireUniqueTarget="true"
-		SortType="ThreatToGround"
+		SortType="Distance"
 		SearchRange="9999.0"
 		MinDistanceFromEnemy="500.0">
 		
@@ -25,7 +25,7 @@
 		ForbiddenKindOf="COVER"
 		Relationship="NEUTRAL"
 		RequireUniqueTarget="true"
-		SortType="ThreatToGround"
+		SortType="Distance"
 		SearchRange="9999.0"
 		MinDistanceFromEnemy="500.0">
 				
@@ -42,7 +42,7 @@
 		VitalKindOf="GRANTS_VETERANCY"
 		Relationship="NEUTRAL ENEMIES"
 		RequireUniqueTarget="true"
-		SortType="ThreatToGround"
+		SortType="Distance"
 		SearchRange="9999.0"
 		MinDistanceFromEnemy="550.0">
 				
@@ -59,7 +59,7 @@
 		VitalKindOf="SIEGE_TOWER"
 		Relationship="NEUTRAL ENEMIES"
 		RequireUniqueTarget="true"
-		SortType="ThreatToGround"
+		SortType="Distance"
 		SearchRange="9999.0"
 		MinDistanceFromEnemy="600.0">
 			
@@ -76,7 +76,7 @@
 		VitalKindOf="CAVALRY"
 		Relationship="NEUTRAL ENEMIES"
 		RequireUniqueTarget="true"
-		SortType="ThreatToGround"
+		SortType="Distance"
 		SearchRange="9999.0"
 		MinDistanceFromEnemy="600.0">
 				
@@ -110,7 +110,7 @@
 		VitalKindOf="CASTLE_KEEP"
 		Relationship="NEUTRAL ENEMIES"
 		RequireUniqueTarget="true"
-		SortType="ThreatToGround"
+		SortType="Distance"
 		SearchRange="9999.0"
 		MinDistanceFromEnemy="600.0">
 			
@@ -127,7 +127,7 @@
 		VitalKindOf="FS_RADAR"
 		Relationship="NEUTRAL ENEMIES"
 		RequireUniqueTarget="true"
-		SortType="ThreatToGround"
+		SortType="Distance"
 		SearchRange="9999.0"
 		MinDistanceFromEnemy="650.0">
 			
@@ -145,7 +145,7 @@
 		ForbiddenKindOf="COVER"
 		Relationship="NEUTRAL ENEMIES"
 		RequireUniqueTarget="true"
-		SortType="ThreatToGround"
+		SortType="Distance"
 		SearchRange="9999.0"
 		MinDistanceFromEnemy="650.0">
 			
@@ -162,7 +162,7 @@
 		VitalKindOf="CASTLE_CENTER"
 		Relationship="NEUTRAL"
 		RequireUniqueTarget="true"
-		SortType="ThreatToGround"
+		SortType="Distance"
 		SearchRange="9999.0"
 		MinDistanceFromEnemy="650.0">
 				

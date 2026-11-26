@@ -3446,21 +3446,7 @@
 	
 	Type:PlayerPowerTimeBombNew
 		"Explosive Surprise"
-	End		
-	
-// PlayerPowerStratosphericBombing
-
-	Name:PlayerPowerStratosphericBombing
-		"Strato Bombing"
 	End	
-	
-	Desc:PlayerPowerStratosphericBombing
-		"Active: Call in Century Bombers Squadron to scorch the selected area. \nPassive: allow Apollo Fighters and Century Bombers to gain stealth."
-	End
-	
-	Type:PlayerPowerStratosphericBombing
-		"Area Bombardment / Aircrafts Upgrade"
-	End			
 	
 // PlayerPowerAlliedPowerShield
 
@@ -3786,3 +3772,16 @@
 	Type:NeutralPowerPlant
 		"Civilian Power Structure"
 	End
+	
+// PlayerPowerStratosphericBombing
+	Name:PlayerPowerStratosphericBombing
+		"Strato Bombing"
+	End	
+	
+	Desc:PlayerPowerStratosphericBombing
+		"Active: Call in Century Bombers Squadron to scorch the selected area. \nPassive: Upgrades Apollo Fighters and Century Bombers to stealth versions."
+	End
+	
+	Type:PlayerPowerStratosphericBombing
+		"Area Bombardment / Aircrafts Upgrade"
+	End		

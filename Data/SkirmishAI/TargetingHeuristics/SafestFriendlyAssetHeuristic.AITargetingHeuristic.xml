@@ -13,9 +13,9 @@
 		MinDistanceFromEnemy="700.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="CAPTURED"
-			PreferredBaseTypes="MAIN_BASE EXPANSION NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
 	</AITargetingHeuristic>
 	
@@ -31,16 +31,17 @@
 		MinDistanceFromEnemy="700.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="CAPTURED"
-			PreferredBaseTypes="MAIN_BASE EXPANSION NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
-		id="SafestFriendlyTechnologyLandHeuristic"
+		id="SafestFriendlyUltimateDefenseLandHeuristic" 
 		HeuristicType="FriendlyStructure"
-		VitalKindOf="FS_TECHNOLOGY"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
 		Relationship="ALLIES"
 		Location="Land"
 		RequireUniqueTarget="false"
@@ -49,9 +50,65 @@
 		MinDistanceFromEnemy="700.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="CAPTURED"
-			PreferredBaseTypes="MAIN_BASE EXPANSION NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestFriendlyBaseDefenseLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="REVEAL_TO_ALL"
+		Relationship="ALLIES"
+		Location="Land"
+		RequireUniqueTarget="false"
+		SortType="ThreatToGround"
+		SearchRange="3000.0"
+		MinDistanceFromEnemy="700.0">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestFriendlyTechnologyLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_AIR_FIELD"
+		Relationship="ALLIES"
+		Location="Land"
+		RequireUniqueTarget="false"
+		SortType="ThreatToGround"
+		SearchRange="3000.0"
+		MinDistanceFromEnemy="700.0">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestFriendlySuperWeaponLandHeuristic" 
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		Location="Land"
+		RequireUniqueTarget="false"
+		SortType="ThreatToGround"
+		SearchRange="3000.0"
+		MinDistanceFromEnemy="700.0">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
 	</AITargetingHeuristic>
 	
@@ -68,9 +125,9 @@
 		MinDistanceFromEnemy="700.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="CAPTURED"
-			PreferredBaseTypes="MAIN_BASE EXPANSION NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
 	</AITargetingHeuristic>
 	
@@ -86,9 +143,9 @@
 		MinDistanceFromEnemy="700.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="CAPTURED"
-			PreferredBaseTypes="MAIN_BASE EXPANSION NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
 	</AITargetingHeuristic>
 	
@@ -104,9 +161,47 @@
 		MinDistanceFromEnemy="700.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="CAPTURED"
-			PreferredBaseTypes="MAIN_BASE EXPANSION NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestFriendlyUltimateDefenseWaterHeuristic" 
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		Location="Water"
+		RequireUniqueTarget="false"
+		SortType="ThreatToWater"
+		SearchRange="3000.0"
+		MinDistanceFromEnemy="700.0">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestFriendlyBaseDefenseWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="REVEAL_TO_ALL"
+		Relationship="ALLIES"
+		Location="Water"
+		RequireUniqueTarget="false"
+		SortType="ThreatToWater"
+		SearchRange="3000.0"
+		MinDistanceFromEnemy="700.0">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
 	</AITargetingHeuristic>
 	
@@ -122,9 +217,27 @@
 		MinDistanceFromEnemy="700.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="CAPTURED"
-			PreferredBaseTypes="MAIN_BASE EXPANSION NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestFriendlySuperWeaponWaterHeuristic" 
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		Location="Water"
+		RequireUniqueTarget="false"
+		SortType="ThreatToWater"
+		SearchRange="3000.0"
+		MinDistanceFromEnemy="700.0">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
 	</AITargetingHeuristic>
 	
@@ -141,9 +254,9 @@
 		MinDistanceFromEnemy="700.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="CAPTURED"
-			PreferredBaseTypes="MAIN_BASE EXPANSION NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
 	</AITargetingHeuristic>
 	
@@ -159,8 +272,8 @@
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="CAPTURED UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION NO_BUILD_RADIUS"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
 	</AITargetingHeuristic>
 </AssetDeclaration>

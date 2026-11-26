@@ -8,8 +8,8 @@
 		CamouflageLevel="3"
 		RequiredStatus="GENERIC_TOGGLE_STATE"
 		ForbiddenStatus="GARRISONED LIFTED_INTO_AIR UNDER_FROZEN"
-		HintDetectableStates="GROUND_LOCOMOTOR_ACTIVE IS_FIRING_WEAPON"
-		NoStealthForAttackWindow="2s"
+		HintDetectableStates="IS_FIRING_WEAPON IS_ATTACKING GROUND_LOCOMOTOR_ACTIVE"
+		NoStealthForAttackWindow="5s"
 		EnteringStealthFX="FX_None"
 		LeavingStealthFX="FX_None" />
 </AssetDeclaration>

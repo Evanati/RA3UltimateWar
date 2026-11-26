@@ -890,25 +890,6 @@
 				id="ModuleTag_DefectionHelper" />
 			<AttributeModifierPoolUpdate
 				id="ModuleTag_AttributeModifier_Pool" />
-		
-			<StealthDetectorUpdate
-				id="ModuleTag_StealthDetector"
-				RequiresAllTriggers="false"
-				RequiresAllConflictingTriggers="false"
-				Permanent="false"
-				WaypointMode="false"
-				WaypointModeTerminal="true"
-				DetectionRate="0.4s"
-				DetectionRange="300"
-				IRBeaconParticleSys="OutPostBeacon_yellow"
-				IRParticleSys="OutPostBeaconCircle"
-				IRBrightParticleSys="OutPostBeacon_Red"
-				IRGridParticleSys="OutPostBeacon_Blue"
-				IRParticleSysBone="Bone_ABBDBeacn"
-				RequiredUpgrade="Uprade_BuildingStealthDetect"
-				InitiallyDisabled="false"
-				CanDetectWhileGarrisoned="false"
-				CanDetectWhileContained="false" />
 				
 			<WeaponSetUpdate
 				id="ModuleTag_WeaponSetUpdate">

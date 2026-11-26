@@ -306,35 +306,59 @@
 				Radius="0"
 				Options="RECONSTITUTE_STORED_COMMAND DO_NOT_DO_AI_SPECIAL_POWER"/>
 				
+			<StatusBitsUpgrade
+				id="ModuleTag_AlliedStratosphericBombing_StatusBitsUpgrade"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				StatusToSet="PLAYER_POWER_2">
+				<TriggeredBy>Upgrade_AlliedStratosphericBombing</TriggeredBy>
+			</StatusBitsUpgrade>
+			
+			<FireWeaponUpdate
+				id="ModuleTag_FireWeaponUpdate"
+				FireInterval="1s"
+				ActiveWhenDisabled="DEFAULT"
+				AliveOnly="true">
+				<FireWeaponNugget
+					WeaponName="StratoFighterUpgradeWeapon"
+					FireDelay="0s"
+					OneShot="false" />
+				<ObjectStatusValidation
+					RequiredStatus="PLAYER_POWER_2" />
+			</FireWeaponUpdate>
+			
 			<TechUpgradeReceiver
 				id="ModuleTag_TechUpgradeReceiver"
 				RequiresAllTriggers="false"
 				RequiresAllConflictingTriggers="false"
-				Permanent="true"
+				Permanent="false"
 				WaypointMode="false"
 				WaypointModeTerminal="true"
-				Radius="9999.9"
+				Radius="10"
 				DistanceType="CIRCULAR"
 				FXLineBoneName="fx_bone_upgrade_dish"
 				RadarRotateSpeed="5.729578d"
 				RadarRotateOffset="0d">
 				<TriggeredBy>Upgrade_StratoFighter</TriggeredBy>
 				<ObjectFilter
-					Rule="NONE"
-					Relationship="SAME_PLAYER">
+					Rule="ANY"
+					Relationship="ALLIES">
 					<IncludeThing>StratosphericUpgradeSeed</IncludeThing>
 				</ObjectFilter>
 			</TechUpgradeReceiver>
 			
 			<ReplaceSelfUpgrade
 				id="ModuleTag_ReplaceSelfUpgrade"
-				Options="COPY_TARGET_OBJECT COPY_UPGRADES IGNORE_TERRAIN_RESTRICTIONS"
 				RequiresAllTriggers="false"
 				RequiresAllConflictingTriggers="false"
-				Permanent="true"
+				Permanent="false"
 				WaypointMode="false"
 				WaypointModeTerminal="true"
-				NewObjectUnpackTime="0s">
+				NewObjectUnpackTime="0s"
+				Options="COPY_TARGET_OBJECT IGNORE_TERRAIN_RESTRICTIONS COPY_UPGRADES">
 				<TriggeredBy>Upgrade_StratoFighter</TriggeredBy>
 				<ReplacementTemplate>AlliedBomberAircraftStealth</ReplacementTemplate>
 			</ReplaceSelfUpgrade>
@@ -349,17 +373,6 @@
 				AttributeModifier="AttributeModifer_BombingAircraftUpgrade">
 				<TriggeredBy>Upgrade_AlliedStratosphericBombing</TriggeredBy>
 			</AttributeModifierUpgrade>
-			
-			<StatusBitsUpgrade
-				id="ModuleTag_AlliedStratosphericBombing_StatusBitsUpgrade"
-				RequiresAllTriggers="false"
-				RequiresAllConflictingTriggers="false"
-				Permanent="false"
-				WaypointMode="false"
-				WaypointModeTerminal="true"
-				StatusToSet="PLAYER_POWER_2">
-				<TriggeredBy>Upgrade_AlliedStratosphericBombing</TriggeredBy>
-			</StatusBitsUpgrade>
 			
 			<SubObjectsUpgrade
 				id="ModuleTag_AlliedStratosphericBombing_SubObjectsUpgrade"
@@ -383,17 +396,6 @@
 					UnHideSubObjectsOnRemove="false" />
 			</SubObjectsUpgrade>
 			
-			<AttributeModifierUpgrade
-				id="ModuleTag_AlliedMilitarySupplies_AttributeModifier"
-				RequiresAllTriggers="false"
-				RequiresAllConflictingTriggers="false"
-				Permanent="false"
-				WaypointMode="false"
-				WaypointModeTerminal="true"
-				AttributeModifier="AttributeModifer_MilitarySuppliesUpgrade">
-				<TriggeredBy>Upgrade_AlliedMilitarySupplies</TriggeredBy>
-			</AttributeModifierUpgrade>
-			
 			<StatusBitsUpgrade
 				id="ModuleTag_AlliedMilitarySupplies_StatusBitsUpgrade"
 				RequiresAllTriggers="false"
@@ -404,6 +406,17 @@
 				StatusToSet="PLAYER_POWER_1">
 				<TriggeredBy>Upgrade_AlliedMilitarySupplies</TriggeredBy>
 			</StatusBitsUpgrade>
+			
+			<AttributeModifierUpgrade
+				id="ModuleTag_AlliedMilitarySupplies_AttributeModifier"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_MilitarySuppliesUpgrade">
+				<TriggeredBy>Upgrade_AlliedMilitarySupplies</TriggeredBy>
+			</AttributeModifierUpgrade>
 			
 			<LevelUpUpgrade
 				id="ModuleTag_LevelUpUpgrade_Veteran"

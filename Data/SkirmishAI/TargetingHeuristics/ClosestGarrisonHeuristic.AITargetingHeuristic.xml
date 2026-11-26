@@ -6,7 +6,7 @@
 		HeuristicType="NeutralGarrison"
 		VitalKindOf="GARRISON"
 		ForbiddenKindOf="SUPPLY_SOURCE FS_BASE_DEFENSE GRANTS_VETERANCY SIEGE_TOWER CAVALRY MONSTER CASTLE_KEEP FS_RADAR FS_POWER CASTLE_CENTER FS_TECHNOLOGY"
-		ForbiddenObjectStatus="DAMAGED REALLYDAMAGED"
+		ForbiddenObjectStatus="REALLYDAMAGED CONTAINER_OCCUPIED"
 		Relationship="NEUTRAL"
 		Location="Land"
 		RequireUniqueTarget="false"

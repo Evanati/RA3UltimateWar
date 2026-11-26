@@ -319,12 +319,12 @@
 					Rule="NONE"
 					Relationship="SAME_PLAYER"
 					StatusBitFlags="AIRBORNE_TARGET"
-					StatusBitFlagsExclude="IS_FIRING_WEAPON REALLYDAMAGED TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD">
+					StatusBitFlagsExclude="REALLYDAMAGED TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD">
 					<IncludeThing>AlliedBomberAircraftStealth</IncludeThing>
 				</BroadcastObjectFilter>
 				<ObjectStatusValidation
 					RequiredStatus="AIRBORNE_TARGET"
-					ForbiddenStatus="IS_FIRING_WEAPON REALLYDAMAGED TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD" />
+					ForbiddenStatus="REALLYDAMAGED TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD" />
 			</InvisibilityBroadcastUpdate>
 			
 			<AttributeModifierUpgrade
@@ -360,17 +360,6 @@
 					UnHideSubObjectsOnRemove="false" />
 			</SubObjectsUpgrade>
 			
-			<AttributeModifierUpgrade
-				id="ModuleTag_AlliedMilitarySupplies_AttributeModifier"
-				RequiresAllTriggers="false"
-				RequiresAllConflictingTriggers="false"
-				Permanent="false"
-				WaypointMode="false"
-				WaypointModeTerminal="true"
-				AttributeModifier="AttributeModifer_MilitarySuppliesUpgrade">
-				<TriggeredBy>Upgrade_AlliedMilitarySupplies</TriggeredBy>
-			</AttributeModifierUpgrade>
-			
 			<StatusBitsUpgrade
 				id="ModuleTag_AlliedMilitarySupplies_StatusBitsUpgrade"
 				RequiresAllTriggers="false"
@@ -381,6 +370,17 @@
 				StatusToSet="PLAYER_POWER_1">
 				<TriggeredBy>Upgrade_AlliedMilitarySupplies</TriggeredBy>
 			</StatusBitsUpgrade>	
+			
+			<AttributeModifierUpgrade
+				id="ModuleTag_AlliedMilitarySupplies_AttributeModifier"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_MilitarySuppliesUpgrade">
+				<TriggeredBy>Upgrade_AlliedMilitarySupplies</TriggeredBy>
+			</AttributeModifierUpgrade>
 			
 			<LevelUpUpgrade
 				id="ModuleTag_LevelUpUpgrade_Veteran"
