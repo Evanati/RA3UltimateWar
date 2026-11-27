@@ -81,6 +81,9 @@
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
 			Priority="10"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
+			Priority="10"/>
 		<Tactic 
 			id="AlliedBomberAircraftOffensiveBombardmentAttack" 
 			Tactic="SimpleAttack" 
@@ -100,7 +103,7 @@
 				Priority="HIGH"
 				ReleaseType="NEVER_RELEASE"
 				AlwaysRecruit="false"
-				AllowRecruitUnitsInCombat="true"
+				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="true"
 				SortByDistance="true"				
 				DistanceSortPoint="TARGET_POINT"
@@ -165,18 +168,12 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyNonAerialCommandoHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyHighValueNonAerialVehicleHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMediumValueNonAerialVehicleHeuristic" 
-			Priority="5"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
+			TargetHeuristic="ClosestEnemyHighValueNonAerialVehicleHeuristic" 
+			Priority="4"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyMediumValueNonAerialVehicleHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyLowValueNonAerialVehicleHeuristic" 
@@ -203,7 +200,7 @@
 				Priority="HIGH" 
 				ReleaseType="NEVER_RELEASE"
 				AlwaysRecruit="false"
-				AllowRecruitUnitsInCombat="true"
+				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="true"
 				SortByDistance="true"				
 				DistanceSortPoint="TARGET_POINT"
@@ -259,39 +256,42 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyTechStructureHeuristic" 
-			Priority="7"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
-			Priority="6"/>
+			Priority="7"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
-			Priority="6"/>
+			Priority="7"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
-			Priority="6"/>
+			Priority="7"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
-			Priority="6"/>
+			Priority="7"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
-			Priority="5"/>
+			Priority="6"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
-			Priority="5"/>
+			Priority="6"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
-			Priority="4"/>
+			Priority="5"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
-			Priority="4"/>
+			Priority="5"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
-			Priority="3"/>
+			Priority="4"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
-			Priority="2"/>
+			Priority="3"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
+			Priority="2"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="AlliedBomberAircraftStealthOffensiveBombardmentAttack" 
@@ -312,7 +312,7 @@
 				Priority="HIGH"
 				ReleaseType="NEVER_RELEASE"
 				AlwaysRecruit="false"
-				AllowRecruitUnitsInCombat="true"
+				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="true"
 				SortByDistance="true"				
 				DistanceSortPoint="TARGET_POINT"
@@ -368,18 +368,12 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyNonAerialCommandoHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyHighValueNonAerialVehicleHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMediumValueNonAerialVehicleHeuristic" 
-			Priority="5"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
+			TargetHeuristic="ClosestEnemyHighValueNonAerialVehicleHeuristic" 
+			Priority="4"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyMediumValueNonAerialVehicleHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyLowValueNonAerialVehicleHeuristic" 
@@ -406,7 +400,7 @@
 				Priority="HIGH" 
 				ReleaseType="NEVER_RELEASE"
 				AlwaysRecruit="false"
-				AllowRecruitUnitsInCombat="true"
+				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="true"
 				SortByDistance="true"				
 				DistanceSortPoint="TARGET_POINT"

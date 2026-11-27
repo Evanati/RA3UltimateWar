@@ -3636,7 +3636,7 @@
 	End		
 	
 	Desc:AlliedBaseDefenseMGT
-		"A specialized and higly effective anti-infantry defense system."
+		"A specialized and higly lethal anti-infantry defense system."
 	End
 	
 // AlliedBaseDefense
@@ -3662,12 +3662,12 @@
 	End		
 	
 	Desc:AlliedBaseDefenseAdvanced
-		"High-tech security systems that use supercharged beams of light to stop enemy forces. Includes torpedoes if built on water."
+		"High-tech security systems that use supercharged beams of light to stop enemy forces. Detects stealth, and includes torpedoes if built on water."
 	End
 	
 // AlliedScoutInfantry
 	Desc:AlliedScoutInfantry
-		"Alert, well-trained German Shepherds. Have lethal bites and can sniff out enemy spies from far away."
+		"Alert, well-trained German Shepherds. Have lethal bites and can sniff out enemy spies."
 	End
 	
 // AlliedScoutInfantryDH
@@ -3676,7 +3676,7 @@
 	End
 	
 	Desc:AlliedScoutInfantryDH
-		"Extra tough, fast, and alert, well-trained German Shepherds. Have lethal bites and can sniff out enemy spies from very far away."
+		"Extra tough, fast, and alert, well-trained German Shepherds. Have lethal bites and can sniff out enemy spies from far away."
 	End
 	
 // AlliedSniperInfantry		
@@ -3689,7 +3689,7 @@
 	End
 
 	Desc:AlliedSniperInfantry
-		"Sneaky and versatile infantry with .50 Cal sniper rifles. Able to strike both non-aerial and aerial targets from a long distance. Camouflaged when prone."
+		"Sneaky and versatile infantry with .50 Cal sniper rifles. Able to strike both non-aerial and aerial targets from a long distance. Gains stealth when prone."
 	End
 
 	Name:ToggleAUSniperGetDown
@@ -3697,7 +3697,7 @@
 	End
 
 	Desc:ToggleAUSniperGetDown
-		"Lie down to increase firing range and firing speed at the cost of mobility."
+		"Lie down to increase firing range, firing speed, and gain stealth, at the cost of decreased mobility."
 	End	
 	
 	Name:ToggleAUSniperGetUp
@@ -3705,7 +3705,7 @@
 	End
 
 	Desc:ToggleAUSniperGetUp
-		"Stand up to increase mobility at the cost of firing range and firing speed."
+		"Stand up to increase mobility, at the cost of decreased firing range, firing speed, and no stealth."
 	End	
 	
 // AlliedBomberAircraft
@@ -3731,7 +3731,7 @@
 	End		
 	
 	Desc:AlliedBomberAircraftStealth
-		"The Allies' latest version of the Century Bomber. Stealthed and well-armored, these stately planes can carpet-bomb enemy bases before sending in paratroopers with few repercussions."
+		"The Allies' latest version of the Century Bomber. Stealthed and well-armored, these stately planes can carpet-bomb enemy bases before sending in paratroopers, with little to no repercussions."
 	End
 	
 // AlliedFighterAircraftStealth
@@ -3744,7 +3744,7 @@
 	End		
 	
 	Desc:AlliedFighterAircraftStealth
-		"The Allies' latest version of the Apollo Fighter. Stealthed, and ultrafast, air-superiority jets whose rapid-fire weapons can cut enemy hostile aicrafts to ribbons with few repercussions."
+		"The Allies' latest version of the Apollo Fighter. Stealthed, and ultrafast, air-superiority jets whose rapid-fire weapons can cut enemy hostile aicrafts to ribbons, with little to no repercussions."
 	End	
 	
 // AlliedTransportHelicopter

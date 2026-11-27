@@ -15,7 +15,7 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -33,7 +33,7 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
 		
     <AITargetingHeuristic
@@ -50,7 +50,7 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
@@ -67,7 +67,7 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
@@ -84,7 +84,7 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
@@ -101,7 +101,7 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
 		
    <AITargetingHeuristic
@@ -118,7 +118,7 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
   
 	<AITargetingHeuristic
@@ -135,7 +135,7 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
@@ -153,7 +153,7 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
@@ -170,7 +170,7 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
@@ -188,6 +188,6 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LARGEST"/>
 	</AITargetingHeuristic>
 </AssetDeclaration>

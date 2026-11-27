@@ -50,10 +50,59 @@
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
+		id="ClosestEnemyConstructionYardHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		RequireUniqueTarget="false"
+		SortType="Distance"
+		SearchRange="9999.0">
+	
+		<BaseSelection
+			PreferredNotBaseTypes="MAIN_BASE"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="ClosestEnemyMCVExpansionUnitHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		RequireUniqueTarget="false"
+		SortType="Distance"
+		SearchRange="9999.0">
+	
+		<BaseSelection
+			PreferredNotBaseTypes="MAIN_BASE"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
 		id="ClosestEnemyOutpostHeuristic"
 		HeuristicType="EnemyStructure"
 		VitalKindOf="OUTPOST"
 		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		RequireUniqueTarget="true"
+		SortType="Distance"
+		SearchRange="9999.0">
+	
+		<BaseSelection
+			PreferredNotBaseTypes="MAIN_BASE"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="ClosestEnemyNonMCVExpansionUnitHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
 		Relationship="ENEMIES"
 		RequireUniqueTarget="true"
 		SortType="Distance"
@@ -114,45 +163,12 @@
 			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
-
-	<AITargetingHeuristic
-		id="ClosestEnemyConstructionYardHeuristic"
-		HeuristicType="EnemyStructure"
-		VitalKindOf="CONSTRUCTION_YARD"
-		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
-		Relationship="ENEMIES"
-		RequireUniqueTarget="false"
-		SortType="Distance"
-		SearchRange="9999.0">
-	
-		<BaseSelection
-			PreferredNotBaseTypes="MAIN_BASE"
-			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_CLOSEST" />
-	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
 		id="ClosestEnemyFactoryHeuristic"
 		HeuristicType="EnemyStructure"
 		VitalKindOf="FS_FACTORY"
 		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
-		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
-		Relationship="ENEMIES"
-		RequireUniqueTarget="false"
-		SortType="Distance"
-		SearchRange="9999.0">
-	
-		<BaseSelection
-			PreferredNotBaseTypes="MAIN_BASE"
-			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_CLOSEST" />
-	</AITargetingHeuristic>
-	
-	<AITargetingHeuristic
-		id="ClosestEnemyBaseDefenseHeuristic"
-		HeuristicType="EnemyStructure"
-		VitalKindOf="FS_BASE_DEFENSE"
-		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL"
 		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
 		Relationship="ENEMIES"
 		RequireUniqueTarget="false"
@@ -180,37 +196,21 @@
 			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
-
+	
 	<AITargetingHeuristic
-		id="ClosestEnemyMCVExpansionUnitHeuristic"
-		HeuristicType="EnemyUnit"
-		VitalKindOf="MCV"
-		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		id="ClosestEnemyBaseDefenseHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
 		Relationship="ENEMIES"
 		RequireUniqueTarget="false"
 		SortType="Distance"
 		SearchRange="9999.0">
 	
 		<BaseSelection
-			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION"
-			SortOrder="PREFER_CLOSEST" />
-	</AITargetingHeuristic>
-	
-	<AITargetingHeuristic
-		id="ClosestEnemyNonMCVExpansionUnitHeuristic"
-		HeuristicType="EnemyUnit"
-		VitalKindOf="EXPANSION_UNIT"
-		ForbiddenKindOf="MCV"
-		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
-		Relationship="ENEMIES"
-		RequireUniqueTarget="true"
-		SortType="Distance"
-		SearchRange="9999.0">
-	
-		<BaseSelection
-			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION"
+			PreferredNotBaseTypes="MAIN_BASE"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
@@ -227,7 +227,7 @@
 	
 		<BaseSelection
 			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="MAIN_BASE EXPANSION ENEMIES_IN_BASE UNDER_ATTACK"
 			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
@@ -244,7 +244,7 @@
 	
 		<BaseSelection
 			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="MAIN_BASE EXPANSION ENEMIES_IN_BASE UNDER_ATTACK"
 			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
@@ -261,7 +261,7 @@
 	
 		<BaseSelection
 			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="MAIN_BASE EXPANSION ENEMIES_IN_BASE UNDER_ATTACK"
 			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
@@ -278,7 +278,7 @@
 	
 		<BaseSelection
 			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="MAIN_BASE EXPANSION ENEMIES_IN_BASE UNDER_ATTACK"
 			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
@@ -287,7 +287,7 @@
 		HeuristicType="EnemyUnit"
 		VitalKindOf="INFANTRY"
 		ForbiddenKindOf="COMMANDO INFILTRATOR IGNORES_SELECT_ALL"
-		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		ForbiddenObjectStatus="GARRISONED AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
 		Relationship="ENEMIES"
 		RequireUniqueTarget="true"
 		SortType="Distance"
@@ -295,7 +295,7 @@
 	
 		<BaseSelection
 			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="MAIN_BASE EXPANSION ENEMIES_IN_BASE UNDER_ATTACK"
 			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 </AssetDeclaration>

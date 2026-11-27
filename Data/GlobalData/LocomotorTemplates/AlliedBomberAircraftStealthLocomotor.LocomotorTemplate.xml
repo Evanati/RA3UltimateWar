@@ -15,7 +15,6 @@
 		BrakingSeconds="0.5s"
 		MinTurnSpeed="150%"
 		PreferredHeight="300"
-		PreferredAttackHeight="240"
 		PreferredHeightDamping="0.1"
 		LookAheadMult="2.0"
 		AllowMotiveForceWhileAirborne="true"

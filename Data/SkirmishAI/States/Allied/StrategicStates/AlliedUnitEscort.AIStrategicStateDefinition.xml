@@ -24,15 +24,6 @@
 			</ObjectOfTypeExistsHeuristic>
 			<ObjectOfTypeExistsHeuristic
 				Location="Land Water"
-				PassIfExists="false">
-				<ObjectFilter
-					Rule="NONE"
-					Relationship="SAME_PLAYER">
-					<IncludeThing>AlliedFighterAircraftStealth</IncludeThing>
-				</ObjectFilter>
-			</ObjectOfTypeExistsHeuristic>
-			<ObjectOfTypeExistsHeuristic
-				Location="Land Water"
 				PassIfExists="true">
 				<ObjectFilter
 					Rule="NONE"

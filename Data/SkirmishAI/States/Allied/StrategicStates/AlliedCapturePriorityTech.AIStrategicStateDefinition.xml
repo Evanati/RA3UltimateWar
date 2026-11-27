@@ -28,7 +28,7 @@
 				ObjectTypeToUseForTest="AlliedEngineer" 
 				LocomotorConditionToUseForTest="NORMAL" />
 			<EnemyNearbyHeuristic 
-				Distance="250.0" 
+				Distance="300.0" 
 				EnemyNearby="false"/>
 		</Heuristic>
 		
@@ -44,7 +44,7 @@
 			EndBehavior="RETURN_HOME_AND_DISBAND" 
 			EndIfStateTurnsOff="false"
 			Difficulty="EASY MEDIUM HARD BRUTAL"
-			Distance="9999.0"
+			Distance="2500.0"
 			UpdateTime="1s"
 			Targetless="false"
 			UseTransports="true">
@@ -55,7 +55,7 @@
 				IncludeKindOf="CAN_ATTACK" 
 				ExcludeKindOf="IGNORES_SELECT_ALL INFILTRATOR"
 				Priority="HIGH" 
-				ReleaseType="NEVER_RELEASE"
+				ReleaseType="RELEASE_TO_PRIORITY"
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"
