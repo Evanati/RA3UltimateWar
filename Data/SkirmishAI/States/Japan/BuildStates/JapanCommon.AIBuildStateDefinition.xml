@@ -43,7 +43,7 @@
 		<BuildEntry
 			Build="JapanMCV"
 			Heuristic="CONSTANT"
-			Score="10" />
+			Score="20.0" />
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition
@@ -87,7 +87,7 @@
 		<BuildEntry
 			Build="JapanMCV_Naval"
 			Heuristic="CONSTANT"
-			Score="7.5" />
+			Score="10.0" />
 	</AIBuildStateDefinition>
 	
 	<!-- Infrastructure fundamentals -->
@@ -245,7 +245,7 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 		</Heuristic>
-			
+		
 		<BuildEntry
 			Build="JapanPowerPlantEgg"
 			Heuristic="NEEDED_UNIT" />

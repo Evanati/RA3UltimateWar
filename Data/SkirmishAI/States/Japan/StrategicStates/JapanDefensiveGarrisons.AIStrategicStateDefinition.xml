@@ -20,7 +20,7 @@
 					Rule="ANY"
 					Relationship="NEUTRAL"
 					Include="GARRISON"
-					StatusBitFlagsExclude="REALLYDAMAGED">
+					StatusBitFlagsExclude="REALLYDAMAGED CONTAINER_OCCUPIED">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
 			<PathToTargetHeuristic 
@@ -68,11 +68,11 @@
 				<CreateUnits 
 					UnitName="JapanArcherInfantry" 
 					MinUnits="0" 
-					MaxUnits="2"/>
+					MaxUnits="1"/>
 				<CreateUnits 
 					UnitName="JapanAntiInfantryInfantry" 
 					MinUnits="0" 
-					MaxUnits="2"/>
+					MaxUnits="1"/>
 				<ObjectFilter 
 					Rule="NONE"
 					Relationship="SAME_PLAYER">

@@ -8,6 +8,7 @@
 		<!-- Experience level templates -->
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedBaseDefenseMGTExperienceLevels.ExperienceLevelTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedBarracksExperienceLevels.ExperienceLevelTemplate.xml"/>
+		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedScoutInfantryDHExperienceLevels.ExperienceLevelTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedTransportHelicopterExperienceLevels.ExperienceLevelTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/ArtilleryDomeExperienceLevels.ExperienceLevelTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/DefensiveStructureTechStructureExperienceLevels.ExperienceLevelTemplate.xml"/>

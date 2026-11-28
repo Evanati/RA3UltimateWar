@@ -33,10 +33,10 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="SafestMoneyTechStructureHeuristic" 
+			TargetHeuristic="ClosestMoneyTechStructureHeuristic" 
 			Priority="1"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestDefenseTechStructureHeuristic" 
+			TargetHeuristic="ClosestDefenseTechStructureHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="AlliedCaptureHighPriorityTechWithEngineer" 
@@ -55,7 +55,7 @@
 				IncludeKindOf="CAN_ATTACK" 
 				ExcludeKindOf="IGNORES_SELECT_ALL INFILTRATOR"
 				Priority="HIGH" 
-				ReleaseType="RELEASE_TO_PRIORITY"
+				ReleaseType="NEVER_RELEASE"
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"
@@ -103,19 +103,19 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="SafestVeterancyTechStructureHeuristic" 
+			TargetHeuristic="ClosestVeterancyTechStructureHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestAircraftHealTechStructureHeuristic" 
+			TargetHeuristic="ClosestAircraftHealTechStructureHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestShipHealTechStructureHeuristic" 
+			TargetHeuristic="ClosestShipHealTechStructureHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestVehicleHealTechStructureHeuristic" 
+			TargetHeuristic="ClosestVehicleHealTechStructureHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestInfantryHealTechStructureHeuristic" 
+			TargetHeuristic="ClosestInfantryHealTechStructureHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="AlliedCaptureMediumPriorityTechWithEngineer" 
@@ -182,16 +182,16 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="SafestControlTechStructureHeuristic" 
+			TargetHeuristic="ClosestControlTechStructureHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestPowerTechStructureHeuristic" 
+			TargetHeuristic="ClosestPowerTechStructureHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestRadarTechStructureHeuristic" 
+			TargetHeuristic="ClosestRadarTechStructureHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestResidualTechStructureHeuristic" 
+			TargetHeuristic="ClosestResidualTechStructureHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="AlliedCaptureLowPriorityTechWithEngineer" 

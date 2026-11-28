@@ -2,7 +2,7 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <AITargetingHeuristic
-		id="SafestMoneyTechStructureHeuristic"
+		id="ClosestMoneyTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="SUPPLY_SOURCE"
 		Relationship="NEUTRAL ENEMIES"
@@ -12,14 +12,14 @@
 		MinDistanceFromEnemy="500.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
-		id="SafestDefenseTechStructureHeuristic"
+		id="ClosestDefenseTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="FS_BASE_DEFENSE"
 		ForbiddenKindOf="COVER"
@@ -30,14 +30,14 @@
 		MinDistanceFromEnemy="500.0">
 				
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
     <AITargetingHeuristic
-		id="SafestVeterancyTechStructureHeuristic"
+		id="ClosestVeterancyTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="GRANTS_VETERANCY"
 		Relationship="NEUTRAL ENEMIES"
@@ -47,14 +47,14 @@
 		MinDistanceFromEnemy="550.0">
 				
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
-		id="SafestAircraftHealTechStructureHeuristic"
+		id="ClosestAircraftHealTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="SIEGE_TOWER"
 		Relationship="NEUTRAL ENEMIES"
@@ -64,14 +64,14 @@
 		MinDistanceFromEnemy="600.0">
 			
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
-		id="SafestVehicleHealTechStructureHeuristic"
+		id="ClosestVehicleHealTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="CAVALRY"
 		Relationship="NEUTRAL ENEMIES"
@@ -81,14 +81,14 @@
 		MinDistanceFromEnemy="600.0">
 				
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
-		id="SafestShipHealTechStructureHeuristic"
+		id="ClosestShipHealTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="MONSTER"
 		Relationship="NEUTRAL ENEMIES"
@@ -98,14 +98,14 @@
 		MinDistanceFromEnemy="600.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
    <AITargetingHeuristic
-		id="SafestInfantryHealTechStructureHeuristic"
+		id="ClosestInfantryHealTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="CASTLE_KEEP"
 		Relationship="NEUTRAL ENEMIES"
@@ -115,14 +115,14 @@
 		MinDistanceFromEnemy="600.0">
 			
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
   
 	<AITargetingHeuristic
-		id="SafestRadarTechStructureHeuristic"
+		id="ClosestRadarTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="FS_RADAR"
 		Relationship="NEUTRAL ENEMIES"
@@ -132,14 +132,14 @@
 		MinDistanceFromEnemy="650.0">
 			
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
-		id="SafestPowerTechStructureHeuristic"
+		id="ClosestPowerTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="FS_POWER"
 		ForbiddenKindOf="COVER"
@@ -150,14 +150,14 @@
 		MinDistanceFromEnemy="650.0">
 			
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
-		id="SafestControlTechStructureHeuristic"
+		id="ClosestControlTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="CASTLE_CENTER"
 		Relationship="NEUTRAL"
@@ -167,14 +167,14 @@
 		MinDistanceFromEnemy="650.0">
 				
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
 	<AITargetingHeuristic
-		id="SafestResidualTechStructureHeuristic"
+		id="ClosestResidualTechStructureHeuristic"
 		HeuristicType="TechBuilding"
 		VitalKindOf="NEUTRAL_TECH"
 		ForbiddenKindOf="SUPPLY_SOURCE FS_BASE_DEFENSE GRANTS_VETERANCY SIEGE_TOWER CAVALRY MONSTER CASTLE_KEEP FS_RADAR FS_POWER CASTLE_CENTER"
@@ -185,9 +185,9 @@
 		MinDistanceFromEnemy="700.0">
 				
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
-			PreferredNotBaseTypes="NO_BUILD_RADIUS"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED"
-			SortOrder="PREFER_LARGEST"/>
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="UNDER_ATTACK"
+			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 </AssetDeclaration>

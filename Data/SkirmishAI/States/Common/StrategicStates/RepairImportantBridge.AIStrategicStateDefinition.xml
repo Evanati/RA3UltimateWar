@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<AIStrategicStateDefinition
+		id="RepairImportantBridge"
+		MaxRunningCopies="2"
+		MaxInactiveCopies="1"
+		MaxTargets="1">
+		
+		<Heuristic>
+			<OpeningMoveHeuristic 
+				Complete="true"/>
+			<ObjectOfTypeExistsHeuristic
+				Location="Land"
+				PassIfExists="true">
+				<ObjectFilter
+					Rule="ANY"
+					Relationship="NEUTRAL"
+					Include="BRIDGE BRIDGE_GATEHOUSE"
+					StatusBitFlags="REALLYDAMAGED">
+				</ObjectFilter>
+			</ObjectOfTypeExistsHeuristic>
+			<EnemyNearbyHeuristic 
+				Distance="300.0" 
+				EnemyNearby="false"/>
+		</Heuristic>
+		
+		<TargetHeuristic 
+			TargetHeuristic="ClosestImpassableBridgeHeuristic" 
+			Priority="1"/>
+		<Tactic 
+			id="RepairImportantBridgesWithEngineers" 
+			Tactic="Engineer" 
+			EndBehavior="RETURN_HOME_AND_DISBAND" 
+			EndIfStateTurnsOff="false"
+			Difficulty="HARD BRUTAL"
+			Distance="2500.0"
+			UpdateTime="1s"
+			Targetless="false"
+			UseTransports="true">
+			<TeamTemplate 
+				MinUnits="1" 
+				MaxUnits="5" 
+				RegisteredObjectSet="SKIRMISH_AI_NORMAL_COMBAT_UNITS"
+				IncludeKindOf="CAN_ATTACK" 
+				ExcludeKindOf="IGNORES_SELECT_ALL INFILTRATOR"
+				Priority="HIGH" 
+				ReleaseType="RELEASE_TO_PRIORITY"
+				AlwaysRecruit="false"
+				AllowRecruitUnitsInCombat="false"
+				RequireCanAttackTarget="false"
+				AllowedLocomotorTypes="LAND WATER AMPHIBIOUS"
+				DistanceSortPoint="TARGET_POINT"
+				MicroManager="StandardMicroManager"
+				SortByDistance="true">
+				<CreateUnits 
+					UnitName="AlliedEngineer" 
+					MinUnits="1" 
+					MaxUnits="1"/>
+				<CreateUnits 
+					UnitName="JapanEngineer" 
+					MinUnits="1" 
+					MaxUnits="1"/>
+				<CreateUnits 
+					UnitName="SovietEngineer" 
+					MinUnits="1" 
+					MaxUnits="1"/>
+			</TeamTemplate>
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

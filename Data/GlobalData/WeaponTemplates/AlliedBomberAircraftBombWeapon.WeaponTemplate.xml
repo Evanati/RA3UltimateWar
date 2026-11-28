@@ -23,6 +23,8 @@
 		<ClipReloadTime
 			MinSeconds="15.0s"
 			MaxSeconds="15.0s" />
+		<WeaponAiHintInfo
+			MaxSpeedOfTarget="0.0" />
 			
 		<Nuggets>
 			<ProjectileNugget

@@ -408,6 +408,10 @@
 			State="LandEmergencyDefense_MEDIUM"
 			Difficulty="MEDIUM" />
 		<StrategicState
+			id="RepairImportantBridge"
+			State="RepairImportantBridge"
+			Difficulty="HARD BRUTAL" />
+		<StrategicState
 			id="RepairVehicleByFriendlyRepairTurretLand"
 			State="RepairVehicleByFriendlyRepairTurretLand"
 			Difficulty="MEDIUM HARD BRUTAL" />

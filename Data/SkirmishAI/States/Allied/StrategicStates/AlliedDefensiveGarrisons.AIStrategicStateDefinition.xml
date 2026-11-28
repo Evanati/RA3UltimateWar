@@ -20,7 +20,7 @@
 					Rule="ANY"
 					Relationship="NEUTRAL"
 					Include="GARRISON"
-					StatusBitFlagsExclude="REALLYDAMAGED">
+					StatusBitFlagsExclude="REALLYDAMAGED CONTAINER_OCCUPIED">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
 			<PathToTargetHeuristic 
@@ -42,7 +42,7 @@
 			EndIfStateTurnsOff="false"
 			Difficulty="HARD BRUTAL"
 			Distance="1000.0"
-			UpdateTime="1s"
+			UpdateTime="10s"
 			Targetless="false"
 			UseTransports="true">
 			<TeamTemplate 
@@ -68,15 +68,15 @@
 				<CreateUnits 
 					UnitName="AlliedSniperInfantry" 
 					MinUnits="0" 
-					MaxUnits="2"/>
+					MaxUnits="1"/>
 				<CreateUnits 
 					UnitName="AlliedGrenadeInfantry" 
 					MinUnits="0" 
-					MaxUnits="2"/>
+					MaxUnits="1"/>
 				<CreateUnits 
 					UnitName="AlliedAntiInfantryInfantry" 
 					MinUnits="0" 
-					MaxUnits="2"/>
+					MaxUnits="1"/>
 				<ObjectFilter 
 					Rule="NONE"
 					Relationship="SAME_PLAYER">

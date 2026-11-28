@@ -5,8 +5,7 @@
 		id="ClosestCivilianGarrisonHeuristic"
 		HeuristicType="NeutralGarrison"
 		VitalKindOf="GARRISON"
-		ForbiddenKindOf="SUPPLY_SOURCE FS_BASE_DEFENSE GRANTS_VETERANCY SIEGE_TOWER CAVALRY MONSTER CASTLE_KEEP FS_RADAR FS_POWER CASTLE_CENTER FS_TECHNOLOGY"
-		ForbiddenObjectStatus="REALLYDAMAGED"
+		ForbiddenObjectStatus="REALLYDAMAGED CONTAINER_OCCUPIED"
 		Relationship="NEUTRAL"
 		Location="Land"
 		RequireUniqueTarget="false"
@@ -18,6 +17,6 @@
 			ExcludedBaseTypes="ENEMIES_IN_BASE"
 			PreferredNotBaseTypes="UNDER_ATTACK"
 			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_SMALLEST"/>
+			SortOrder="PREFER_NEWEST"/>
 	</AITargetingHeuristic>
 </AssetDeclaration>

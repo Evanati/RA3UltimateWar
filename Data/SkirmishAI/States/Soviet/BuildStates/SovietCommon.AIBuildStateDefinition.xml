@@ -43,7 +43,7 @@
 		<BuildEntry
 			Build="SovietMCV"
 			Heuristic="CONSTANT"
-			Score="10" />
+			Score="20" />
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition
@@ -87,7 +87,7 @@
 		<BuildEntry
 			Build="SovietMCV_Naval"
 			Heuristic="CONSTANT"
-			Score="7.5" />
+			Score="10" />
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition
@@ -293,6 +293,10 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 		</Heuristic>
+		
+		<BuildEntry
+			Build="SovietConstructionYard"
+			Heuristic="NEEDED_UNIT" />
 			
 		<BuildEntry
 			Build="SovietPowerPlant"
