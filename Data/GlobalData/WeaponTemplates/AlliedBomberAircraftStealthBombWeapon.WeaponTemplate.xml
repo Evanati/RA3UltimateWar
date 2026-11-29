@@ -24,7 +24,7 @@
 			MinSeconds="15.0s"
 			MaxSeconds="15.0s" />
 		<WeaponAiHintInfo
-			MaxSpeedOfTarget="0.0" />
+			MaxSpeedOfTarget="10.0" />
 			
 		<Nuggets>
 			<ProjectileNugget

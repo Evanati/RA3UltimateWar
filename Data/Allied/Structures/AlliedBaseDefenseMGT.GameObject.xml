@@ -3,6 +3,7 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<Includes>
 		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" /> 
+		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseMGT/AlliedBaseDefenseMGT_Art_Includes.xml" />
 		<Include type="all"	source="ART:ABBaseDefense.w3x" />				
 		<Include type="all"	source="ART:ABBaseDefense_BLD_SKN.w3x" />				
 		<Include type="all"	source="ART:ABBaseDefense_BLD_BLD.w3x" />
@@ -10,8 +11,7 @@
 		<Include type="all"	source="ART:ABBaseDefense_FX.w3x" />
 		<Include type="all"	source="ART:ABBaseDefense_Platform.w3x" />
 		<Include type="all"	source="ART:ABBaseDefense_Platform_BLD.w3x" />	
-		<Include type="all" source="ART:FXTracer.xml" />		
-		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseMGT/AlliedBaseDefenseMGT_Includes.xml" />
+		<Include type="all" source="ART:FXTracer.xml" />
 		
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseStructure.xml" />

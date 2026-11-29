@@ -2,11 +2,12 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<Includes>
-		<Include type="all" source="ART:Neutral/Structures/DefensiveStructureTechStructure/DefensiveStructureTechStructure_Includes.xml" />	
-		<Include type="all" source="ART:ABBarracks_particles.w3x" />
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/DefensiveTechStructureRockets.WeaponTemplate.xml" />
 		<Include type="instance" source="DATA:Civilian/Yucatan_YU/Props/YU_HotelDebris.xml" />
 		<Include type="instance" source="DATA:Neutral/Props/NeutralDefensiveStructure_Collapse.xml" />
+		<Include type="all" source="ART:Neutral/Structures/DefensiveStructureTechStructure/DefensiveStructureTechStructure_Art_Includes.xml" />	
+		<Include type="all" source="ART:ABBarracks_particles.w3x" />
+		
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseTechStructure.xml" />
 	</Includes>
@@ -19,7 +20,7 @@
 		Side="Neutral"
 		EditorSorting="STRUCTURE"
 		CommandSet="EmptyCommandSet"		
-		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +POWERED +NOT_SELLABLE +CAN_SEE_THROUGH_STRUCTURE +LINE_OF_SIGHT_IGNORES_BUILDINGS"
+		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +POWERED +SCORE +NOT_SELLABLE +CAN_SEE_THROUGH_STRUCTURE +LINE_OF_SIGHT_IGNORES_BUILDINGS"
 		RadarPriority="STRUCTURE"
 		ProductionQueueType="MAIN_STRUCTURE"
 		EditorName="DefensiveStructureTechStructure"
