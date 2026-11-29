@@ -4,7 +4,8 @@
 	<AITargetingHeuristic
 		id="ClosestEnemyTechStructureHeuristic"
 		HeuristicType="EnemyStructure"
-		VitalKindOf="NEUTRAL_TECH"
+		VitalKindOf="SUPPLY_SOURCE FS_BASE_DEFENSE GRANTS_VETERANCY SIEGE_TOWER CAVALRY MONSTER CASTLE_KEEP FS_RADAR CASTLE_CENTER NEUTRAL_TECH"
+		ForbiddenKindOf="COVER"
 		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
 		Relationship="ENEMIES"
 		RequireUniqueTarget="false"
@@ -287,7 +288,7 @@
 		HeuristicType="EnemyUnit"
 		VitalKindOf="INFANTRY"
 		ForbiddenKindOf="COMMANDO INFILTRATOR IGNORES_SELECT_ALL"
-		ForbiddenObjectStatus="GARRISONED AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		ForbiddenObjectStatus="INSIDE_GARRISON AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
 		Relationship="ENEMIES"
 		RequireUniqueTarget="true"
 		SortType="Distance"

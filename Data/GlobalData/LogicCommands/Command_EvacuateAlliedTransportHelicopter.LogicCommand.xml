@@ -2,13 +2,12 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset">
 	<LogicCommand
-		id="Command_UnpackSovietSurveyor"
-		Type="SPECIAL_POWER">
-		<SpecialPower>SpecialPower_UnpackReplaceSelf</SpecialPower>
+		id="Command_EvacuateAlliedTransportHelicopter"
+		Type="EVACUATE">
 		
 		<AISpecialPowerInfo
-			Heuristic="UNPACK"
+			Heuristic="DEPLOY"
 			Manager="TACTIC"
-			Location="Land Water" />
+			Location="Land" />
 	</LogicCommand>
 </AssetDeclaration>

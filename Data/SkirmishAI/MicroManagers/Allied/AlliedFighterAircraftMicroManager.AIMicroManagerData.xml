@@ -15,7 +15,7 @@
 		PassiveTargetSearchDistance="650"
 		UseGatherState="false"
 		GatherTempVisionRangeBonus="1.5"
-		CanUseSiegeState="true"
+		CanUseSiegeState="false"
 		SiegeWeaponBuffer="1.5"
 		AlphaStrikeTargetHealthPct="1.0"
 		AlphaStrikeTargetTimeToKill="999"
@@ -38,9 +38,5 @@
 			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
 			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST" />
-		<IgnoreTargets 
-			Rule="ALL"
-			Relationship="ENEMIES">
-		</IgnoreTargets>
 	</AIMicroManagerData>
 </AssetDeclaration>

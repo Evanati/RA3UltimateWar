@@ -42,7 +42,6 @@
 		<Include type="all" source="DATA:SkirmishAI/States/Allied/StrategicStates/AlliedUnitEscort.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Allied/StrategicStates/AlliedNavalOutpostExpansionBase.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Common/StrategicStates/HealInfantryByFriendlyFieldHospital.AIStrategicStateDefinition.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/States/Common/StrategicStates/RepairImportantBridge.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Common/StrategicStates/RepairVehicleByFriendlyRepairTurret.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Common/StrategicStates/RetreatMCV.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Common/StrategicStates/UnitEscort.AIStrategicStateDefinition.xml"/>
@@ -63,7 +62,6 @@
 		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietNavalOutpostExpansionBase.AIStrategicStateDefinition.xml"/>
 			
 		<!-- Targeting heuristics -->
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/ClosestBridgeHeuristic.AITargetingHeuristic.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/ClosestEnemyAssetHeuristic.AITargetingHeuristic.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/ClosestFriendlyAssetHeuristic.AITargetingHeuristic.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/ClosestGarrisonHeuristic.AITargetingHeuristic.xml"/>

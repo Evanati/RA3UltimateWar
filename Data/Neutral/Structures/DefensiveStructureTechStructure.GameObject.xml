@@ -20,7 +20,7 @@
 		Side="Neutral"
 		EditorSorting="STRUCTURE"
 		CommandSet="EmptyCommandSet"		
-		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +POWERED +SCORE +NOT_SELLABLE +CAN_SEE_THROUGH_STRUCTURE +LINE_OF_SIGHT_IGNORES_BUILDINGS"
+		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +POWERED +NOT_SELLABLE +CAN_SEE_THROUGH_STRUCTURE +LINE_OF_SIGHT_IGNORES_BUILDINGS"
 		RadarPriority="STRUCTURE"
 		ProductionQueueType="MAIN_STRUCTURE"
 		EditorName="DefensiveStructureTechStructure"
@@ -278,45 +278,6 @@
 					</TurretSettings>
 				</WeaponSlotTurret>
 			</WeaponSetUpdate>
-			
-			<LevelUpUpgrade
-				id="ModuleTag_LevelUpUpgrade_Veteran"
-				RequiresAllTriggers="false"
-				RequiresAllConflictingTriggers="false"
-				Permanent="false"
-				WaypointMode="false"
-				WaypointModeTerminal="true"
-				LevelsToGain="1"
-				LevelCap="4"
-				DoFlash="true">
-				<TriggeredBy>Upgrade_CreationVeterancy_VETERAN</TriggeredBy>
-			</LevelUpUpgrade>
-			
-			<LevelUpUpgrade
-				id="ModuleTag_LevelUpUpgrade_Elite"
-				RequiresAllTriggers="false"
-				RequiresAllConflictingTriggers="false"
-				Permanent="false"
-				WaypointMode="false"
-				WaypointModeTerminal="true"
-				LevelsToGain="1"
-				LevelCap="4"
-				DoFlash="true">
-				<TriggeredBy>Upgrade_CreationVeterancy_ELITE</TriggeredBy>
-			</LevelUpUpgrade>
-			
-			<LevelUpUpgrade
-				id="ModuleTag_LevelUpUpgrade_Heroic"
-				RequiresAllTriggers="false"
-				RequiresAllConflictingTriggers="false"
-				Permanent="false"
-				WaypointMode="false"
-				WaypointModeTerminal="true"
-				LevelsToGain="1"
-				LevelCap="4"
-				DoFlash="true">
-				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
-			</LevelUpUpgrade>
 			
 			<xi:include
 				href="DATA:Includes/GenericEngineerContain.xml" />

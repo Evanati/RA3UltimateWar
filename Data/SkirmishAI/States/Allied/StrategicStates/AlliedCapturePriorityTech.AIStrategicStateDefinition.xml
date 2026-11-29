@@ -18,9 +18,8 @@
 				PassIfExists="true">
 				<ObjectFilter
 					Rule="ANY"
-					Relationship="NEUTRAL"
-					Alignment="NONE"
-					Include="SUPPLY_SOURCE">
+					Relationship="NEUTRAL ENEMIES"
+					Include="SUPPLY_SOURCE FS_BASE_DEFENSE">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
 			<PathToTargetHeuristic 
@@ -28,7 +27,7 @@
 				ObjectTypeToUseForTest="AlliedEngineer" 
 				LocomotorConditionToUseForTest="NORMAL" />
 			<EnemyNearbyHeuristic 
-				Distance="300.0" 
+				Distance="1000.0" 
 				EnemyNearby="false"/>
 		</Heuristic>
 		
@@ -40,29 +39,29 @@
 			Priority="1"/>
 		<Tactic 
 			id="AlliedCaptureHighPriorityTechWithEngineer" 
-			Tactic="Engineer" 
-			EndBehavior="RETURN_HOME_AND_DISBAND" 
-			EndIfStateTurnsOff="false"
-			Difficulty="EASY MEDIUM HARD BRUTAL"
-			Distance="2500.0"
-			UpdateTime="1s"
+			Tactic="Engineer"
 			Targetless="false"
-			UseTransports="true">
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UpdateTime="1s"
+			Distance="2500.0"
+			UseTransports="true"
+			EndIfStateTurnsOff="false"
+			EndBehavior="RETURN_HOME_AND_DISBAND">
 			<TeamTemplate 
 				MinUnits="1" 
 				MaxUnits="5" 
 				RegisteredObjectSet="SKIRMISH_AI_NORMAL_COMBAT_UNITS"
 				IncludeKindOf="CAN_ATTACK" 
-				ExcludeKindOf="IGNORES_SELECT_ALL INFILTRATOR"
-				Priority="HIGH" 
-				ReleaseType="NEVER_RELEASE"
+				ExcludeKindOf="AIRCRAFT IGNORES_SELECT_ALL INFILTRATOR"
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"
 				AllowedLocomotorTypes="LAND WATER AMPHIBIOUS"
 				DistanceSortPoint="TARGET_POINT"
-				MicroManager="CaptureTechMicroManager"
-				SortByDistance="true">
+				SortByDistance="true"
+				Priority="HIGH" 
+				ReleaseType="NEVER_RELEASE"
+				MicroManager="CaptureTechMicroManager">
 				<CreateUnits 
 					UnitName="AlliedEngineer" 
 					MinUnits="1" 
@@ -88,9 +87,8 @@
 				PassIfExists="true">
 				<ObjectFilter
 					Rule="ANY"
-					Relationship="NEUTRAL"
-					Alignment="NONE"
-					Include="FS_BASE_DEFENSE GRANTS_VETERANCY SIEGE_TOWER CAVALRY MONSTER CASTLE_KEEP">
+					Relationship="NEUTRAL ENEMIES"
+					Include="GRANTS_VETERANCY SIEGE_TOWER CAVALRY MONSTER CASTLE_KEEP">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
 			<PathToTargetHeuristic 
@@ -98,7 +96,7 @@
 				ObjectTypeToUseForTest="AlliedEngineer" 
 				LocomotorConditionToUseForTest="NORMAL" />
 			<EnemyNearbyHeuristic 
-				Distance="250.0" 
+				Distance="1000.0" 
 				EnemyNearby="false"/>
 		</Heuristic>
 		
@@ -119,29 +117,29 @@
 			Priority="1"/>
 		<Tactic 
 			id="AlliedCaptureMediumPriorityTechWithEngineer" 
-			Tactic="Engineer" 
-			EndBehavior="RETURN_HOME_AND_DISBAND"
-			EndIfStateTurnsOff="false"
-			Difficulty="MEDIUM HARD BRUTAL"
-			Distance="9999.0"
-			UpdateTime="1s"
+			Tactic="Engineer"
 			Targetless="false"
-			UseTransports="true">
+			Difficulty="MEDIUM HARD BRUTAL"
+			UpdateTime="1s"
+			Distance="2500.0"
+			UseTransports="true"
+			EndIfStateTurnsOff="false"
+			EndBehavior="RETURN_HOME_AND_DISBAND">
 			<TeamTemplate 
 				MinUnits="1" 
 				MaxUnits="5" 
 				RegisteredObjectSet="SKIRMISH_AI_NORMAL_COMBAT_UNITS"
 				IncludeKindOf="CAN_ATTACK" 
-				ExcludeKindOf="IGNORES_SELECT_ALL INFILTRATOR"
-				Priority="STANDARD" 
-				ReleaseType="RELEASE_TO_PRIORITY" 
+				ExcludeKindOf="AIRCRAFT IGNORES_SELECT_ALL INFILTRATOR"
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"
 				AllowedLocomotorTypes="LAND WATER AMPHIBIOUS"
 				DistanceSortPoint="TARGET_POINT"
-				MicroManager="CaptureTechMicroManager"
-				SortByDistance="true">
+				SortByDistance="true"
+				Priority="STANDARD" 
+				ReleaseType="NEVER_RELEASE"
+				MicroManager="CaptureTechMicroManager">
 				<CreateUnits 
 					UnitName="AlliedEngineer" 
 					MinUnits="1" 
@@ -167,8 +165,7 @@
 				PassIfExists="true">
 				<ObjectFilter
 					Rule="ANY"
-					Relationship="NEUTRAL"
-					Alignment="NONE"
+					Relationship="NEUTRAL ENEMIES"
 					Include="FS_RADAR FS_POWER CASTLE_CENTER NEUTRAL_TECH">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
@@ -177,7 +174,7 @@
 				ObjectTypeToUseForTest="AlliedEngineer" 
 				LocomotorConditionToUseForTest="NORMAL" />
 			<EnemyNearbyHeuristic 
-				Distance="250.0" 
+				Distance="1000.0" 
 				EnemyNearby="false"/>
 		</Heuristic>
 		
@@ -195,29 +192,29 @@
 			Priority="1"/>
 		<Tactic 
 			id="AlliedCaptureLowPriorityTechWithEngineer" 
-			Tactic="Engineer" 
-			EndBehavior="RETURN_HOME_AND_DISBAND" 
-			EndIfStateTurnsOff="false"
-			Difficulty="MEDIUM HARD BRUTAL"
-			Distance="9999.0"
-			UpdateTime="1s"
+			Tactic="Engineer"
 			Targetless="false"
-			UseTransports="true">
+			Difficulty="MEDIUM HARD BRUTAL"
+			UpdateTime="1s"
+			Distance="2500.0"
+			UseTransports="true"
+			EndIfStateTurnsOff="false"
+			EndBehavior="RETURN_HOME_AND_DISBAND">
 			<TeamTemplate 
 				MinUnits="1" 
 				MaxUnits="5" 
 				RegisteredObjectSet="SKIRMISH_AI_NORMAL_COMBAT_UNITS"
 				IncludeKindOf="CAN_ATTACK" 
-				ExcludeKindOf="IGNORES_SELECT_ALL INFILTRATOR"
-				Priority="LOW" 
-				ReleaseType="RELEASE_TO_PRIORITY"
+				ExcludeKindOf="AIRCRAFT IGNORES_SELECT_ALL INFILTRATOR"
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"
 				AllowedLocomotorTypes="LAND WATER AMPHIBIOUS"
 				DistanceSortPoint="TARGET_POINT"
-				MicroManager="CaptureTechMicroManager"
-				SortByDistance="true">
+				SortByDistance="true"
+				Priority="LOW" 
+				ReleaseType="NEVER_RELEASE"
+				MicroManager="CaptureTechMicroManager">
 				<CreateUnits 
 					UnitName="AlliedEngineer" 
 					MinUnits="1" 

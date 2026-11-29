@@ -9,8 +9,8 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 			<IntervalHeuristic
-				IntervalTime="20s"
-				ActiveTime="10s"
+				IntervalTime="73s"
+				ActiveTime="15s"
 				CountFrom="MAP_START" />
 			<IsBuildingHeuristic 
 				KindOf="MCV" 
@@ -43,7 +43,7 @@
 		<BuildEntry
 			Build="JapanMCV"
 			Heuristic="CONSTANT"
-			Score="20.0" />
+			Score="15.0" />
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition
@@ -53,8 +53,8 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 			<IntervalHeuristic
-				IntervalTime="20s"
-				ActiveTime="10s"
+				IntervalTime="73s"
+				ActiveTime="15s"
 				CountFrom="MAP_START" />
 			<IsBuildingHeuristic 
 				KindOf="MCV" 

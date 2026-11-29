@@ -3760,6 +3760,14 @@
 		"Troop Carrier / Anti-Infantry"
 	End
 	
+	Name:AlliedTransportHelicopterEvacuate
+		"Evacuate Passengers"
+	End
+	
+	Desc:AlliedTransportHelicopterEvacuate
+		"Land on the surface to evacuate all passengers from the helicopter."
+	End
+	
 // NeutralPowerPlant
 	Name:NeutralPowerPlant
 		"Power Plant"

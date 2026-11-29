@@ -7,7 +7,6 @@
 		ContinueAttackRange="50.0"
 		ScaleAttackRangeByAmmoRemaining="true"
 		FinishAttackOnceStarted="false"
-		AcceptableAimDelta="180d"
 		Flags="FORCE_EMPTY_ENTIRE_CLIP" 
 		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
 		ProjectileCollidesWith="STRUCTURES"
@@ -24,7 +23,7 @@
 			MinSeconds="15.0s"
 			MaxSeconds="15.0s" />
 		<WeaponAiHintInfo
-			MaxSpeedOfTarget="10.0" />
+			MaxSpeedOfTarget="25.0" />
 			
 		<Nuggets>
 			<ProjectileNugget
@@ -40,7 +39,6 @@
 	<WeaponTemplate
 		id="AlliedBomberAircraftStealthBombWeapon_AirPower"
 		inheritFrom="AlliedBomberAircraftStealthBombWeapon"
-		FinishAttackOnceStarted="true"
 		Flags="+SYNC_AMMO_ON_ACTIVATE"
 		ClipSize="9">
 		

@@ -18,5 +18,6 @@
 		<Include type="all" source="DATA:SkirmishAI/SkirmishAI_Data_Includes.xml"/>
 		<Include type="all" source="DATA:Sounds/Sounds_Data_Includes.xml"/>
 		<Include type="all" source="DATA:Soviet/Soviet_Data_Includes.xml"/>
+		<Include type="all" source="DATA:UI/UI_Data_Includes.xml"/>
     </Includes>
 </AssetDeclaration>

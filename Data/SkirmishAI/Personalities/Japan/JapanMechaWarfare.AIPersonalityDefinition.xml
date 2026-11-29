@@ -144,47 +144,47 @@
 			Weight="2%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_NanoExtract"
-			Weight="4%" />
+			Weight="8%" />
 		<!-- Tier 2 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_Ambush"
-			Weight="16%" />
+			Weight="32%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_Enhanced_Miner"
-			Weight="8%" />
+			Weight="16%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_EnhancedKamikaze"
-			Weight="32%" />
+			Weight="128%" />
 		<!-- Tier 3 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_AdvancedMissilePacks"
-			Weight="128%" />
+			Weight="512%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_NijiaMacha"
-			Weight="256%" />
+			Weight="2048%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_Girl_Power"
-			Weight="64%" />
+			Weight="256%" />
 		<!-- Tier 4 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_FinalSquadron_Rank3"
-			Weight="1024%" />
+			Weight="8192%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_EmperorsRage_Rank3"
-			Weight="2048%" />
+			Weight="32768%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_BalloonAttack_Rank3"
-			Weight="512%" />
+			Weight="4096%" />
 		<!-- Tier 5 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_Nano_Storm"
-			Weight="16384%" />
+			Weight="524288%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_T4Tower"
-			Weight="4096%" />
+			Weight="65536%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Japan_NavalPower"
-			Weight="8192%" />
+			Weight="131072%" />
 			
 		<OpeningMove
 			Name="JapanMechaWarfare_MainLand_BRUTAL"
@@ -407,10 +407,6 @@
 			id="LandEmergencyDefense_MEDIUM"
 			State="LandEmergencyDefense_MEDIUM"
 			Difficulty="MEDIUM" />
-		<StrategicState
-			id="RepairImportantBridge"
-			State="RepairImportantBridge"
-			Difficulty="HARD BRUTAL" />
 		<StrategicState
 			id="RepairVehicleByFriendlyRepairTurretLand"
 			State="RepairVehicleByFriendlyRepairTurretLand"

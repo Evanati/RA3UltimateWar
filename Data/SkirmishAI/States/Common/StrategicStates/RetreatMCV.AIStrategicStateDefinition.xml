@@ -193,7 +193,7 @@
 				RegisteredObjectSet="MCVS"
 				AllowedLocomotorTypes="LAND WATER AMPHIBIOUS AIR"
 				Priority="HIGH" 
-				ReleaseType="RELEASE_TO_PRIORITY" 
+				ReleaseType="RELEASE_TO_PRIORITY"
 				AlwaysRecruit="true"
 				AllowRecruitUnitsInCombat="false"
 				MicroManager="FearlessDefenseMicroManager"

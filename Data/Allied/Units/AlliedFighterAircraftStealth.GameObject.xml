@@ -319,12 +319,12 @@
 					Rule="NONE"
 					Relationship="SAME_PLAYER"
 					StatusBitFlags="AIRBORNE_TARGET"
-					StatusBitFlagsExclude="REALLYDAMAGED TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD">
+					StatusBitFlagsExclude="REALLYDAMAGED TARGETED_FOR_REPAIR IS_LEAVING_FACTORY LANDING_IN_PROGRESS PARKED_AT_AIRFIELD">
 					<IncludeThing>AlliedFighterAircraftStealth</IncludeThing>
 				</BroadcastObjectFilter>
 				<ObjectStatusValidation
 					RequiredStatus="AIRBORNE_TARGET"
-					ForbiddenStatus="REALLYDAMAGED TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD" />
+					ForbiddenStatus="REALLYDAMAGED TARGETED_FOR_REPAIR IS_LEAVING_FACTORY LANDING_IN_PROGRESS PARKED_AT_AIRFIELD" />
 			</InvisibilityBroadcastUpdate>
 			
 			<AttributeModifierUpgrade

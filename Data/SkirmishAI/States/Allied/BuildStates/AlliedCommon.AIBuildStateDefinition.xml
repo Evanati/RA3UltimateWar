@@ -9,8 +9,8 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 			<IntervalHeuristic
-				IntervalTime="20s"
-				ActiveTime="10s"
+				IntervalTime="73s"
+				ActiveTime="15s"
 				CountFrom="MAP_START" />
 			<IsBuildingHeuristic 
 				KindOf="MCV" 
@@ -43,7 +43,7 @@
 		<BuildEntry
 			Build="AlliedMCV"
 			Heuristic="CONSTANT"
-			Score="20" />
+			Score="15" />
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition
@@ -53,8 +53,8 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 			<IntervalHeuristic
-				IntervalTime="20s"
-				ActiveTime="10s"
+				IntervalTime="73s"
+				ActiveTime="15s"
 				CountFrom="MAP_START" />
 			<IsBuildingHeuristic 
 				KindOf="MCV" 
@@ -320,15 +320,15 @@
 			Heuristic="NEEDED_UNIT" />
 			
 		<BuildEntry
+			Build="AlliedCrane"
+			Heuristic="NEEDED_UNIT" />
+			
+		<BuildEntry
 			Build="AlliedPowerPlant"
 			Heuristic="NEEDED_UNIT" />
 			
 		<BuildEntry
 			Build="AlliedRefinery"
-			Heuristic="NEEDED_UNIT" />
-			
-		<BuildEntry
-			Build="AlliedCrane"
 			Heuristic="NEEDED_UNIT" />
 	</AIBuildStateDefinition>
 	

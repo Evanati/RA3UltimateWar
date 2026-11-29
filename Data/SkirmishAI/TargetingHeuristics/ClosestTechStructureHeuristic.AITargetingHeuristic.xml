@@ -12,9 +12,9 @@
 		MinDistanceFromEnemy="500.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 	
@@ -30,9 +30,9 @@
 		MinDistanceFromEnemy="500.0">
 				
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
@@ -47,9 +47,9 @@
 		MinDistanceFromEnemy="550.0">
 				
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
@@ -64,9 +64,9 @@
 		MinDistanceFromEnemy="600.0">
 			
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
@@ -81,9 +81,9 @@
 		MinDistanceFromEnemy="600.0">
 				
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
@@ -98,9 +98,9 @@
 		MinDistanceFromEnemy="600.0">
 		
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
@@ -115,9 +115,9 @@
 		MinDistanceFromEnemy="600.0">
 			
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
   
@@ -132,9 +132,9 @@
 		MinDistanceFromEnemy="650.0">
 			
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
@@ -150,9 +150,9 @@
 		MinDistanceFromEnemy="650.0">
 			
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
@@ -167,9 +167,9 @@
 		MinDistanceFromEnemy="650.0">
 				
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 		
@@ -185,9 +185,9 @@
 		MinDistanceFromEnemy="700.0">
 				
 		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST"/>
 	</AITargetingHeuristic>
 </AssetDeclaration>

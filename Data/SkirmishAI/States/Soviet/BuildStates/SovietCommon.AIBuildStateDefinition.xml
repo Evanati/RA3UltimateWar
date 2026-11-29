@@ -9,8 +9,8 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 			<IntervalHeuristic
-				IntervalTime="20s"
-				ActiveTime="10s"
+				IntervalTime="73s"
+				ActiveTime="15s"
 				CountFrom="MAP_START" />
 			<IsBuildingHeuristic 
 				KindOf="MCV" 
@@ -43,7 +43,7 @@
 		<BuildEntry
 			Build="SovietMCV"
 			Heuristic="CONSTANT"
-			Score="20" />
+			Score="15" />
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition
@@ -53,8 +53,8 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 			<IntervalHeuristic
-				IntervalTime="20s"
-				ActiveTime="10s"
+				IntervalTime="73s"
+				ActiveTime="15s"
 				CountFrom="MAP_START" />
 			<IsBuildingHeuristic 
 				KindOf="MCV" 
@@ -299,15 +299,15 @@
 			Heuristic="NEEDED_UNIT" />
 			
 		<BuildEntry
+			Build="SovietCrane"
+			Heuristic="NEEDED_UNIT" />
+			
+		<BuildEntry
 			Build="SovietPowerPlant"
 			Heuristic="NEEDED_UNIT" />
 
 		<BuildEntry
 			Build="SovietRefinery"
-			Heuristic="NEEDED_UNIT" />
-			
-		<BuildEntry
-			Build="SovietCrane"
 			Heuristic="NEEDED_UNIT" />
 	</AIBuildStateDefinition>
 	

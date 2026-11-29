@@ -144,47 +144,47 @@
 			Weight="2%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_TerrorDroneEggs"
-			Weight="4%" />
+			Weight="8%" />
 		<!-- Tier 2 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_Flame_Fuel"
 			Weight="16" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_ProductionKickbacks"
-			Weight="8%" />
+			Weight="16%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_MineField"
-			Weight="32%" />
+			Weight="128%" />
 		<!-- Tier 3 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_MagneticSatellite_Rank_2"
-			Weight="64%" />
-		<PowerChoice
-			PlayerPower="PlayerTech_Soviet_DesolatorBomb_Rank1"
 			Weight="256%" />
 		<PowerChoice
+			PlayerPower="PlayerTech_Soviet_DesolatorBomb_Rank1"
+			Weight="2048%" />
+		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_CrushPuppies"
-			Weight="128%" />
+			Weight="512%" />
 		<!-- Tier 4 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_Tesla_OverLoad"
-			Weight="2048%" />
+			Weight="32768%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_ProductionBonus_Soviet"
-			Weight="1024%" />
+			Weight="8192%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_Air_Marshal"
-			Weight="512%" />
+			Weight="4096%" />
 		<!-- Tier 5 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_OrbitalRefuse_Rank3"
-			Weight="4096%" />
+			Weight="65536%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_T4Tower"
-			Weight="16384%" />
+			Weight="524288%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_IronFortress"
-			Weight="8192%" />
+			Weight="131072%" />
 			
 		<OpeningMove
 			Name="SovietShockSpecialist_MainLand_BRUTAL"
@@ -351,10 +351,6 @@
 			id="LandEmergencyDefense_MEDIUM"
 			State="LandEmergencyDefense_MEDIUM"
 			Difficulty="MEDIUM" />
-		<StrategicState
-			id="RepairImportantBridge"
-			State="RepairImportantBridge"
-			Difficulty="HARD BRUTAL" />
 		<StrategicState
 			id="RepairVehicleByFriendlyRepairTurretLand"
 			State="RepairVehicleByFriendlyRepairTurretLand"

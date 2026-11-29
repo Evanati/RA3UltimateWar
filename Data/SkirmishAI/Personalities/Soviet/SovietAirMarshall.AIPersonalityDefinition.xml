@@ -141,50 +141,50 @@
 			Weight="2%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_Battlefield_Officer"
-			Weight="4%" />
+			Weight="8%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_TerrorDroneEggs"
 			Weight="1%" />
 		<!-- Tier 2 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_Flame_Fuel"
-			Weight="32%" />
+			Weight="128%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_ProductionKickbacks"
-			Weight="16%" />
+			Weight="32%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_MineField"
-			Weight="8%" />
+			Weight="16%" />
 		<!-- Tier 3 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_MagneticSatellite_Rank_2"
-			Weight="256%" />
+			Weight="2048%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_DesolatorBomb_Rank1"
-			Weight="128%" />
+			Weight="512%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_CrushPuppies"
-			Weight="64%" />
+			Weight="256%" />
 		<!-- Tier 4 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_Tesla_OverLoad"
-			Weight="512%" />
+			Weight="4096%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_ProductionBonus_Soviet"
-			Weight="1024%" />
+			Weight="8192%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_Air_Marshal"
-			Weight="2048%" />
+			Weight="32768%" />
 		<!-- Tier 5 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_OrbitalRefuse_Rank3"
-			Weight="16384%" />
+			Weight="524288%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_T4Tower"
-			Weight="8192%" />
+			Weight="131072%" />
 		<PowerChoice
 			PlayerPower="PlayerTech_Soviet_IronFortress"
-			Weight="4096%" />
+			Weight="65536%" />
 			
 		<OpeningMove
 			Name="SovietAirMarshall_MainLand_BRUTAL"
@@ -379,10 +379,6 @@
 			id="LandEmergencyDefense_MEDIUM"
 			State="LandEmergencyDefense_MEDIUM"
 			Difficulty="MEDIUM" />
-		<StrategicState
-			id="RepairImportantBridge"
-			State="RepairImportantBridge"
-			Difficulty="HARD BRUTAL" />
 		<StrategicState
 			id="RepairVehicleByFriendlyRepairTurretLand"
 			State="RepairVehicleByFriendlyRepairTurretLand"

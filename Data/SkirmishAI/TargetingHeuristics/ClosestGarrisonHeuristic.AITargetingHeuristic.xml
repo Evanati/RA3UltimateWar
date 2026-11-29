@@ -5,8 +5,8 @@
 		id="ClosestCivilianGarrisonHeuristic"
 		HeuristicType="NeutralGarrison"
 		VitalKindOf="GARRISON"
-		ForbiddenObjectStatus="REALLYDAMAGED CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED REALLYDAMAGED"
+		Relationship="SAME_PLAYER NEUTRAL"
 		Location="Land"
 		RequireUniqueTarget="false"
 		SortType="Distance"
@@ -15,8 +15,8 @@
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="UNDER_ATTACK"
-			PreferredBaseTypes="MAIN_BASE EXPANSION CAPTURED NO_BUILD_RADIUS"
+			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_NEWEST"/>
 	</AITargetingHeuristic>
 </AssetDeclaration>

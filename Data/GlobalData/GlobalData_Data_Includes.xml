@@ -10,10 +10,6 @@
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedBarracksExperienceLevels.ExperienceLevelTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedScoutInfantryDHExperienceLevels.ExperienceLevelTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedTransportHelicopterExperienceLevels.ExperienceLevelTemplate.xml"/>
-		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/ArtilleryDomeExperienceLevels.ExperienceLevelTemplate.xml"/>
-		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/DefensiveStructureTechStructureExperienceLevels.ExperienceLevelTemplate.xml"/>
-		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/EuropeCoastalGunExperienceLevels.ExperienceLevelTemplate.xml"/>
-		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/FloatingFortressMainGunExperienceLevels.ExperienceLevelTemplate.xml"/>
 		
 		<!-- Invisibility templates -->
 		<Include type="all" source="DATA:GlobalData/InvisibilityTemplates/AlliedBomberAircraftNonDamagedStealth.InvisibilityTemplate.xml"/>
@@ -28,6 +24,7 @@
 		<Include type="all" source="DATA:GlobalData/LocomotorTemplates/HumanReactiveLocomotor.LocomotorTemplate.xml"/>
 		
 		<!-- Logic commands -->
+		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_EvacuateAlliedTransportHelicopter.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedBaseDefenseMGT.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedBaseDefenseRT.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedBomberAircraftStealth.LogicCommand.xml"/>
@@ -36,18 +33,19 @@
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_PackSovietSurveyor.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ToggleAlliedEngineerHeal.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ToggleAUSniperGetDownSpecialPower.LogicCommand.xml"/>
-		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_UnpackSovietSurveyor.LogicCommand.xml"/>
 	
 		<!-- Logic command sets -->
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedAirfieldCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedBarracksCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedConstructionYardCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedNewCraneCommandSet.LogicCommandSet.xml"/>	
+		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedTransportHelicopterCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/JapanConstructionYardCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/JapanNavalYardCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/JapanWarFactoryCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/SovietConstructionYardCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/SovietCraneCommandSet.LogicCommandSet.xml"/>
+		<Include type="all" source="DATA:GlobalData/LogicCommandSets/SovietOutpostCommandSet.LogicCommandSet.xml"/>
 		
 		<!-- Special power templates -->
 		<Include type="all" source="DATA:GlobalData/SpecialPowerTemplates/SpecialPower_SurveyorPackReplaceSelf.SpecialPowerTemplate.xml"/>
