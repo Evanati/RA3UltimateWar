@@ -596,7 +596,8 @@
 		<Behaviors>
 			<StealthDetectorUpdate
 				id="ModuleTag_StealthDetect"
-				DetectionRange="400" />
+				DetectionRange="400" 
+				ExtraForbiddenKindOf="AIRCRAFT" />
 			<WeaponSetUpdate
 				id="ModuleTag_WeaponSetUpdate">
 				<WeaponSlotHardpoint

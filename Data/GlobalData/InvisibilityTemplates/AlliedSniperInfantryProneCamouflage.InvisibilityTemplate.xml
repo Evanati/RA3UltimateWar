@@ -5,10 +5,10 @@
 		id="AlliedSniperInfantryProneCamouflage"
 		Options="UNTOGGLE_HIDDEN_WHEN_LEAVING_STEALTH DISCONTINUE_WHEN_REVEALED ALLOW_NEAR_TREES"
 		InvisibilityType="CAMOUFLAGE"
-		CamouflageLevel="2"
+		CamouflageLevel="1"
 		RequiredStatus="GENERIC_TOGGLE_STATE"
 		ForbiddenStatus="INSIDE_GARRISON LIFTED_INTO_AIR UNDER_FROZEN"
-		HintDetectableStates="IS_FIRING_WEAPON IS_ATTACKING GROUND_LOCOMOTOR_ACTIVE"
+		HintDetectableStates="IS_FIRING_WEAPON IS_ATTACKING ABSORBED_DAMAGE GROUND_LOCOMOTOR_ACTIVE"
 		NoStealthForAttackWindow="5s"
 		EnteringStealthFX="FX_None"
 		LeavingStealthFX="FX_None" />
