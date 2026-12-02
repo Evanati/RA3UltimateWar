@@ -49,10 +49,10 @@
 
 	<WeaponTemplate
 		id="AlliedBomberAircraftStealthBombWarhead"
-		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
-		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="NOT_ATTRACTED_BY_MAGNETS"
 		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
-        Flags="NOT_ATTRACTED_BY_MAGNETS">
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS">
 		
 		<Nuggets>
 			<DamageNugget

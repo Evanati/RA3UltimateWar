@@ -542,7 +542,7 @@
 				IncludeOwnDefenses="true"
 				IncludeEnemyDefenses="false" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="false" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -592,7 +592,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -643,7 +643,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -693,7 +693,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -707,12 +707,17 @@
 		<BuildEntry
 			Build="AlliedBaseDefenseRT"
 			Heuristic="FEWEST_UNIT"
-			CountModifier="0.75"/>
+			CountModifier="0.25"/>
 	
 		<BuildEntry
 			Build="AlliedBaseDefense"
 			Heuristic="FEWEST_UNIT"
 			CountModifier="8.0"/>
+			
+		<BuildEntry
+			Build="AlliedBaseDefenseAdvanced"
+			Heuristic="FEWEST_UNIT"
+			CountModifier="0.5"/>
 	
 		<BuildEntry
 			Build="ABWeatherControl"
@@ -751,11 +756,11 @@
 		<BuildEntry
 			Build="AlliedBaseDefenseMGT"
 			Heuristic="FEWEST_UNIT"
-			CountModifier="2.5"/>
+			CountModifier="0.25"/>
 	
 		<BuildEntry
 			Build="AlliedBaseDefense"
 			Heuristic="FEWEST_UNIT"
-			CountModifier="7.5"/>
+			CountModifier="0.75"/>
 	</AIBuildStateDefinition>
 </AssetDeclaration>

@@ -48,7 +48,7 @@
 					</Filter>
 				</DamageScalarDetails>
 				<DamageScalarDetails
-					Scalar="125%">
+					Scalar="135%">
 					<Filter
 						Rule="NONE"
 						Relationship="ALLIES ENEMIES NEUTRAL">
@@ -59,7 +59,7 @@
 					</Filter>
 				</DamageScalarDetails>
 				<DamageScalarDetails
-					Scalar="150%">
+					Scalar="170%">
 					<Filter
 						Rule="NONE"
 						Relationship="ALLIES ENEMIES NEUTRAL">

@@ -66,6 +66,7 @@
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/AlliedFighterAircraftStealthCannonWeapon.WeaponTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/AlliedSniperInfantryWeapon.WeaponTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/DefensiveTechStructureRockets.WeaponTemplate.xml"/>
+		<Include type="all" source="DATA:GlobalData/WeaponTemplates/JapanAntiVehicleVehicleTech2MachineGun.WeaponTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/ParticleAcceleratorFinalWeapon.WeaponTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/SovietHeavyWalkerRocketWeaponWarhead.WeaponTemplate.xml"/>
     </Includes>

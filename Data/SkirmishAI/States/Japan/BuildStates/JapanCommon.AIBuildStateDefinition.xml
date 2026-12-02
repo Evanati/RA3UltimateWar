@@ -440,7 +440,7 @@
 				IncludeOwnDefenses="true"
 				IncludeEnemyDefenses="false" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="false" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -480,7 +480,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -488,46 +488,6 @@
 					Relationship="ENEMIES"
 					Include="INFANTRY VEHICLE AMPHIBIOUS"
 					Exclude="SHIP AIRCRAFT">
-				</EnemyFilter>
-			</EnemyNearbyHeuristic>
-		</Heuristic>
-		
-		<BuildEntry 
-			Build="JapanBaseDefenseEgg" 
-			Heuristic="FEWEST_UNIT"
-			CountModifier="5.5"/>
-			
-		<BuildEntry 
-			Build="JapanBaseDefenseAdvancedEgg" 
-			Heuristic="FEWEST_UNIT"
-			CountModifier="3.75"/>
-			
-		<BuildEntry 
-			Build="JapanNewTower" 
-			Heuristic="FEWEST_UNIT"
-			CountModifier="0.75"/>
-	</AIBuildStateDefinition>
-	
-	<AIBuildStateDefinition 
-		id="JapanDefenseNavalAttackBuildState">
-	
-		<Heuristic>
-			<OpeningMoveHeuristic
-				Complete="true" />
-			<IsBuildingHeuristic 
-				KindOf="FS_FACTORY FS_TECHNOLOGY SUPER_WEAPON" 
-				PassIfBuilding="false"/>
-			<IncomeAdvantageHeuristic
-				Value="0.1"
-				Above="true" />
-			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
-				EnemyNearby="true" 
-				MinEnemyValue="5000">
-				<EnemyFilter
-					Rule="ANY"
-					Relationship="ENEMIES"
-					Include="SHIP AMPHIBIOUS">
 				</EnemyFilter>
 			</EnemyNearbyHeuristic>
 		</Heuristic>
@@ -549,6 +509,46 @@
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition 
+		id="JapanDefenseNavalAttackBuildState">
+	
+		<Heuristic>
+			<OpeningMoveHeuristic
+				Complete="true" />
+			<IsBuildingHeuristic 
+				KindOf="FS_FACTORY FS_TECHNOLOGY SUPER_WEAPON" 
+				PassIfBuilding="false"/>
+			<IncomeAdvantageHeuristic
+				Value="0.1"
+				Above="true" />
+			<EnemyNearbyHeuristic 
+				Distance="1500.0" 
+				EnemyNearby="true" 
+				MinEnemyValue="5000">
+				<EnemyFilter
+					Rule="ANY"
+					Relationship="ENEMIES"
+					Include="SHIP AMPHIBIOUS">
+				</EnemyFilter>
+			</EnemyNearbyHeuristic>
+		</Heuristic>
+		
+		<BuildEntry 
+			Build="JapanBaseDefenseEgg" 
+			Heuristic="FEWEST_UNIT"
+			CountModifier="5.0"/>
+			
+		<BuildEntry 
+			Build="JapanBaseDefenseAdvancedEgg" 
+			Heuristic="FEWEST_UNIT"
+			CountModifier="4.0"/>
+			
+		<BuildEntry 
+			Build="JapanNewTower" 
+			Heuristic="FEWEST_UNIT"
+			CountModifier="1.0"/>
+	</AIBuildStateDefinition>
+	
+	<AIBuildStateDefinition 
 		id="JapanDefenseAerialAttackBuildState">
 	
 		<Heuristic>
@@ -561,7 +561,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -575,12 +575,17 @@
 		<BuildEntry 
 			Build="JapanBaseDefenseEgg" 
 			Heuristic="FEWEST_UNIT"
-			CountModifier="8.75"/>
+			CountModifier="7.5"/>
+			
+		<BuildEntry 
+			Build="JapanBaseDefenseAdvancedEgg" 
+			Heuristic="FEWEST_UNIT"
+			CountModifier="1.5"/>
 			
 		<BuildEntry 
 			Build="JapanNewTower" 
 			Heuristic="FEWEST_UNIT"
-			CountModifier="1.25"/>
+			CountModifier="1.0"/>
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition 
@@ -614,6 +619,6 @@
 		<BuildEntry 
 			Build="JapanBaseDefenseEgg" 
 			Heuristic="FEWEST_UNIT"
-			CountModifier="10.0"/>
+			CountModifier="1.0"/>
 	</AIBuildStateDefinition>
 </AssetDeclaration>
