@@ -104,6 +104,7 @@
 				PartitionFilterTestType="EXTENTS_3D"
 				Radius="0"
 				AttributeModifierName="AttributeModifier_JPAVV2_FireOn"
+				AttributeModifierOwnerName="AttributeModifier_JPAVV2_FireOn"
 				DamageFXType="GDI_CANNON"
 				DamageArc="360d" />
 		</Nuggets>
@@ -212,6 +213,7 @@
 				PartitionFilterTestType="EXTENTS_3D"
 				Radius="0"
 				AttributeModifierName="AttributeModifier_JPAVV2_FireOn"
+				AttributeModifierOwnerName="AttributeModifier_JPAVV2_FireOn"
 				DamageFXType="GDI_CANNON"
 				DamageArc="360d" />
 		</Nuggets>

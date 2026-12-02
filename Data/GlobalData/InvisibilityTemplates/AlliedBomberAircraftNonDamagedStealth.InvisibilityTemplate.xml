@@ -3,11 +3,10 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset">
 	<InvisibilityTemplate
 		id="AlliedBomberAircraftNonDamagedStealth"
-		Options="UNTOGGLE_HIDDEN_WHEN_LEAVING_STEALTH DISCONTINUE_WHEN_REVEALED"
+		Options="DISCONTINUE_WHEN_REVEALED"
 		InvisibilityType="STEALTH"
-		RequiredStatus="AIRBORNE_TARGET ENGAGED"
-		ForbiddenStatus="REALLYDAMAGED AFLAME TARGETED_FOR_REPAIR IS_LEAVING_FACTORY LANDING_IN_PROGRESS PARKED_AT_AIRFIELD"
-		HintDetectableStates="IS_FIRING_WEAPON IS_ATTACKING USING_ABILITY"
+		RequiredStatus="AIRBORNE_TARGET IS_ENGAGED"
+		ForbiddenStatus="IS_FIRING_WEAPON USING_ABILITY AFLAME REALLYDAMAGED"
 		NoStealthForAttackWindow="10s"
 		EnteringStealthFX="FX_None"
 		LeavingStealthFX="FX_None" />
