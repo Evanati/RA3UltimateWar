@@ -3765,7 +3765,7 @@
 	End
 	
 	Desc:AlliedTransportHelicopterEvacuate
-		"Land on the surface to evacuate all passengers from the helicopter."
+		"Drops off any infantry riding in the passenger cabin."
 	End
 	
 // NeutralPowerPlant

@@ -318,13 +318,13 @@
 				<BroadcastObjectFilter
 					Rule="NONE"
 					Relationship="SAME_PLAYER"
-					StatusBitFlags="AIRBORNE_TARGET IS_ENGAGED"
-					StatusBitFlagsExclude="IS_FIRING_WEAPON USING_ABILITY AFLAME REALLYDAMAGED">
+					StatusBitFlags="AIRBORNE_TARGET"
+					StatusBitFlagsExclude="REALLYDAMAGED AFLAME IN_STASIS OUT_OF_PHASE">
 					<IncludeThing>AlliedBomberAircraftStealth</IncludeThing>
 				</BroadcastObjectFilter>
 				<ObjectStatusValidation
-					RequiredStatus="AIRBORNE_TARGET IS_ENGAGED"
-					ForbiddenStatus="IS_FIRING_WEAPON USING_ABILITY AFLAME REALLYDAMAGED" />
+					RequiredStatus="AIRBORNE_TARGET"
+					ForbiddenStatus="REALLYDAMAGED AFLAME IN_STASIS OUT_OF_PHASE" />
 			</InvisibilityBroadcastUpdate>
 			
 			<AttributeModifierUpgrade
@@ -460,7 +460,7 @@
 				NeedsRunway="false"
 				KeepsParkingSpaceWhenAirborne="true"
 				OutOfAmmoDamagePerSecond="1.5"
-				CirclesForAttack="true"
+				CirclesForAttack="false"
 				ReturnToBaseWhenVictimDead="true"
 				StateMachine="JetAIStateMachine">
 				<UnitAITargetChooserData

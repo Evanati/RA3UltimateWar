@@ -3,30 +3,50 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset">
 	<WeaponTemplate
 		id="AlliedBomberAircraftStealthBombWeapon"
-		AttackRange="50.0"
-		ContinueAttackRange="50.0"
-		ScaleAttackRangeByAmmoRemaining="true"
-		FinishAttackOnceStarted="false"
 		Flags="FORCE_EMPTY_ENTIRE_CLIP" 
-		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER ANTI_STRUCTURE"
 		ProjectileCollidesWith="STRUCTURES"
 		RadiusDamageAffects="ENEMIES"
+		AttackRange="50.0"
+		MinimumAttackRange="0"
+		ContinueAttackRange="50.0"
+		ContinuousFireOne="99999"
+		ContinuousFireTwo="99999"
+		ScaleAttackRangeByAmmoRemaining="true"
+		FinishAttackOnceStarted="true"
+		AcceptableAimDelta="180d"
+		MinTargetPitch="-180d"
+		MaxTargetPitch="180d"
+		IdleAfterFiringDelaySeconds="-1s"
+		HoldAfterFiringDelaySeconds="0s"
 		CanFireWhileMoving="true"
 		ClipSize="6"
+		PreAttackType="PER_SHOT"
+		ReAcquireDetailType="PER_SHOT"
 		AutoReloadsClip="RETURN_TO_BASE"
-		FireSound="SOV_Kirov_BombDrop">
+		InstantLoadClipOnActivate="true"
+		UseCenterForRangeCheck="false"
+		CheckStatusFlagsInRangeChecks="true"
+		ScatterIndependently="false"
+		ScaleWeaponSpeed="false"
+		IgnoresContactPoints="false"
+		VirtualDamage="NONE"
+		FireSound="SOV_Kirov_BombDrop"
+		ShouldPlayUnderAttackEvaEvent="true"
+		ShouldPlayTargetDeadEvaEvent="true">
 		
 		<FiringDuration
-			MinSeconds=".25s"
-			MaxSeconds=".25s" />
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
 		<ClipReloadTime
 			MinSeconds="15.0s"
 			MaxSeconds="15.0s" />
 		<WeaponAiHintInfo
-			MaxSpeedOfTarget="25.0" />
+			MaxSpeedOfTarget="40.0" />
 			
 		<Nuggets>
 			<ProjectileNugget
+				PartitionFilterTestType="EXTENTS_3D"
 				ProjectileTemplate="AlliedBomberAircraftBombProjectile"
 				WarheadTemplate="AlliedBomberAircraftStealthBombWarhead">
 				<VeterancyProjectiles
@@ -50,7 +70,7 @@
 	<WeaponTemplate
 		id="AlliedBomberAircraftStealthBombWarhead"
 		Flags="NOT_ATTRACTED_BY_MAGNETS"
-		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER ANTI_STRUCTURE"
 		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
 		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS">
 		

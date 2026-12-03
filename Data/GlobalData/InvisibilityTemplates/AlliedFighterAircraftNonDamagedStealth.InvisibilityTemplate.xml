@@ -3,10 +3,12 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset">
 	<InvisibilityTemplate
 		id="AlliedFighterAircraftNonDamagedStealth"
-		Options="DISCONTINUE_WHEN_REVEALED"
+		Options="UNTOGGLE_HIDDEN_WHEN_LEAVING_STEALTH DISCONTINUE_WHEN_REVEALED"
 		InvisibilityType="STEALTH"
-		RequiredStatus="AIRBORNE_TARGET IS_ENGAGED"
-		ForbiddenStatus="IS_FIRING_WEAPON AFLAME REALLYDAMAGED"
+		RequiredStatus="AIRBORNE_TARGET"
+		ForbiddenStatus="REALLYDAMAGED AFLAME IN_STASIS OUT_OF_PHASE"
+		ForbiddenConditions="SMOLDERING"
+		HintDetectableStates="IS_FIRING_WEAPON TARGETED_FOR_REPAIR"
 		NoStealthForAttackWindow="10s"
 		EnteringStealthFX="FX_None"
 		LeavingStealthFX="FX_None" />

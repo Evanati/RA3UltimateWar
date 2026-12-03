@@ -318,13 +318,13 @@
 				<BroadcastObjectFilter
 					Rule="NONE"
 					Relationship="SAME_PLAYER"
-					StatusBitFlags="AIRBORNE_TARGET IS_ENGAGED"
-					StatusBitFlagsExclude="IS_FIRING_WEAPON AFLAME REALLYDAMAGED">
+					StatusBitFlags="AIRBORNE_TARGET"
+					StatusBitFlagsExclude="REALLYDAMAGED AFLAME IN_STASIS OUT_OF_PHASE">
 					<IncludeThing>AlliedFighterAircraftStealth</IncludeThing>
 				</BroadcastObjectFilter>
 				<ObjectStatusValidation
-					RequiredStatus="AIRBORNE_TARGET IS_ENGAGED"
-					ForbiddenStatus="IS_FIRING_WEAPON AFLAME REALLYDAMAGED" />
+					RequiredStatus="AIRBORNE_TARGET"
+					ForbiddenStatus="REALLYDAMAGED AFLAME IN_STASIS OUT_OF_PHASE" />
 			</InvisibilityBroadcastUpdate>
 			
 			<AttributeModifierUpgrade

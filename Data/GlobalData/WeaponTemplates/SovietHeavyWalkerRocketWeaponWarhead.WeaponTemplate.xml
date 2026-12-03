@@ -41,6 +41,7 @@
 					<Filter
 						Rule="NONE"
 						Relationship="ALLIES ENEMIES NEUTRAL">
+						<IncludeThing>AlliedTransportHelicopter</IncludeThing>
 						<IncludeThing>AlliedAntiGroundAircraft</IncludeThing>
 						<IncludeThing>AlliedSupportAircraft</IncludeThing>
 						<IncludeThing>Paladin</IncludeThing>

@@ -73,7 +73,7 @@
 		<DisplayName
 			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:AlliedScoutInfantryDH</DisplayName>
 		<ObjectResourceInfo>
-			<BuildCost Account="=$ACCOUNT_ORE" Amount="85"/>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="90"/>
 		</ObjectResourceInfo>
 		<ArmorSet
 			id="DefaultArmorSet"

@@ -4,5 +4,8 @@
     <Includes>
 		<!-- Structures -->
 		<Include type="all" source="DATA:Japan/Structures/JapanBaseDefense.GameObject.xml"/>
+		
+		<!-- Units -->
+		<Include type="all" source="DATA:Japan/Units/JapanNavyScoutShip.GameObject.xml"/>
     </Includes>
 </AssetDeclaration>

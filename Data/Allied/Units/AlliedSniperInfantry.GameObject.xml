@@ -204,7 +204,7 @@
 		<ObjectResourceInfo>
 			<BuildCost
 				Account="=$ACCOUNT_ORE" 
-				Amount="280" />
+				Amount="285" />
 		</ObjectResourceInfo>
 		
 		<ArmorSet
@@ -2063,13 +2063,13 @@
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedSniperInfantryWeaponStanding"
-						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE INSIDE_GARRISON" />
+						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE USER_3 INSIDE_GARRISON" />
 						
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedSniperInfantryWeaponProne"
 						ObjectStatus="GENERIC_TOGGLE_STATE" 
-						ForbiddenObjectStatus="INSIDE_GARRISON" />
+						ForbiddenObjectStatus="USER_3 INSIDE_GARRISON" />
 						
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
