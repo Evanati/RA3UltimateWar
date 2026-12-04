@@ -4,6 +4,7 @@
     <Includes>	
 		<!-- Attribute modifiers -->
 		<Include type="all" source="DATA:GlobalData/AttributeModifiers/AttributeModifier_AuSniperGetdown.AttributeModifier.xml"/>
+		<Include type="all" source="DATA:GlobalData/AttributeModifiers/AttributeModifier_AUSniperTransformation.AttributeModifier.xml"/>
 		
 		<!-- Experience level templates -->
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedBaseDefenseMGTExperienceLevels.ExperienceLevelTemplate.xml"/>

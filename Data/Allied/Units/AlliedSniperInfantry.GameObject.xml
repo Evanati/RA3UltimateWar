@@ -2059,17 +2059,18 @@
 				id="ModuleTag_WeaponSetUpdate">
 				<WeaponSlotHardpoint
 					ID="1"
-					AllowInterleavedFiring="false">
+					AllowInterleavedFiring="false"
+					WeaponChoiceCriteria="PREFER_LONGEST_RANGE">
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedSniperInfantryWeaponStanding"
-						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE USER_3 INSIDE_GARRISON" />
+						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE INSIDE_GARRISON" />
 						
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedSniperInfantryWeaponProne"
 						ObjectStatus="GENERIC_TOGGLE_STATE" 
-						ForbiddenObjectStatus="USER_3 INSIDE_GARRISON" />
+						ForbiddenObjectStatus="INSIDE_GARRISON" />
 						
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
@@ -2242,6 +2243,8 @@
 			<SpecialPower
 				id="ModuleTag_ToggleAUSniperGetDown_SpecialPower"
 				SpecialPowerTemplate="SpecialPower_ToggleAUSniperGetDown"
+				StartsPaused="true"
+				IdleWhenStartingPower="true"
 				UpdateModuleStartsAttack="true" />
 			
 			<ToggleStatusSpecialAbilityUpdate
@@ -2298,12 +2301,12 @@
 					Rule="NONE"
 					Relationship="SAME_PLAYER"
 					StatusBitFlags="GENERIC_TOGGLE_STATE"
-					StatusBitFlagsExclude="INSIDE_GARRISON LIFTED_INTO_AIR UNDER_FROZEN">
+					StatusBitFlagsExclude="IS_FIRING_WEAPON INSIDE_GARRISON LIFTED_INTO_AIR UNDER_FROZEN">
 					<IncludeThing>AlliedSniperInfantry</IncludeThing>
 				</BroadcastObjectFilter>
 				<ObjectStatusValidation
 					RequiredStatus="GENERIC_TOGGLE_STATE"
-					ForbiddenStatus="INSIDE_GARRISON LIFTED_INTO_AIR UNDER_FROZEN" />
+					ForbiddenStatus="IS_FIRING_WEAPON INSIDE_GARRISON LIFTED_INTO_AIR UNDER_FROZEN" />
 			</InvisibilityBroadcastUpdate>
 			
 			<RunOffMapBehavior

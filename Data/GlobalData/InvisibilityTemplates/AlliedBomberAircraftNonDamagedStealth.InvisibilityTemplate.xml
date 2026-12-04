@@ -5,10 +5,10 @@
 		id="AlliedBomberAircraftNonDamagedStealth"
 		Options="UNTOGGLE_HIDDEN_WHEN_LEAVING_STEALTH DISCONTINUE_WHEN_REVEALED"
 		InvisibilityType="STEALTH"
-		RequiredStatus="AIRBORNE_TARGET"
-		ForbiddenStatus="REALLYDAMAGED AFLAME IN_STASIS OUT_OF_PHASE"
+		RequiredStatus="FOLLOWING_THROUGH"
+		ForbiddenStatus="REALLYDAMAGED AFLAME"
 		ForbiddenConditions="SMOLDERING"
-		HintDetectableStates="IS_FIRING_WEAPON USING_ABILITY TARGETED_FOR_REPAIR"
+		HintDetectableStates="IS_ATTACKING USING_ABILITY TARGETED_FOR_REPAIR"
 		NoStealthForAttackWindow="10s"
 		EnteringStealthFX="FX_None"
 		LeavingStealthFX="FX_None" />

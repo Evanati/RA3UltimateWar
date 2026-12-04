@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Includes>
+		<!-- Containers -->
+		<Include type="all" source="ART:Soviet/Structures/SovietBaseDefenseAdvanced/Containers/SBDA_STEALTH_EFFECTS_CTR.w3x" />
+		
+		<!-- Hierarchies -->
+		<Include type="all" source="ART:Soviet/Structures/SovietBaseDefenseAdvanced/Hierarchies/SBDA_STEALTH_EFFECTS_HRC.w3x" />
+    </Includes>
+</AssetDeclaration>

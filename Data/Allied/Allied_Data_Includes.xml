@@ -8,6 +8,7 @@
 		<!-- Structures -->
 		<Include type="all" source="DATA:Allied/Structures/AlliedBarracks.GameObject.xml"/>
 		<Include type="all" source="DATA:Allied/Structures/AlliedBaseDefense.GameObject.xml"/>
+		<Include type="all" source="DATA:Allied/Structures/AlliedBaseDefenseAdvanced.GameObject.xml"/>
 		<Include type="all" source="DATA:Allied/Structures/AlliedBaseDefenseMGT.GameObject.xml"/>
 		<Include type="all" source="DATA:Allied/Structures/AlliedBaseDefenseRT.GameObject.xml"/>
 		<Include type="all" source="DATA:Allied/Structures/AlliedOutpost.GameObject.xml"/>
