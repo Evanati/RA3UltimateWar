@@ -16,7 +16,7 @@
 	<GameObject
 		id="AlliedBaseDefense"
 		inheritFrom="BaseStructure"
-		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +POWERED +COVER +HIDE_IF_FOGGED"
+		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +POWERED +COVER +HIDE_IF_FOGGED +ACTIVATE_AFTER_UNPACK"
 		Description="Desc:AlliedBaseDefense"
 		TypeDescription="Type:AlliedBaseDefense"
 		RadarPriority="STRUCTURE"
@@ -574,9 +574,9 @@
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
 					<Script>
+						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
-						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_01")
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_03")
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_02")
@@ -733,65 +733,6 @@
 						OnlyIfOnLand="false" />
 				</ModelConditionState>
 			</ScriptedModelDraw>
-			
-			<SpotlightDraw
-				id="ModuleTag_Draw_Spotlight"
-				InitialRecoilSpeed="2"
-				MaxRecoilDistance="3"
-				RecoilDamping="0.4"
-				RecoilSettleSpeed="0.065"
-				MinLODRequired="LOW"
-				AttachToBoneInAnotherModule="Bone_ABBDSPOTLIGHT"
-				HighDetailLODThreshold="0"
-				LowDetailLODThreshold="0"
-				AlphaCameraFadeOuterRadius="0"
-				AlphaCameraFadeInnerRadius="0"
-				AlphaCameraAtInnerRadius="100%"
-				BirthFadeTime="0"
-				OkToChangeModelColor="true"
-				AnimationsRequirePower="true"
-				UseYAxisForTurretRotation="false"
-				TrackMarksOnlyWhenCorneringQuickly="false"
-				UseProducerTexture="false"
-				NoRotate="false"
-				UseFiringArcRotation="false"
-				Selectable="true"
-				RandomTextureFixedRandomIndex="false"
-				ParticleBonesCheckDrawable="false"
-				ShadowForceDisable="false"
-				SwitchModelLODMode="false"
-				StaticModelLODMode="false"
-				ShowShadowWhileContained="false"
-				MultiPlayerOnly="false"
-				AffectedByStealth="true"
-				InvertStealthOpacity="false"
-				HighDetailOnly="false"
-				RefreshTime="2s"
-				SweepTime="1s">
-				<ModelConditionState
-					ParseCondStateType="PARSE_DEFAULT"
-					RetainSubObjects="false">
-					<Model
-						Name="ALLIEDOUTPOSTSPOT_SKN.FXSPOTLIGHTNEW"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="UNDERPOWERED"
-					RetainSubObjects="false">
-					<Model
-						Name="ALLIEDOUTPOSTSPOT_SKN.FXSPOTLIGHTNEW"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="BUILD_PLACEMENT_CURSOR"
-					RetainSubObjects="false">
-					<Model
-						Name="ALLIEDOUTPOSTSPOT_SKN.FXSPOTLIGHTNEW"
-						ExtraMesh="false" />
-				</ModelConditionState>
-			</SpotlightDraw>
 		</Draws>
 		
 		<Behaviors>

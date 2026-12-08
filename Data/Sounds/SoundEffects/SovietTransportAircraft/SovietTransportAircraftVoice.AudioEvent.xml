@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Includes>	
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/SovietTransportAircraft_Audio_Includes.xml"/>
+		
+		<!-- Base Object -->
+		<Include type="instance" source="DATA:BaseObjects/AudioEvents/BaseUnitResponse.AudioEvent.xml"/>
+    </Includes>
+	
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceAttack"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiAtka</Sound>
+		<Sound>SUIronWing_VoiAtkb</Sound>
+		<Sound>SUIronWing_VoiAtkc</Sound>
+		<Sound>SUIronWing_VoiAtkd</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceCreate"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiCreata</Sound>
+		<Sound>SUIronWing_VoiCreatb</Sound>
+		<Sound>SUIronWing_VoiCreatc</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceDie"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiDiea</Sound>
+		<Sound>SUIronWing_VoiDieb</Sound>
+		<Sound>SUIronWing_VoiDiec</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceEnterFailed"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiEmptySelecta</Sound>
+		<Sound>SUIronWing_VoiEmptySelectb</Sound>
+		<Sound>SUIronWing_VoiEmptySelectc</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceMove"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiMovea</Sound>
+		<Sound>SUIronWing_VoiMoveb</Sound>
+		<Sound>SUIronWing_VoiMovec</Sound>
+		<Sound>SUIronWing_VoiMoved</Sound>
+		<Sound>SUIronWing_VoiMovee</Sound>
+		<Sound>SUIronWing_VoiMovef</Sound>
+		<Sound>SUIronWing_VoiMoveg</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceMoveAttack"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiAtka</Sound>
+		<Sound>SUIronWing_VoiAtkb</Sound>
+		<Sound>SUIronWing_VoiAtkc</Sound>
+		<Sound>SUIronWing_VoiAtkd</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceRepair"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiRepairSelecta</Sound>
+		<Sound>SUIronWing_VoiRepairSelectb</Sound>
+		<Sound>SUIronWing_VoiRepairSelectc</Sound>
+		<Sound>SUIronWing_VoiRepairSelectd</Sound>
+		<Sound>SUIronWing_VoiRepairSelecte</Sound>
+		<Sound>SUIronWing_VoiRepairSelectf</Sound>
+		<Sound>SUIronWing_VoiRepairSelectg</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceRetreat"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiReta</Sound>
+		<Sound>SUIronWing_VoiRetb</Sound>
+		<Sound>SUIronWing_VoiRetc</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceSelect"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiSelecta</Sound>
+		<Sound>SUIronWing_VoiSelectb</Sound>
+		<Sound>SUIronWing_VoiSelectc</Sound>
+		<Sound>SUIronWing_VoiSelectd</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceSelectBattle"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiSelecta</Sound>
+		<Sound>SUIronWing_VoiSelectb</Sound>
+		<Sound>SUIronWing_VoiSelectc</Sound>
+		<Sound>SUIronWing_VoiSelectd</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceSelectLoaded"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiLoadedSelecta</Sound>
+		<Sound>SUIronWing_VoiLoadedSelectb</Sound>
+		<Sound>SUIronWing_VoiLoadedSelectc</Sound>
+		<Sound>SUIronWing_VoiVeLoadedSelecta</Sound>
+		<Sound>SUIronWing_VoiVeLoadedSelectb</Sound>
+		<Sound>SUIronWing_VoiVeLoadedSelectc</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceSelectUnderFire"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiSelUnderFira</Sound>
+		<Sound>SUIronWing_VoiSelUnderFirb</Sound>
+		<Sound>SUIronWing_VoiSelUnderFirc</Sound>
+		<Sound>SUIronWing_VoiSelUnderFird</Sound>
+		<Sound>SUIronWing_VoiSelUnderFire</Sound>
+		<Sound>SUIronWing_VoiSelUnderFirf</Sound>
+		<Sound>SUIronWing_VoiSelUnderFirg</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceSp"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiSPa</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+		id="SOV_TransportAircraft_VoiceUnload"
+		inheritFrom="BaseUnitResponse"
+		Volume="80"
+		VolumeShift="-5"
+		Limit="3"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		Priority="HIGH"
+		SubmixSlider="SOUNDFX">
+		<NonInterruptibleTime 
+			Low="1.0s" 
+			High="1.0s" />
+		<PitchShift
+			Low="10"
+			High="25" />
+			
+		<Sound>SUIronWing_VoiUnloada</Sound>
+		<Sound>SUIronWing_VoiUnloadb</Sound>
+		<Sound>SUIronWing_VoiUnloadc</Sound>
+		<Sound>SUIronWing_VoiUnloadd</Sound>
+	</AudioEvent>
+	
+	<Multisound id="SOV_TransportAircraft_VoiceSelectBattleMS">
+		<Subsound>SOV_Hind_Select</Subsound>
+		<Subsound>SOV_TransportAircraft_VoiceSelectBattle</Subsound>
+	</Multisound>
+	
+	<Multisound id="SOV_TransportAircraft_VoiceSelectMS">
+		<Subsound>SOV_Hind_Select</Subsound>
+		<Subsound>SOV_TransportAircraft_VoiceSelect</Subsound>
+	</Multisound>
+	
+	<Multisound id="SOV_TransportAircraft_VoiceSelectUnderFireMS">
+		<Subsound>SOV_Hind_Select</Subsound>
+		<Subsound>SOV_TransportAircraft_VoiceSelectUnderFire</Subsound>
+	</Multisound>
+	
+	<Multisound id="SOV_TransportAircraft_VoiceSpMS">
+		<Subsound>SOV_Hind_Select</Subsound>
+		<Subsound>SOV_TransportAircraft_VoiceSp</Subsound>
+	</Multisound>
+</AssetDeclaration>

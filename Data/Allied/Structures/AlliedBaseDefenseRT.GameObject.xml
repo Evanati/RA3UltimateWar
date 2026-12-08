@@ -241,9 +241,9 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER">
 					<Script>
+						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
-						CurDrawableHideSubObjectPermanently("Bib")
 					</Script>
 				</AnimationState>		
 			</ScriptedModelDraw>

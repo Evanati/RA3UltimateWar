@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Includes>	
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiAtka.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiAtkb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiAtkc.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiAtkd.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiCreata.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiCreatb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiCreatc.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiDiea.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiDieb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiDiec.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiEmptySelecta.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiEmptySelectb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiEmptySelectc.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiLoadedSelecta.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiLoadedSelectb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiLoadedSelectc.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiMovea.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiMoveb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiMovec.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiMoved.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiMovee.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiMovef.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiMoveg.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiRepairSelecta.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiRepairSelectb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiRepairSelectc.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiRepairSelectd.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiRepairSelecte.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiRepairSelectf.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiRepairSelectg.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiReta.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiRetb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiRetc.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelecta.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelectb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelectc.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelectd.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelUnderFira.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelUnderFirb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelUnderFirc.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelUnderFird.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelUnderFire.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelUnderFirf.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSelUnderFirg.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiSPa.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiUnloada.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiUnloadb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiUnloadc.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiUnloadd.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiVeLoadedSelecta.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiVeLoadedSelectb.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUIronWing_VoiVeLoadedSelectc.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUTransAirIdlaloop.AudioFile.xml"/>
+		<Include type="all" source="AUDIO:Soviet/Units/SovietTransportAircraft/Sounds/SUTransAirmoveloop.AudioFile.xml"/>
+    </Includes>
+</AssetDeclaration>

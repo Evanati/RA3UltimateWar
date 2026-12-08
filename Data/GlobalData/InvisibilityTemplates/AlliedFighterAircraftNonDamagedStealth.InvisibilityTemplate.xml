@@ -5,7 +5,7 @@
 		id="AlliedFighterAircraftNonDamagedStealth"
 		Options="UNTOGGLE_HIDDEN_WHEN_LEAVING_STEALTH DISCONTINUE_WHEN_REVEALED"
 		InvisibilityType="STEALTH"
-		RequiredStatus="FOLLOWING_THROUGH"
+		RequiredStatus="AIRBORNE_TARGET"
 		ForbiddenStatus="REALLYDAMAGED AFLAME"
 		ForbiddenConditions="SMOLDERING"
 		HintDetectableStates="IS_ATTACKING TARGETED_FOR_REPAIR"

@@ -318,12 +318,12 @@
 				<BroadcastObjectFilter
 					Rule="NONE"
 					Relationship="SAME_PLAYER"
-					StatusBitFlags="FOLLOWING_THROUGH"
+					StatusBitFlags="AIRBORNE_TARGET"
 					StatusBitFlagsExclude="REALLYDAMAGED AFLAME">
 					<IncludeThing>AlliedFighterAircraftStealth</IncludeThing>
 				</BroadcastObjectFilter>
 				<ObjectStatusValidation
-					RequiredStatus="FOLLOWING_THROUGH"
+					RequiredStatus="AIRBORNE_TARGET"
 					ForbiddenStatus="REALLYDAMAGED AFLAME" />
 			</InvisibilityBroadcastUpdate>
 			

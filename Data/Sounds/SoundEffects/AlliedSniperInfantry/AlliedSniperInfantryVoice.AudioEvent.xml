@@ -5,12 +5,12 @@
 		<Include type="all" source="AUDIO:Allied/Units/AlliedSniperInfantry/AlliedSniperInfantry_Audio_Includes.xml"/>
 		
 		<!-- Base Object -->
-		<Include type="instance" source="DATA:BaseObjects/AudioEvents/BaseSoundEffect.AudioEvent.xml"/>
+		<Include type="instance" source="DATA:BaseObjects/AudioEvents/BaseUnitResponse.AudioEvent.xml"/>
     </Includes>
 	
 	<AudioEvent
 		id="ALL_AuSniper_VoiceAttack"
-		inheritFrom="BaseSoundEffect"
+		inheritFrom="BaseUnitResponse"
 		Volume="80"
 		VolumeShift="-5"
 		Limit="3"
@@ -32,7 +32,7 @@
 	
 	<AudioEvent
 		id="ALL_AuSniper_VoiceCreate"
-		inheritFrom="BaseSoundEffect"
+		inheritFrom="BaseUnitResponse"
 		Volume="80"
 		VolumeShift="-5"
 		Limit="3"
@@ -52,7 +52,7 @@
 	
 	<AudioEvent
 		id="ALL_AuSniper_VoiceMove"
-		inheritFrom="BaseSoundEffect"
+		inheritFrom="BaseUnitResponse"
 		Volume="80"
 		VolumeShift="-5"
 		Limit="3"
@@ -73,7 +73,7 @@
 	
 	<AudioEvent
 		id="ALL_AuSniper_VoiceMoveAttack"
-		inheritFrom="BaseSoundEffect"
+		inheritFrom="BaseUnitResponse"
 		Volume="80"
 		VolumeShift="-5"
 		Limit="3"
@@ -93,7 +93,7 @@
 	
 	<AudioEvent
 		id="ALL_AuSniper_VoiceRetreat"
-		inheritFrom="BaseSoundEffect"
+		inheritFrom="BaseUnitResponse"
 		Volume="80"
 		VolumeShift="-5"
 		Limit="3"
@@ -113,7 +113,7 @@
 	
 	<AudioEvent
 		id="ALL_AuSniper_VoiceSelect"
-		inheritFrom="BaseSoundEffect"
+		inheritFrom="BaseUnitResponse"
 		Volume="80"
 		VolumeShift="-5"
 		Limit="3"
@@ -134,7 +134,7 @@
 	
 	<AudioEvent
 		id="ALL_AuSniper_VoiceSelectUnderFire"
-		inheritFrom="BaseSoundEffect"
+		inheritFrom="BaseUnitResponse"
 		Volume="80"
 		VolumeShift="-5"
 		Limit="3"
@@ -155,7 +155,7 @@
 	
 	<AudioEvent
 		id="ALL_AuSniper_VoiceSpecial"
-		inheritFrom="BaseSoundEffect"
+		inheritFrom="BaseUnitResponse"
 		Volume="80"
 		VolumeShift="-5"
 		Limit="3"

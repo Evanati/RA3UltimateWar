@@ -710,9 +710,9 @@
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
 					<Script>
+						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
-						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_01")
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_03")
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_02")
@@ -737,7 +737,7 @@
 				RecoilDamping="0.4"
 				RecoilSettleSpeed="0.065"
 				MinLODRequired="LOW"
-				ExtraPublicBone="BONE_ABDA_STEALTH_SCAN BONE_ABDA_STEALTH_SPOTLIGHT BONE_ABDA_STEALTH_BEACON"
+				ExtraPublicBone="BONE_ABDA_STEALTH_SCAN BONE_ABDA_STEALTH_BEACON"
 				HighDetailLODThreshold="0"
 				LowDetailLODThreshold="0"
 				AlphaCameraFadeOuterRadius="0"
@@ -912,8 +912,6 @@
 					Rule="NONE"
 					Relationship="ALLIES">
 					<IncludeThing>AlliedBaseDefenseAdvanced</IncludeThing>
-					<IncludeThing>AlliedAntiVehicleVehicleTech3</IncludeThing>
-					<IncludeThing>Paladin</IncludeThing>
 				</AcceptableFriends>
 			</NotifyWhenAttackingBehavior>
 			

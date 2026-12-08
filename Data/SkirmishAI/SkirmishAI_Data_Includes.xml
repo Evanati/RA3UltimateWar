@@ -59,6 +59,7 @@
 		<Include type="all" source="DATA:SkirmishAI/States/Soviet/BuildStates/SovietShockSpecialist.AIBuildStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietCapturePriorityTech.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietDefensiveGarrisons.AIStrategicStateDefinition.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietMassAirTransportAttack.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietNavalOutpostExpansionBase.AIStrategicStateDefinition.xml"/>
 			
 		<!-- Targeting heuristics -->

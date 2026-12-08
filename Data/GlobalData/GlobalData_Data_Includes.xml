@@ -25,12 +25,13 @@
 		<Include type="all" source="DATA:GlobalData/LocomotorTemplates/HumanReactiveLocomotor.LocomotorTemplate.xml"/>
 		
 		<!-- Logic commands -->
-		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_EvacuateAlliedTransportHelicopter.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedBaseDefenseMGT.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedBaseDefenseRT.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedBomberAircraftStealth.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedFighterAircraftStealth.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedTransportHelicopter.LogicCommand.xml"/>
+		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_EvacuateAlliedTransportHelicopter.LogicCommand.xml"/>
+		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_EvacuateSovietTransportAircraft.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_PackSovietSurveyor.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ToggleAlliedEngineerHeal.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ToggleAUSniperGetDownSpecialPower.LogicCommand.xml"/>
@@ -46,6 +47,7 @@
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/JapanWarFactoryCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/SovietConstructionYardCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/SovietCraneCommandSet.LogicCommandSet.xml"/>
+		<Include type="all" source="DATA:GlobalData/LogicCommandSets/SovietTransportAircraftCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/SovietOutpostCommandSet.LogicCommandSet.xml"/>
 		
 		<!-- Special power templates -->

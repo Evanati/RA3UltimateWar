@@ -287,9 +287,9 @@
 						AnimationMode="ONCE"
 						AnimationAbsoluteTime="2s"/>
 					<Script>
+						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
-						CurDrawableHideSubObjectPermanently("Bib")
 					</Script>
 				</AnimationState>
 				
@@ -659,7 +659,7 @@
 				RecoilDamping="0.4"
 				RecoilSettleSpeed="0.065"
 				MinLODRequired="LOW"
-				ExtraPublicBone="BONE_SBDA_STEALTH_SCAN BONE_SBDA_STEALTH_SPOTLIGHT BONE_SBDA_STEALTH_BEACON"
+				ExtraPublicBone="BONE_SBDA_STEALTH_SCAN BONE_SBDA_STEALTH_BEACON"
 				HighDetailLODThreshold="0"
 				LowDetailLODThreshold="0"
 				AlphaCameraFadeOuterRadius="0"
@@ -784,67 +784,6 @@
 					</Script>
 				</AnimationState>
 			</ScriptedModelDraw>
-			
-			<SpotlightDraw
-				id="ModuleTag_Draw_Stealth_Spotlight"
-				InitialRecoilSpeed="2"
-				MaxRecoilDistance="3"
-				RecoilDamping="0.4"
-				RecoilSettleSpeed="0.065"
-				MinLODRequired="LOW"
-				AttachToBoneInAnotherModule="BONE_SBDA_STEALTH_SPOTLIGHT"
-				HighDetailLODThreshold="0"
-				LowDetailLODThreshold="0"
-				AlphaCameraFadeOuterRadius="0"
-				AlphaCameraFadeInnerRadius="0"
-				AlphaCameraAtInnerRadius="100%"
-				BirthFadeTime="0"
-				OkToChangeModelColor="true"
-				AnimationsRequirePower="true"
-				UseYAxisForTurretRotation="false"
-				TrackMarksOnlyWhenCorneringQuickly="false"
-				UseProducerTexture="false"
-				NoRotate="true"
-				UseFiringArcRotation="false"
-				Selectable="true"
-				RandomTextureFixedRandomIndex="false"
-				ParticleBonesCheckDrawable="false"
-				ShadowForceDisable="false"
-				SwitchModelLODMode="false"
-				StaticModelLODMode="false"
-				ShowShadowWhileContained="false"
-				MultiPlayerOnly="false"
-				AffectedByStealth="true"
-				InvertStealthOpacity="false"
-				HighDetailOnly="false"
-				RefreshTime="2s"
-				SweepTime="1s">
-				<ModelConditionState
-					ParseCondStateType="PARSE_DEFAULT"
-					RetainSubObjects="false">
-					<Model
-						Name="ALLIEDOUTPOSTSPOT_SKN.FXSPOTLIGHTNEW"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="UNDERPOWERED"
-					RetainSubObjects="false">
-					<Model
-						Name="ALLIEDOUTPOSTSPOT_SKN.FXSPOTLIGHTNEW"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="BUILD_PLACEMENT_CURSOR"
-					RetainSubObjects="false">
-					<Model
-						Name="ALLIEDOUTPOSTSPOT_SKN.FXSPOTLIGHTNEW"
-						ExtraMesh="false" />
-				</ModelConditionState>
-			</SpotlightDraw>
 		</Draws>
 		
 		<Behaviors>
@@ -854,11 +793,13 @@
 					ID="1">
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
-						Template="SovietBaseDefenseAdvancedTeslaGun1" />
+						Template="SovietBaseDefenseAdvancedTeslaGun1"
+						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE" />
 						
 					<Weapon
 						Ordering="SECONDARY_WEAPON"
-						Template="SovietBaseDefenseAdvancedTeslaLinkGun1" />
+						Template="SovietBaseDefenseAdvancedTeslaLinkGun1"
+						ObjectStatus="GENERIC_TOGGLE_STATE" />
 				</WeaponSlotHardpoint>
 				
 				<WeaponSlotTurret
@@ -905,6 +846,7 @@
 
 			<AttackAssistResponseBehavior
 				id="ModuleTag_AttackAssistResponse"
+				ObjectStatus="GENERIC_TOGGLE_STATE"
 				WeaponSlotID="1"
 				WeaponSlotType="SECONDARY_WEAPON"/>
 				

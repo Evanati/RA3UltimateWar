@@ -7,5 +7,8 @@
 		<Include type="all" source="DATA:Soviet/Structures/SovietBaseDefenseAir.GameObject.xml"/>
 		<Include type="all" source="DATA:Soviet/Structures/SovietBaseDefenseGround.GameObject.xml"/>
 		<Include type="all" source="DATA:Soviet/Structures/SovietOutpost.GameObject.xml"/>
+		
+		<!-- Units -->
+		<Include type="all" source="DATA:Soviet/Units/SovietTransportAircraft.GameObject.xml"/>
     </Includes>
 </AssetDeclaration>

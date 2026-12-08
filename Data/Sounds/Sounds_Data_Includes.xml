@@ -5,5 +5,7 @@
 		<!-- Audio events -->
 		<Include type="all" source="DATA:Sounds/SoundEffects/AlliedSniperInfantry/AlliedSniperInfantryGun.AudioEvent.xml"/>
 		<Include type="all" source="DATA:Sounds/SoundEffects/AlliedSniperInfantry/AlliedSniperInfantryVoice.AudioEvent.xml"/>
+		<Include type="all" source="DATA:Sounds/SoundEffects/SovietTransportAircraft/SovietTransportAircraftMisc.AudioEvent.xml"/>
+		<Include type="all" source="DATA:Sounds/SoundEffects/SovietTransportAircraft/SovietTransportAircraftVoice.AudioEvent.xml"/>
     </Includes>
 </AssetDeclaration>

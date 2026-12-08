@@ -400,10 +400,6 @@
 			State="SickleHarrassment_New"
 			Difficulty="HARD BRUTAL" />
 		<StrategicState
-			id="SovietAirTransportInfantryHarrassment"
-			State="SovietAirTransportInfantryHarrassment"
-			Difficulty="EASY MEDIUM HARD BRUTAL" />
-		<StrategicState
 			id="SovietCaptureHighPriorityTech"
 			State="SovietCaptureHighPriorityTech"
 			Difficulty="EASY MEDIUM HARD BRUTAL"/>
@@ -431,6 +427,18 @@
 			id="SovietGrinderVehicleHarrassment"
 			State="SovietGrinderVehicleHarrassment"
 			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<StrategicState
+			id="SovietMassAirTransportHeavyAttack"
+			State="SovietMassAirTransportHeavyAttack"
+			Difficulty="BRUTAL" />
+		<StrategicState
+			id="SovietMassAirTransportLightAttack"
+			State="SovietMassAirTransportLightAttack"
+			Difficulty="MEDIUM HARD BRUTAL" />
+		<StrategicState
+			id="SovietMassAirTransportMediumAttack"
+			State="SovietMassAirTransportMediumAttack"
+			Difficulty="HARD BRUTAL" />
 		<StrategicState
 			id="SovietMortarcycleHarrassment"
 			State="SovietMortarcycleHarrassment"

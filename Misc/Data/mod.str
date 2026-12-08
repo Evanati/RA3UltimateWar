@@ -2436,22 +2436,7 @@
 	
 	Desc:AbilityPackSovietSurveyor
 		"Pack back into a mobile transportation that can travel to different locations."
-	End		
-	
-// SovietTransportAircraft
-	
-	Name:SovietTransportAircraft
-		"Iron Wing"
-	End
-	
-	Desc:SovietTransportAircraft
-		"Enormous transport aircraft, able to carry a large amount of troops and can provide emergency repair to nearby vehicles."
-	End	
-	
-	Type:SovietTransportAircraft
-		"Transport Aircraft"
-	End		
-
+	End			
 	
 // Japan Unit
 // JapanAntiInfantryInfantry
@@ -3793,3 +3778,16 @@
 	Type:PlayerPowerStratosphericBombing
 		"Area Bombardment / Aircrafts Upgrade"
 	End		
+	
+// SovietTransportAircraft
+	Name:SovietTransportAircraft
+		"Iron Wing"
+	End
+	
+	Desc:SovietTransportAircraft
+		"Enormous troop/vehicle transport aircraft. This flying monstrosity is able to carry upwards of 30 troops or 6 vehicles, and can provide emergency repair to nearby vehicles. Has no offensive capabilities."
+	End	
+	
+	Type:SovietTransportAircraft
+		"Transport Aircraft"
+	End	
