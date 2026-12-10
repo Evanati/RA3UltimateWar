@@ -4,6 +4,6 @@
     <Includes>	
 		<!-- Audio events -->
 		<Include type="all" source="DATA:BaseObjects/AudioEvents/BaseSoundEffect.AudioEvent.xml"/>
-		<Include type="all" source="DATA:BaseObjects/AudioEvents/BaseUnitReponse.AudioEvent.xml"/>
+		<Include type="all" source="DATA:BaseObjects/AudioEvents/BaseUnitResponse.AudioEvent.xml"/>
     </Includes>
 </AssetDeclaration>

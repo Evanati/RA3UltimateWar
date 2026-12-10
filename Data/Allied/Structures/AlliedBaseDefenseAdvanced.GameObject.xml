@@ -7,8 +7,6 @@
 		<Include type="all"	source="ART:ABBaseDefenseAdvanced_SKN.w3x" />
 		<Include type="all"	source="ART:ABBaseDefenseAdvanced_PATK.w3x" />
 		<Include type="all"	source="ART:ABBaseDefenseAdvanced_ATK.w3x" />
-		<Include type="all" source="ART:ABBaseDefense_Platform.w3x" />
-		<Include type="all"	source="ART:ABBaseDefense_Platform_BLD.w3x" />
 		<Include type="all"	source="ART:ABBaseDefenseAdvanced_BLD_SKN.w3x" />			
 		<Include type="all"	source="ART:ABBaseDefenseAdvanced_BLD_BLD.w3x" />
 		<Include type="all"	source="ART:ABBaseDefenseAdvanced_BLD_BLDW.w3x" />						
@@ -125,18 +123,6 @@
 						AnimationName="ABBaseDefenseAdvanced_BLD_BLDW"
 						AnimationMode="ONCE"
 						AnimationAbsoluteTime="2s" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_Med"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_Lights"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_Flash"
-						FollowBone="true" />
 				</AnimationState>
 				
 				<AnimationState
@@ -146,18 +132,6 @@
 						AnimationName="ABBaseDefenseAdvanced_BLD_BLD"
 						AnimationMode="ONCE"
 						AnimationAbsoluteTime="2s" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_Med"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_Lights"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_Flash"
-						FollowBone="true" />
 				</AnimationState>
 				
 				<AnimationState
@@ -209,234 +183,6 @@
                	</AnimationState>
 			</ScriptedModelDraw>
 
-			<!-- DRAW PLATFORM -->
-			<ScriptedModelDraw
-				id="ModuleTag_Draw_Platform"
-				InitialRecoilSpeed="2"
-				MaxRecoilDistance="3"
-				RecoilDamping="0.4"
-				RecoilSettleSpeed="0.065"
-				MinLODRequired="LOW"
-				HighDetailLODThreshold="0"
-				LowDetailLODThreshold="0"
-				AlphaCameraFadeOuterRadius="0"
-				AlphaCameraFadeInnerRadius="0"
-				AlphaCameraAtInnerRadius="100%"
-				BirthFadeTime="0"
-				OkToChangeModelColor="true"
-				AnimationsRequirePower="true"
-				UseYAxisForTurretRotation="false"
-				TrackMarksOnlyWhenCorneringQuickly="false"
-				UseProducerTexture="false"
-				NoRotate="false"
-				UseFiringArcRotation="false"
-				Selectable="true"
-				RandomTextureFixedRandomIndex="false"
-				ParticleBonesCheckDrawable="false"
-				ShadowForceDisable="false"
-				SwitchModelLODMode="false"
-				StaticModelLODMode="false"
-				ShowShadowWhileContained="false"
-				MultiPlayerOnly="false"
-				AffectedByStealth="true"
-				InvertStealthOpacity="false"
-				HighDetailOnly="false">
-				<ModelConditionState
-					ParseCondStateType="PARSE_DEFAULT"
-					RetainSubObjects="false">
-					<Model
-						Name="ABBaseDefense_Platform"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="SOLD"
-					RetainSubObjects="false">
-					<Model
-						Name="ABBaseDefense_Platform_BLD"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING"
-					RetainSubObjects="false">
-					<Model
-						Name="ABBaseDefense_Platform_BLD"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="IRONCURTAIN"
-					RetainSubObjects="false">
-					<Model
-						Name="ABBDAFX"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="FROZEN"
-					RetainSubObjects="false">
-					<Model
-						Name="ABBDAFX"
-						ExtraMesh="false" />
-					<ParticleSysBone
-						BoneName="None"
-						FXParticleSystemTemplate="BuildingFrozenMistC60x10x30"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="false"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="PARALYZED"
-					RetainSubObjects="false">
-					<Model
-						Name="ABBDAFX"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="REALLYDAMAGED"
-					RetainSubObjects="false">
-					<Model
-						Name="ABBDAFX"
-						ExtraMesh="false" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="VehicleDamaged_Small_Smoke"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="VehicleDamaged_Small_Fire"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="DAMAGED"
-					RetainSubObjects="false">
-					<Model
-						Name="ABBDAFX"
-						ExtraMesh="false" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="VehicleDamaged_Small_Smoke"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="Damaged_Sparks_Large"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-				</ModelConditionState>
-			</ScriptedModelDraw>			
-
-			<!-- DRAW LASER -->
-			<LaserDraw
-				id="ModuleTag_LaserDraw"
-				Texture1_UTile="1"
-				Texture1_VTile="1"
-				Texture1_UScrollRate="0.2"
-				Texture1_VScrollRate=".3"
-				Texture1_NumFrames="1"
-				Texture1_FrameRate="0"
-				Texture2_UTile="1"
-				Texture2_VTile="1"
-				Texture2_UScrollRate="-.2"
-				Texture2_VScrollRate="-.3"
-				Texture2_NumFrames="1"
-				Texture2_FrameRate="0"
-				LaserWidth="25"
-				WeaponSlotID="1"
-				LaserStateID="1">
-				<FXShader
-					ShaderName="Laser.fx"
-					TechniqueIndex="0">
-					<Constants>
-						<Texture
-							Name="Texture1">
-							<Value>FXAlliedPrismBeam</Value>
-						</Texture>
-						<Texture
-							Name="Texture2">
-							<Value>FXAlliedPrismBeam</Value>
-						</Texture>
-						<Float 
-							Name="ColorEmissive">
-							<Value>4.000000</Value>
-							<Value>4.000000</Value>
-							<Value>4.000000</Value>
-						</Float>            
-					</Constants>
-				</FXShader>
-			</LaserDraw>
-
-			<LaserDraw
-				id="ModuleTag_LaserLinkDraw"
-				Texture1_UTile="1"
-				Texture1_VTile="1"
-				Texture1_UScrollRate="0.2"
-				Texture1_VScrollRate=".3"
-				Texture1_NumFrames="1"
-				Texture1_FrameRate="0"
-				Texture2_UTile="1"
-				Texture2_VTile="1"
-				Texture2_UScrollRate="-.2"
-				Texture2_VScrollRate="-.3"
-				Texture2_NumFrames="1"
-				Texture2_FrameRate="0"
-				LaserWidth="25"
-				WeaponSlotID="1"
-				LaserStateID="2">
-				<FXShader
-					ShaderName="Laser.fx"
-					TechniqueIndex="0">
-					<Constants>
-						<Texture
-							Name="Texture1">
-							<Value>FXAlliedPrismBeam</Value>
-						</Texture>
-						<Texture
-							Name="Texture2">
-							<Value>FXAlliedPrismBeam</Value>
-						</Texture>
-						<Float 
-							Name="ColorEmissive">
-							<Value>4.000000</Value>
-							<Value>4.000000</Value>
-							<Value>4.000000</Value>
-						</Float>
-					</Constants>
-				</FXShader>
-			</LaserDraw>
-			
 			<!-- DRAW TORPEDO SYSTEM -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Torpedo_System"
@@ -728,7 +474,235 @@
 					</Script>
 				</AnimationState>
 			</ScriptedModelDraw>
-			
+
+			<!-- DRAW LASERS -->
+			<LaserDraw
+				id="ModuleTag_Draw_Laser"
+				Texture1_UTile="1"
+				Texture1_VTile="1"
+				Texture1_UScrollRate="0.2"
+				Texture1_VScrollRate=".3"
+				Texture1_NumFrames="1"
+				Texture1_FrameRate="0"
+				Texture2_UTile="1"
+				Texture2_VTile="1"
+				Texture2_UScrollRate="-.2"
+				Texture2_VScrollRate="-.3"
+				Texture2_NumFrames="1"
+				Texture2_FrameRate="0"
+				LaserWidth="25"
+				WeaponSlotID="1"
+				LaserStateID="1">
+				<FXShader
+					ShaderName="Laser.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>FXAlliedPrismBeam</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>FXAlliedPrismBeam</Value>
+						</Texture>
+						<Float 
+							Name="ColorEmissive">
+							<Value>4.000000</Value>
+							<Value>4.000000</Value>
+							<Value>4.000000</Value>
+						</Float>            
+					</Constants>
+				</FXShader>
+			</LaserDraw>
+
+			<LaserDraw
+				id="ModuleTag_Draw_LaserLink"
+				Texture1_UTile="1"
+				Texture1_VTile="1"
+				Texture1_UScrollRate="0.2"
+				Texture1_VScrollRate=".3"
+				Texture1_NumFrames="1"
+				Texture1_FrameRate="0"
+				Texture2_UTile="1"
+				Texture2_VTile="1"
+				Texture2_UScrollRate="-.2"
+				Texture2_VScrollRate="-.3"
+				Texture2_NumFrames="1"
+				Texture2_FrameRate="0"
+				LaserWidth="25"
+				WeaponSlotID="1"
+				LaserStateID="2">
+				<FXShader
+					ShaderName="Laser.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>FXAlliedPrismBeam</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>FXAlliedPrismBeam</Value>
+						</Texture>
+						<Float 
+							Name="ColorEmissive">
+							<Value>4.000000</Value>
+							<Value>4.000000</Value>
+							<Value>4.000000</Value>
+						</Float>
+					</Constants>
+				</FXShader>
+			</LaserDraw>
+						
+			<!-- DRAW STATUS EFFECTS -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Status_Effects"
+				InitialRecoilSpeed="2"
+				MaxRecoilDistance="3"
+				RecoilDamping="0.4"
+				RecoilSettleSpeed="0.065"
+				MinLODRequired="LOW"
+				HighDetailLODThreshold="0"
+				LowDetailLODThreshold="0"
+				AlphaCameraFadeOuterRadius="0"
+				AlphaCameraFadeInnerRadius="0"
+				AlphaCameraAtInnerRadius="100%"
+				BirthFadeTime="0"
+				OkToChangeModelColor="true"
+				AnimationsRequirePower="true"
+				UseYAxisForTurretRotation="false"
+				TrackMarksOnlyWhenCorneringQuickly="false"
+				UseProducerTexture="false"
+				NoRotate="false"
+				UseFiringArcRotation="false"
+				Selectable="true"
+				RandomTextureFixedRandomIndex="false"
+				ParticleBonesCheckDrawable="false"
+				ShadowForceDisable="false"
+				SwitchModelLODMode="false"
+				StaticModelLODMode="false"
+				ShowShadowWhileContained="false"
+				MultiPlayerOnly="false"
+				AffectedByStealth="true"
+				InvertStealthOpacity="false"
+				HighDetailOnly="false">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="IRONCURTAIN"
+					RetainSubObjects="false">
+					<Model
+						Name="ABBDAFX"
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FROZEN"
+					RetainSubObjects="false">
+					<Model
+						Name="ABBDAFX"
+						ExtraMesh="false" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="BuildingFrozenMistC60x10x30"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="false"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PARALYZED"
+					RetainSubObjects="false">
+					<Model
+						Name="ABBDAFX"
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="REALLYDAMAGED"
+					RetainSubObjects="false">
+					<Model
+						Name="ABBDAFX"
+						ExtraMesh="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Smoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Fire"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DAMAGED"
+					RetainSubObjects="false">
+					<Model
+						Name="ABBDAFX"
+						ExtraMesh="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Smoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="Damaged_Sparks_Large"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+
 			<!-- DRAW STEALTH EFFECTS -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Stealth_Detection"
@@ -902,6 +876,20 @@
 				</WeaponSlotTurret>
 			</WeaponSetUpdate>
 			
+			<LaserState
+				id="ModuleTag_LaserState"
+				LaserId="1">
+				<LaserEndParticleSystem>AlliedPrismHitLight</LaserEndParticleSystem>
+				<LaserEndParticleSystem>AlliedPrismHitFlash</LaserEndParticleSystem>
+				<LaserEndParticleSystem>AlliedPrismHitCore</LaserEndParticleSystem>
+				<LaserEndParticleSystem>AlliedPrismHitSpark</LaserEndParticleSystem>
+			</LaserState>
+			
+			<LaserState
+				id="ModuleTag_LaserLinkState"
+				LaserId="2">
+			</LaserState>
+			
 			<NotifyWhenAttackingBehavior
 				id="ModuleTag_NotifyFriends"
 				NotifyRadius="=$SPECTRUM_TOWER_LINK_RANGE"
@@ -912,6 +900,7 @@
 					Rule="NONE"
 					Relationship="ALLIES">
 					<IncludeThing>AlliedBaseDefenseAdvanced</IncludeThing>
+					<IncludeThing>AlliedAntiVehicleVehicleTech3</IncludeThing>
 				</AcceptableFriends>
 			</NotifyWhenAttackingBehavior>
 			
@@ -919,19 +908,6 @@
 				id="ModuleTag_AttackAssistResponse"
 				WeaponSlotID="1"
 				WeaponSlotType="SECONDARY_WEAPON"/>	
-				
-			<LaserState
-				id="ModuleTag_LaserState"
-				LaserId="1">
-				<LaserEndParticleSystem>AlliedPrismHitLight</LaserEndParticleSystem>
-				<LaserEndParticleSystem>AlliedPrismHitFlash</LaserEndParticleSystem>
-				<LaserEndParticleSystem>AlliedPrismHitFire</LaserEndParticleSystem>
-			</LaserState>
-			
-			<LaserState
-				id="ModuleTag_LaserLinkState"
-				LaserId="2">
-			</LaserState>
 			
 			<StealthDetectorUpdate
 				id="ModuleTag_StealthDetectorUpdate"
@@ -990,54 +966,11 @@
 				DoFlash="true">
 				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
 			</LevelUpUpgrade>
-
+			
+			<FireWeaponWhenDead id="ModuleTag_CatalystDeathWeapon" xai:joinAction="Remove" xmlns:xai="uri:ea.com:eala:asset:instance" />
+			
 			<Physics
-				id="ModuleTag_Physics"/>
-			
-			<BuildingDestructionBehavior
-				id="ModuleTag_BuildingDestruction">
-				<DieMuxData
-					DeathTypes="ALL" />
-				<Item
-					BonePrefix="BONE_CONTACT_POINT_"
-					FX="SovietRefineryHit"
-					FlingVelocity="100.0"/>
-			</BuildingDestructionBehavior>
-			
-			<FXListBehavior
-				xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_FXList">
-				<DieMuxData
-					DeathTypes="ALL"
-					DeathTypesForbidden="SUICIDED" />
-				<Event
-					Index="onDeath"
-					FX="FX_LargeBuildingDieExplosionRumble" />
-			</FXListBehavior>
-			
-			<FXListBehavior 
-				xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_DieSound">
-				<DieMuxData 
-					DeathTypes="ALL"
-					DeathTypesForbidden="SUICIDED" />
-				<Event 
-					Index="onDeath" 
-					FX="FX_SmallBuildingDieExplosion" />
-			</FXListBehavior>
-			
-			<CreateObjectDie
-				id="ModuleTag_CreateObjectDie"
-				CreationList="ABBaseDefenseAdvanced_Die_OCL">
-				<DieMuxData
-					DeathTypes="ALL"
-					DeathTypesForbidden="SUICIDED" />
-			</CreateObjectDie>
-			
-			<DestroyDie
-				id="ModuleTag_Die">
-				<DieMuxData
-					DeathTypes="ALL"
-					DeathTypesForbidden="SUICIDED" />
-			</DestroyDie>		
+				id="ModuleTag_Physics" />
 			
 			<StancesBehavior
 				id="ModuleTag_Stance"
@@ -1046,6 +979,120 @@
 			<StructureUnpackUpdate
 				id="StructureUnpackUpdate"
 				UnpackTime="1.5s" />
+			
+			<BuildingDestructionBehavior
+				id="ModuleTag_BuildingDestruction"
+				MaxDebrisCloudsPerSecond="2">
+				<DieMuxData 
+					DeathTypes="ALL" />
+				<Item
+					BonePrefix="BONE_CONTACT_POINT_"
+					FX="SovietRefineryHit"
+					CreationObject="AlliedNewDebris"
+					FlingVelocity="50" />
+			</BuildingDestructionBehavior>
+
+			<FXListBehavior
+				id="ModuleTag_AllDeathSoundFX" xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">
+				<DieMuxData 
+					DeathTypes="ALL" 
+					DeathTypesForbidden="SUICIDED" />
+				<Event 
+					Index="onDeath" 
+					FX="FX_SmallBuildingDieExplosion" 
+					OrientToObject="true" />
+			</FXListBehavior>
+
+			<FXListBehavior
+				id="ModuleTag_SoldDeathFX">
+				<DieMuxData 
+					ExemptStatus="UNDER_FROZEN" 
+					DeathTypes="SUICIDED" />
+				<Event 
+					Index="onDeath" 
+					FX="FX_Civ_Explosion_TinySold" 
+					OrientToObject="true" />
+			</FXListBehavior>
+
+			<FXListBehavior
+				id="ModuleTag_AllDeathFx">
+				<DieMuxData 
+					ExemptStatus="UNDER_FROZEN" 
+					DeathTypes="ALL" 
+					DeathTypesForbidden="SUICIDED" />
+				<Event 
+					Index="onDeath" 
+					FX="FX_Civ_Explosion_TinyHighDie" 
+					OrientToObject="true" />
+			</FXListBehavior>
+
+			<FXListBehavior
+				id="ModuleTag_AllFrozenDeathFX">
+				<DieMuxData 
+					RequiredStatus="UNDER_FROZEN" 
+					DeathTypes="ALL" />
+				<Event 
+					Index="onDeath" 
+					FX="FX_BuildingFrozenSHigh" 
+					OrientToObject="true" />
+			</FXListBehavior>
+
+			<CreateObjectDie
+				id="ModuleTag_AllCreateDie"
+				CreationList="ABBaseDefenseAdvanced_Die_OCL">
+				<DieMuxData 
+					ExemptStatus="OVER_WATER UNDER_FROZEN" 
+					DeathTypes="ALL" 
+					DeathTypesForbidden="SUICIDED" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_AllFrozenCreateDie"
+				CreationList="ABBaseDefenseAdvanced_Die_OCL">
+				<DieMuxData 
+					ExemptStatus="OVER_WATER" 
+					RequiredStatus="UNDER_FROZEN" 
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_AllWaterCreateDie"
+				CreationList="ABBaseDefenseAdvancedPlatform_Die_OCL">
+				<DieMuxData 
+					ExemptStatus="UNDER_FROZEN" 
+					RequiredStatus="OVER_WATER" 
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_AllFrozenWaterCreateDie"
+				CreationList="ABBaseDefenseAdvancedPlatform_Die_OCL">
+				<DieMuxData 
+					RequiredStatus="OVER_WATER UNDER_FROZEN" 
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_SoldCreateDie"
+				CreationList="ABBaseDefenseAdvanced_DieCancel_OCL">
+				<DieMuxData 
+					DeathTypes="SUICIDED" />
+			</CreateObjectDie>
+
+			<DestroyDie
+				id="ModuleTag_AllDestroyDie">
+				<DieMuxData 
+					DeathTypes="ALL" 
+					DeathTypesForbidden="SUICIDED" />
+			</DestroyDie>
+
+			<DestroyDie 
+				id="ModuleTag_FrozenSoldDestroyDie">
+				<DieMuxData 
+					RequiredStatus="UNDER_FROZEN" 
+					DeathTypes="SUICIDED" />
+			</DestroyDie>		
 				
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />
