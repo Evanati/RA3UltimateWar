@@ -9,10 +9,6 @@
 		<Include type="all" source="ART:SSBaseDefenseAdvanced_FX.w3x" />
 		<Include type="all" source="ART:SSBaseDefenseAdvanced_Scaffold.w3x" />
 		<Include type="all" source="ART:SSBaseDefenseAdvanced_Charge.w3x" />
-		<Include type="all" source="ART:FXspotlight.w3x" />
-		<Include type="all" source="ART:FXRailGunCoreDistortion.xml" />
-		<Include type="all" source="ART:FXRailGunCore.xml" />
-		<Include type="all" source="ART:FXRailGunCoreMask.xml" />
 		<Include type="all" source="ART:SBBaseDefenseAir_Platform_SKL.w3x" />
 		<Include type="all" source="ART:SBBaseDefenseAir_Platform_BLD.w3x" />						
 		<Include type="all" source="ART:SBBaseDefenseAir_Platform_BLD_SKN.w3x" />
@@ -45,10 +41,7 @@
 		BuildPlacementTypeFlag="OTHER_STRUCTURE"
 		EditorName="SovietBaseDefenseAdvanced"
 		WeaponCategory="CANNON"
-		HasFiredRecentlyTime="2s"
-		CampnessValue="2000"
-		CampnessValueRadius="300"
-		SubGroupPriority="500"
+		CampnessValue="=$CAMPNESS_DEFENSIVE_STRUCTURE"
 		TypeDescription="Type:SovietBaseDefenseAdvanced"
 		Description="Desc:SovietBaseDefenseAdvanced">
 		
@@ -96,7 +89,7 @@
 						WeaponSlotType="SECONDARY_WEAPON"
 						BoneName="BONE_CONTACT_POINT_04" />
 				</ModelConditionState>
-				
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="BUILD_PLACEMENT_CURSOR">
@@ -104,26 +97,26 @@
 						Name="SSBaseDefenseAdvanced_SKN" />
 					<Texture
 						Original="SBBuilding_Holes"
-						New="SBBuilding_FP" />						
+						New="SBBuilding_FP" />
 					<Texture
 						Original="SBBuilding_Filler"
 						New="SBBuilding_FP" />
-				</ModelConditionState>		
-				
+				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING">
 					<Model
 						Name="SSBaseDefenseAdvanced_SKN" />
 				</ModelConditionState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Script>
 						CurDrawableHideSubObjectPermanently("FX_LIGHTNINGCHARGE")
 					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD"
@@ -132,9 +125,9 @@
 						AnimationName="SSBaseDefenseAdvanced_BLD"
 						AnimationMode="ONCE_BACKWARDS"
 						AnimationBlendTime="0"
-						AnimationAbsoluteTime="2s"/>
+						AnimationAbsoluteTime="2s" />
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING">
@@ -142,20 +135,8 @@
 						AnimationName="SSBaseDefenseAdvanced_BLD"
 						AnimationMode="MATCH_UNPACKING"
 						AnimationBlendTime="0" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_Tiny"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_Lights"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_Flash"
-						FollowBone="true" />
-				</AnimationState>	
-				
+				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="USER_4">
@@ -163,26 +144,48 @@
 						CurDrawableShowSubObjectPermanently("FX_LIGHTNINGCHARGE")
 					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="FIRING_A">
-				</AnimationState>
-			
+					ConditionsYes="FIRING_A" />
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="PREATTACK_A">
-				</AnimationState>
+					ConditionsYes="PREATTACK_A" />
 			</ScriptedModelDraw>
-			
+
 			<!-- DRAW CHARGE -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Charge"
 				AttachToBoneInAnotherModule="BONE_CONTACT_POINT_04">
 				<ModelConditionState
-					ParseCondStateType="PARSE_DEFAULT">
+					ParseCondStateType="PARSE_DEFAULT" />
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD" />
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING" />
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PARALYZED" />
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="AFFECTED_BY_EMP" />
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FROZEN" />
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_10">
 					<Model
-						Name="" />
+						Name="SSBaseDefenseAdvanced_Charge" />
 				</ModelConditionState>
 				
 				<ModelConditionState
@@ -198,12 +201,25 @@
 					<Model
 						Name="SSBaseDefenseAdvanced_Charge" />
 				</ModelConditionState>
-		
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PREATTACK_B">
+					<Model
+						Name="SSBaseDefenseAdvanced_Charge" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FIRING_B">
+					<Model
+						Name="SSBaseDefenseAdvanced_Charge" />
+				</ModelConditionState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="UNDERPOWERED">         
-				</AnimationState>
-				
+					ConditionsYes="UNDERPOWERED" />
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FIRING_A"
@@ -212,19 +228,121 @@
 						AnimationName="SSBaseDefenseAdvanced_Charge"
 						AnimationMode="ONCE_BACKWARDS"
 						AnimationBlendTime="0"
-						AnimationAbsoluteTime="1s"/>
+						AnimationAbsoluteTime="1s" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireLight"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireExplodeLighting"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireFlash"
+						FollowBone="true" />
 				</AnimationState>
-		
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="PREATTACK_A">
 					<Animation
 						AnimationName="SSBaseDefenseAdvanced_Charge"
 						AnimationMode="ONCE"
-						AnimationBlendTime="0"/>
+						AnimationBlendTime="0" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireLight"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireExplodeLighting"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireFlash"
+						FollowBone="true" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FIRING_B"
+					Flags="START_FRAME_LAST">
+					<Animation
+						AnimationName="SSBaseDefenseAdvanced_Charge"
+						AnimationMode="ONCE_BACKWARDS"
+						AnimationBlendTime="0"
+						AnimationAbsoluteTime="1s" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireLight"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireExplodeLighting"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireFlash"
+						FollowBone="true" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PREATTACK_B">
+					<Animation
+						AnimationName="SSBaseDefenseAdvanced_Charge"
+						AnimationMode="ONCE"
+						AnimationBlendTime="0" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireLight"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireExplodeLighting"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="SBBDATeslaFireFlash"
+						FollowBone="true" />
 				</AnimationState>
 			</ScriptedModelDraw>
-      
+			
+			<!-- DRAW TESLA BOOST -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Tesla_Boost"
+				AttachToBoneInAnotherModule="BONE_CONTACT_POINT_04"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_10 UNDERPOWERED">
+					<Model
+						Name="FXFUTUREPROJECTILE02" />
+					<ParticleSysBone
+						BoneName="plane01"
+						FXParticleSystemTemplate="TeslaFireLightningHitFire"
+						FollowBone="true" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_10">
+					<Model
+						Name="FXFUTUREPROJECTILE02" />
+					<ParticleSysBone
+						BoneName="plane01"
+						FXParticleSystemTemplate="TeslaFireLightningHitLight"
+						FollowBone="true" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+
 			<!-- DRAW PLATFORM -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Platform"
@@ -233,8 +351,8 @@
 					ParseCondStateType="PARSE_DEFAULT">
 					<Model
 						Name="SBBaseDefenseAir_Platform" />
-				</ModelConditionState>	
-				
+				</ModelConditionState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Script>
@@ -242,8 +360,8 @@
 						CurDrawableHideSubObjectPermanently("Platform")
 						CurDrawableHideSubObjectPermanently("Platform_FX")
 					</Script>
-				</AnimationState>	
-				
+				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL">
 					<Script>
@@ -251,279 +369,14 @@
 						CurDrawableHideSubObjectPermanently("Platform")
 						CurDrawableHideSubObjectPermanently("Platform_FX")
 					</Script>
-				</AnimationState>	
-				
+				</AnimationState>
+
 				<AnimationState
-					ParseCondStateType="PARSE_NORMAL"  
+					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER">
 					<Animation
 						AnimationName="SBBaseDefenseAir_Platform_BLD"
-						AnimationMode="ONCE"/>
-					<ParticleSysBone
-						BoneName="None"
-						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupFroth"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="None"
-						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupMist"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="None"
-						FXParticleSystemTemplate="AlliedPowerPlantBuildupFlashes"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="None"
-						FXParticleSystemTemplate="AlliedPowerPlantBuildupSparksSeed"
-						FollowBone="true" />          
-				</AnimationState>
-				
-				<AnimationState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="OVER_WATER"
-					Flags="START_FRAME_LAST">
-					<Animation
-						AnimationName="SBBaseDefenseAir_Platform_BLD"
-						AnimationBlendTime="0"
-						AnimationMode="ONCE"
-						AnimationAbsoluteTime="2s"/>
-					<Script>
-						CurDrawableHideSubObjectPermanently("Bib")
-						CurDrawableShowSubObjectPermanently("Platform")
-						CurDrawableShowSubObjectPermanently("Platform_FX")
-					</Script>
-				</AnimationState>
-				
-				<AnimationState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="OVER_WATER SOLD"
-					Flags="START_FRAME_LAST">
-					<Animation
-						AnimationName="SBBaseDefenseAir_Platform_BLD"
-						AnimationBlendTime="0"
-						AnimationMode="ONCE_BACKWARDS"
-						AnimationAbsoluteTime="2s"/>
-				</AnimationState>
-			</ScriptedModelDraw>
-
-			<!-- DRAW SCAFFOLD -->
-			<ScriptedModelDraw
-				id="ModuleTag_Draw_Scaffold"
-				OkToChangeModelColor="true"
-				ExtraPublicBone="BONE_CONTACT_POINT_01 BONE_CONTACT_POINT_02 BONE_CONTACT_POINT_03 BONE_CONTACT_POINT_04 BONE_CONTACT_POINT_05 BONE_CONTACT_POINT_06 BONE_CONTACT_POINT_07">
-				<ModelConditionState
-					ParseCondStateType="PARSE_DEFAULT">
-					<Model
-						Name="" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="SOLD">
-					<Model
-						Name="SSBaseDefenseAdvanced_Scaffold" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING">
-					<Model
-						Name="SSBaseDefenseAdvanced_Scaffold" />
-				</ModelConditionState>
-				
-				<AnimationState
-					ParseCondStateType="PARSE_DEFAULT">
-				</AnimationState>
-				
-				<AnimationState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="SOLD"
-					Flags="START_FRAME_LAST">
-					<Animation
-						AnimationName="SSBaseDefenseAdvanced_Scaffold"
-						AnimationMode="ONCE_BACKWARDS"
-						AnimationAbsoluteTime="2s"/>
-				</AnimationState>	
-				
-				<AnimationState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING">
-					<Animation
-						AnimationName="SSBaseDefenseAdvanced_Scaffold"
-						AnimationMode="MATCH_UNPACKING"
-						AnimationBlendTime="0" />
-				</AnimationState>
-			</ScriptedModelDraw>
-			
-			<!-- DRAW PARTICLES -->
-			<ScriptedModelDraw
-				id="ModuleTag_Draw_Particles"
-				OkToChangeModelColor="true">
-				<ModelConditionState
-					ParseCondStateType="PARSE_DEFAULT">
-					<Model
-						Name="SSBaseDefenseAdvanced_FX" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="DAMAGED">
-					<Model
-						Name="SSBaseDefenseAdvanced_FX" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
- 						FXParticleSystemTemplate="GenericDStateFire"
-						FollowBone="true"/>
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="REALLYDAMAGED">
-					<Model
-						Name="SSBaseDefenseAdvanced_FX" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="GenericDStateSmoke"
-						FollowBone="true"/>
-					<ParticleSysBone
-						BoneName="FX_BONE01"
- 						FXParticleSystemTemplate="GenericDStateFire"
-						FollowBone="true"/>
-				</ModelConditionState>
-			</ScriptedModelDraw>
-			
-			<!-- DRAW TORPEDO SYSTEM -->
-			<ScriptedModelDraw
-				id="ModuleTag_Draw_Torpedo_System"
-				InitialRecoilSpeed="10"
-				MaxRecoilDistance="5"
-				RecoilDamping="1"
-				RecoilSettleSpeed="0.3"
-				MinLODRequired="LOW"
-				HighDetailLODThreshold="0"
-				LowDetailLODThreshold="0"
-				AlphaCameraFadeOuterRadius="0"
-				AlphaCameraFadeInnerRadius="0"
-				AlphaCameraAtInnerRadius="100%"
-				BirthFadeTime="0"
-				OkToChangeModelColor="true"
-				AnimationsRequirePower="true"
-				UseYAxisForTurretRotation="false"
-				TrackMarksOnlyWhenCorneringQuickly="false"
-				UseProducerTexture="false"
-				NoRotate="false"
-				UseFiringArcRotation="false"
-				Selectable="true"
-				RandomTextureFixedRandomIndex="false"
-				ParticleBonesCheckDrawable="false"
-				ShadowForceDisable="false"
-				SwitchModelLODMode="false"
-				StaticModelLODMode="false"
-				ShowShadowWhileContained="false"
-				MultiPlayerOnly="false"
-				AffectedByStealth="true"
-				InvertStealthOpacity="false"
-				HighDetailOnly="false">
-				<ModelConditionState
-					ParseCondStateType="PARSE_DEFAULT"
-					RetainSubObjects="false">
-					<Model
-						Name="TORPEDOTURRET_SKN"
-						ExtraMesh="false" />
-					<WeaponFireFXBone
-						WeaponSlotID="2"
-						WeaponSlotType="PRIMARY_WEAPON"
-						BoneName="FX_TORPEDOWEAPON_" />
-					<WeaponRecoilBone
-						WeaponSlotID="2"
-						WeaponSlotType="PRIMARY_WEAPON"
-						BoneName="BONE_TORPEDOREC_" />
-					<WeaponLaunchBone
-						WeaponSlotID="2"
-						WeaponSlotType="PRIMARY_WEAPON"
-						BoneName="FX_TORPEDOWEAPON_" />
-					<Turret
-						TurretID="2"
-						TurretNameKey="BONE_TORPEDO_TURRET"
-						TurretArtAngle="0d"
-						TurretPitch="BONE_TORPEDO_TURRETPITCH"
-						TurretArtPitch="0d" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="BUILD_PLACEMENT_CURSOR"
-					RetainSubObjects="false">
-					<Model
-						Name="TORPEDOTURRET_SKN"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER"
-					RetainSubObjects="false">
-					<Model
-						Name="TORPEDOTURRET_SKN"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="SOLD OVER_WATER"
-					RetainSubObjects="false">
-					<Model
-						Name="TORPEDOTURRET_SKN"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
-				<AnimationState
-					ParseCondStateType="PARSE_DEFAULT"
-					Flags="NONE"
-					FrameForPristineBonePositions="0"
-					ShareAnimation="false"
-					AllowRepeatInRandomPick="false"
-					SimilarRestart="false">
-					<Script> 
-						CurDrawableShowSubObjectPermanently("Bib")
-						CurDrawableHideSubObjectPermanently("Platform")
-						CurDrawableHideSubObjectPermanently("Platform_FX")
-						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDO_L")
-						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDO_R")
-						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOTURRET")
-						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX")
-					</Script>
-				</AnimationState>
-				
-				<AnimationState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER"
-					Flags="START_FRAME_LAST"
-					FrameForPristineBonePositions="0"
-					ShareAnimation="false"
-					AllowRepeatInRandomPick="false"
-					SimilarRestart="false">
-					<Animation
-						AnimationName="SSBaseDefenseAdvanced_BLD"
-						AnimationMode="ONCE_BACKWARDS"
-						Distance="0"
-						AnimationBlendTime="5"
-						AnimationSpeedFactorMin="1"
-						AnimationSpeedFactorMax="1"
-						AnimationAbsoluteTime="0s"
-						WeaponTimingOrdering="PRIMARY_WEAPON"
-						WeaponTimingSlotID="1"
-						AnimationPriority="1"
-						AnimationMustCompleteBlend="false"
-						UseWeaponTiming="false" />
-					<Script>
-						CurDrawableHideSubObjectPermanently("Bib")
-						CurDrawableShowSubObjectPermanently("Platform")
-						CurDrawableShowSubObjectPermanently("Platform_FX")
-						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_L")
-						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_R")
-						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDOTURRET")
-						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX")
-					</Script>
+						AnimationMode="ONCE" />
 					<ParticleSysBone
 						BoneName="None"
 						FXParticleSystemTemplate="WaterBuildup_Froth_Tiny"
@@ -561,15 +414,10 @@
 						OnlyIfOnWater="false"
 						OnlyIfOnLand="false" />
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING"
-					Flags="NONE"
-					FrameForPristineBonePositions="0"
-					ShareAnimation="false"
-					AllowRepeatInRandomPick="false"
-					SimilarRestart="false">
+					ConditionsYes="STRUCTURE_UNPACKING">
 					<ParticleSysBone
 						BoneName="NONE"
 						FXParticleSystemTemplate="Con_LightsW"
@@ -598,51 +446,105 @@
 						OnlyIfOnWater="false"
 						OnlyIfOnLand="false" />
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD OVER_WATER"
-					Flags="NONE"
-					FrameForPristineBonePositions="0"
-					ShareAnimation="false"
-					AllowRepeatInRandomPick="false"
-					SimilarRestart="false">
+					Flags="START_FRAME_LAST">
 					<Animation
-						AnimationName="SSBaseDefenseAdvanced_BLD"
+						AnimationName="SBBaseDefenseAir_Platform_BLD"
+						AnimationBlendTime="0"
+						AnimationMode="ONCE_BACKWARDS"
+						AnimationAbsoluteTime="2s" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="OVER_WATER"
+					Flags="START_FRAME_LAST">
+					<Animation
+						AnimationName="SBBaseDefenseAir_Platform_BLD"
+						AnimationBlendTime="0"
 						AnimationMode="ONCE"
-						Distance="0"
-						AnimationBlendTime="5"
-						AnimationSpeedFactorMin="1"
-						AnimationSpeedFactorMax="1"
-						AnimationAbsoluteTime="2s"
-						WeaponTimingOrdering="PRIMARY_WEAPON"
-						WeaponTimingSlotID="1"
-						AnimationPriority="1"
-						AnimationMustCompleteBlend="false"
-						UseWeaponTiming="false" />
-					<Script> 
+						AnimationAbsoluteTime="2s" />
+					<Script>
 						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
+					</Script>
+				</AnimationState>
+			</ScriptedModelDraw>
+
+			<!-- DRAW TORPEDO SYSTEM -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Torpedo_System"
+				InitialRecoilSpeed="10"
+				MaxRecoilDistance="5"
+				RecoilDamping="1"
+				RecoilSettleSpeed="0.3"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						Name="TORPEDOTURRET_SKN"
+						ExtraMesh="false" />
+					<WeaponFireFXBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_TORPEDOWEAPON_" />
+					<WeaponRecoilBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="BONE_TORPEDOREC_" />
+					<WeaponLaunchBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_TORPEDOWEAPON_" />
+					<Turret
+						TurretID="2"
+						TurretNameKey="BONE_TORPEDO_TURRET"
+						TurretArtAngle="0d"
+						TurretPitch="BONE_TORPEDO_TURRETPITCH"
+						TurretArtPitch="0d" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Script>
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDO_L")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDO_R")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOTURRET")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX")
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER">
+					<Script>
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_L")
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_R")
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDOTURRET")
 						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX")
 					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="OVER_WATER"
-					Flags="NONE"
-					FrameForPristineBonePositions="0"
-					ShareAnimation="false"
-					AllowRepeatInRandomPick="false"
-					SimilarRestart="false">
+					ConditionsYes="SOLD OVER_WATER">
 					<Script>
-						CurDrawableHideSubObjectPermanently("Bib")
-						CurDrawableShowSubObjectPermanently("Platform")
-						CurDrawableShowSubObjectPermanently("Platform_FX")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_L")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_R")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDOTURRET")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX")
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="OVER_WATER">
+					<Script>
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_L")
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_R")
 						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDOTURRET")
@@ -650,7 +552,159 @@
 					</Script>
 				</AnimationState>
 			</ScriptedModelDraw>
-			
+
+			<!-- DRAW SCAFFOLD -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Scaffold"
+				OkToChangeModelColor="true"
+				ExtraPublicBone="BONE_CONTACT_POINT_01 BONE_CONTACT_POINT_02 BONE_CONTACT_POINT_03 BONE_CONTACT_POINT_04 BONE_CONTACT_POINT_05 BONE_CONTACT_POINT_06 BONE_CONTACT_POINT_07">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD">
+					<Model
+						Name="SSBaseDefenseAdvanced_Scaffold" />
+					<Texture
+						Original="SB_ConstructionFence"
+						New="SB_ConstructionFence_New" />
+					<Texture
+						Original="SB_ScaffholdingSet"
+						New="SB_ScaffholdingSetNew" />
+					<Texture
+						Original="SB_ScaffholdingSet_NRM"
+						New="SB_ScaffholdingSetNew_NRM" />
+					<Texture
+						Original="SB_ScaffholdingSet_SPM"
+						New="SB_ScaffholdingSetNew_SPM" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Model
+						Name="SSBaseDefenseAdvanced_Scaffold" />
+					<Texture
+						Original="SB_ConstructionFence"
+						New="SB_ConstructionFence_New" />
+					<Texture
+						Original="SB_ScaffholdingSet"
+						New="SB_ScaffholdingSetNew" />
+					<Texture
+						Original="SB_ScaffholdingSet_NRM"
+						New="SB_ScaffholdingSetNew_NRM" />
+					<Texture
+						Original="SB_ScaffholdingSet_SPM"
+						New="SB_ScaffholdingSetNew_SPM" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT" />
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD"
+					Flags="START_FRAME_LAST">
+					<Animation
+						AnimationName="SSBaseDefenseAdvanced_Scaffold"
+						AnimationMode="ONCE_BACKWARDS"
+						AnimationAbsoluteTime="2s" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Animation
+						AnimationName="SSBaseDefenseAdvanced_Scaffold"
+						AnimationMode="MATCH_UNPACKING"
+						AnimationBlendTime="0" />
+				</AnimationState>
+			</ScriptedModelDraw>
+
+			<!-- DRAW PARTICLES -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Particles"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD">
+					<Model
+						Name="" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Model
+						Name="" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="IRONCURTAIN">
+					<Model
+						Name="SSBaseDefenseAdvanced_FX" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FROZEN">
+					<Model
+						Name="SSBaseDefenseAdvanced_FX" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="BuildingFrozenMistC60x10x30"
+						FollowBone="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PARALYZED">
+					<Model
+						Name="SSBaseDefenseAdvanced_FX" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="REALLYDAMAGED">
+					<Model
+						Name="SSBaseDefenseAdvanced_FX" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Medium_Smoke"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Fire"
+						FollowBone="true" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DAMAGED">
+					<Model
+						Name="SSBaseDefenseAdvanced_FX" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Smoke"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="Damaged_Sparks_Large"
+						FollowBone="true" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+
 			<!-- DRAW STEALTH EFFECTS -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Stealth_Detection"
@@ -692,7 +746,7 @@
 						ExtraMesh="false" />
 				</ModelConditionState>
 			</ScriptedModelDraw>
-			
+
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Stealth_Scan"
 				InitialRecoilSpeed="2"
@@ -732,7 +786,7 @@
 						Name="ALLIEDOUTPOSTSPOT_SKN"
 						ExtraMesh="false" />
 				</ModelConditionState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT"
 					Flags="NONE"
@@ -740,11 +794,11 @@
 					ShareAnimation="false"
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
-					<Script> 
+					<Script>
 						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
 					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SELECTED UNDERPOWERED"
@@ -753,11 +807,11 @@
 					ShareAnimation="false"
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
-					<Script> 
+					<Script>
 						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
 					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SELECTED"
@@ -779,13 +833,13 @@
 						AnimationPriority="1"
 						AnimationMustCompleteBlend="false"
 						UseWeaponTiming="false" />
-					<Script> 
+					<Script>
 						CurDrawableShowSubObjectPermanently("FXSPOTLIGHTNEW")
 					</Script>
 				</AnimationState>
 			</ScriptedModelDraw>
 		</Draws>
-		
+
 		<Behaviors>
 			<WeaponSetUpdate
 				id="ModuleTag_WeaponSetUpdate">
@@ -807,21 +861,20 @@
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="SovietBaseDefenseTorpedo"
-						ObjectStatus="OVER_WATER"/>
-					
+						ObjectStatus="OVER_WATER" />
+						
 					<TurretSettings
 						TurretTurnRate="360"
 						MinimumPitch="-30d"
-						AllowsPitch="true" 
-						TurretPitchRate="180" 
+						AllowsPitch="true"
+						TurretPitchRate="180"
 						MinIdleScanTime="1.0s"
 						MaxIdleScanTime="4.0s"
 						MinIdleScanAngle="30.0"
 						MaxIdleScanAngle="90.0"
 						ComeToHaltJiggle="3d">
 						<TurretAITargetChooserData
-							CanAcquireDynamicIfAssignedOutOfRange="true">
-						</TurretAITargetChooserData>
+							CanAcquireDynamicIfAssignedOutOfRange="true" />
 					</TurretSettings>
 				</WeaponSlotTurret>
 			</WeaponSetUpdate>
@@ -848,8 +901,8 @@
 				id="ModuleTag_AttackAssistResponse"
 				ObjectStatus="GENERIC_TOGGLE_STATE"
 				WeaponSlotID="1"
-				WeaponSlotType="SECONDARY_WEAPON"/>
-				
+				WeaponSlotType="SECONDARY_WEAPON" />
+
 			<StealthDetectorUpdate
 				id="ModuleTag_StealthDetectorUpdate"
 				RequiresAllTriggers="false"
@@ -868,72 +921,258 @@
 				InitiallyDisabled="false"
 				CanDetectWhileGarrisoned="false"
 				CanDetectWhileContained="false" />
+				
+			<AttributeModifierUpgrade
+				id="ModuleTag_TeslaOverLoad"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_SovietTeslaOverLoadUrgrade">
+				<TriggeredBy>Upgrade_SovietTeslaOverLoad</TriggeredBy>
+			</AttributeModifierUpgrade>
+
+			<StatusBitsUpgrade
+				id="ModuleTag_TeslaOverLoadStatus"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				StatusToSet="WEAPON_UPGRADED_03">
+				<TriggeredBy>Upgrade_SovietTeslaOverLoad</TriggeredBy>
+			</StatusBitsUpgrade>
+				
+			<AttributeModifierUpgrade
+				id="ModuleTag_ProductionKickbacks"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_CashBounty">
+				<TriggeredBy>Upgrade_ProductionKickbacks</TriggeredBy>
+			</AttributeModifierUpgrade>
+
+			<AttributeModifierUpgrade
+				id="ModuleTag_DropBunker"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_DropBunker">
+				<TriggeredBy>Upgrade_SovietDropBunker</TriggeredBy>
+			</AttributeModifierUpgrade>
+			
+			<StatusBitsUpgrade
+				id="ModuleTag_HeroicWeaponStatus"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				StatusToSet="WEAPON_UPGRADED_01">
+				<TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+			</StatusBitsUpgrade>
+
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Veteran"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_VETERAN</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Elite"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_ELITE</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Heroic"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<FireWeaponWhenDead 
+				id="ModuleTag_CatalystDeathWeapon" xai:joinAction="Remove" xmlns:xai="uri:ea.com:eala:asset:instance" />
+			
+			<FireWeaponUpdate
+				id="ModuleTag_BunkerRepair"
+				FireInterval="1s"
+				ActiveWhenDisabled="DEFAULT"
+				AliveOnly="true">
+				<ObjectStatusValidation
+					RequiredStatus="PLAYER_POWER_1" />
+				<FireWeaponNugget
+					WeaponName="Bunker_RepairWeapon"
+					FireDelay="0s"
+					OneShot="false" />
+			</FireWeaponUpdate>
 
 			<Physics
-				id="ModuleTag_Physics"/>
-			
+				id="ModuleTag_Physics" />
+
 			<StancesBehavior
 				id="ModuleTag_Stance"
 				StanceTemplate="OffensiveStructures" />
-			
+				
+			<StructureUnpackUpdate
+				id="ModuleTag_StructureUnpack"
+				UnpackTime="=$SOVIET_BASE_DEFENSE_ADVANCED_LOCAL_UNPACK_TIME" />
+
 			<BuildingDestructionBehavior
-				id="ModuleTag_BuildingDestruction">
+				id="ModuleTag_BuildingDestruction"
+				MaxDebrisCloudsPerSecond="2">
 				<DieMuxData
 					DeathTypes="ALL"
-					DeathTypesForbidden="SUICIDED" />
+					DeathTypesForbidden="SUICIDED PRODUCTION_CANCELLED"
+					ExemptStatus="BUILD_BEING_CANCELED" />
 				<Item
 					BonePrefix="BONE_CONTACT_POINT_"
-					FX="SovietRefineryHit"
-					FlingVelocity="100.0"/>
+					FlingVelocity="50"
+					CreationObject="SovietWallPiece_Debris" />
 			</BuildingDestructionBehavior>
 
 			<FXListBehavior
-				xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_FXList">
-				<DieMuxData
-					DeathTypes="ALL" />
-				<Event
-					Index="onDeath"
-					FX="FX_YU_Hotel02_Explode" />
-				<Event
-					Index="onDeath"
-					FX="FX_LargeBuildingDieExplosionRumble" />
-			</FXListBehavior>
-			
-			<FXListBehavior 
-				xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_DieSound">
-				<DieMuxData 
-					DeathTypes="ALL" />
-				<Event 
-					Index="onDeath" 
-					FX="FX_SmallBuildingDieExplosion" />
-			</FXListBehavior>
-			
-			<CreateObjectDie
-				id="ModuleTag_CreateObjectDie"
-				CreationList="SBBaseDefenseAdvanced_Die_OCL">
+				id="ModuleTag_AllDeathSoundFX" xmlns:xai="uri:ea.com:eala:asset:instance" xai:joinAction="Replace">
 				<DieMuxData
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
+				<Event
+					Index="onDeath"
+					FX="FX_SmallBuildingDieExplosion" />
+			</FXListBehavior>
+
+			<FXListBehavior
+				id="ModuleTag_SoldCancelledDeathFX">
+				<DieMuxData
+					ExemptStatus="UNDER_FROZEN"
+					DeathTypes="SUICIDED PRODUCTION_CANCELLED" />
+				<Event
+					Index="onDeath"
+					FX="FX_Civ_Explosion_TinySold" />
+			</FXListBehavior>
+
+			<FXListBehavior
+				id="ModuleTag_AllDeathFX">
+				<DieMuxData
+					ExemptStatus="UNDER_FROZEN"
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED PRODUCTION_CANCELLED" />
+				<Event
+					Index="onDeath"
+					FX="FX_Civ_Explosion_TinyHighDie" />
+			</FXListBehavior>
+
+			<FXListBehavior
+				id="ModuleTag_AllFrozenDeathFX">
+				<DieMuxData
+					RequiredStatus="UNDER_FROZEN"
+					DeathTypes="ALL" />
+				<Event
+					Index="onDeath"
+					FX="FX_BuildingFrozenSHigh" />
+			</FXListBehavior>
+
+			<CreateObjectDie
+				id="ModuleTag_AllCreateDie"
+				CreationList="SBBaseDefenseAdvanced_Die_OCL">
+				<DieMuxData
+					ExemptStatus="OVER_WATER UNDER_FROZEN"
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED PRODUCTION_CANCELLED" />
 			</CreateObjectDie>
-			
+
+			<CreateObjectDie
+				id="ModuleTag_AllFrozenCreateDie"
+				CreationList="SBBaseDefenseAdvanced_Die_OCL">
+				<DieMuxData
+					ExemptStatus="OVER_WATER"
+					RequiredStatus="UNDER_FROZEN"
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_CancelledCreateDie"
+				CreationList="SBBaseDefenseAdvanced_DieCancel_OCL">
+				<DieMuxData
+					ExemptStatus="OVER_WATER UNDER_FROZEN"
+					DeathTypes="PRODUCTION_CANCELLED" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_AllWaterCreateDie"
+				CreationList="SBBaseDefenseAdvanced_Die_OCL">
+				<DieMuxData
+					ExemptStatus="UNDER_FROZEN"
+					RequiredStatus="OVER_WATER"
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED PRODUCTION_CANCELLED" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_AllFrozenWaterCreateDie"
+				CreationList="SBBaseDefenseAdvanced_Die_OCL">
+				<DieMuxData
+					RequiredStatus="OVER_WATER UNDER_FROZEN"
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_CancelledWaterCreateDie"
+				CreationList="SBBaseDefenseAdvanced_DieCancel_OCL">
+				<DieMuxData
+					ExemptStatus="UNDER_FROZEN"
+					RequiredStatus="OVER_WATER"
+					DeathTypes="PRODUCTION_CANCELLED" />
+			</CreateObjectDie>
+
 			<DestroyDie
-				id="ModuleTag_Die">
+				id="ModuleTag_AllDestroyDie">
 				<DieMuxData
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
 			</DestroyDie>
 
-			<StructureUnpackUpdate
-				id="ModuleTag_StructureUnpack"
-				UnpackTime="=$SOVIET_BASE_DEFENSE_ADVANCED_LOCAL_UNPACK_TIME" />
-				
+			<DestroyDie
+				id="ModuleTag_FrozenSoldDestroyDie">
+				<DieMuxData
+					RequiredStatus="UNDER_FROZEN"
+					DeathTypes="SUICIDED" />
+			</DestroyDie>
+
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />
+
 			<xi:include
 				href="DATA:Includes/RepairAlliesEngineerContain.xml" />
+
 			<xi:include
 				href="DATA:Includes/GenericSovietBuildingSuicideNoSpawn.xml" />
-				
+
 			<LUAEventList
 				id="ModuleTag_LUAEventList"
 				EventListName="SovietBaseDefenseAdvancedFunctions" />
@@ -951,7 +1190,7 @@
 		<ClientBehaviors>
 			<ModelConditionAudioLoopClientBehavior 
 				id="ModuleTag_SOV_TeslaCoil_PreFireCharge">
-				<ModelConditionSound Sound="SOV_TeslaCoil_PreFireCharge" RequiredFlags="PREATTACK_A" ExcludedFlags="DYING" />
+				<ModelConditionSound Sound="SOV_TeslaCoil_PreFireChargeNew" RequiredFlags="PREATTACK_A" ExcludedFlags="DYING" />
 			</ModelConditionAudioLoopClientBehavior>
 		</ClientBehaviors>
 		

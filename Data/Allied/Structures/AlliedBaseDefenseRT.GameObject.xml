@@ -295,8 +295,6 @@
 					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
 					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
 					AutoChooseWeapon="true">
-
-					<!-- AlliedEngineer, SovietEngineer & JapanEngineer (default) -->
 					<Weapon
 						Template="ABD_RepairWeapon"
 						Upgrade="Uprade_IFV_Repair"

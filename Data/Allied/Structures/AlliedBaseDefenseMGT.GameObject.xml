@@ -319,8 +319,6 @@
 					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
 					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
 					AutoChooseWeapon="true">
-
-					<!-- SovietAntiInfantryInfantry (default) -->
 					<Weapon
 						Template="ABD_MachineGun"
 						Upgrade="Uprade_IFV_MachineGun"

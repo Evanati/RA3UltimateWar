@@ -856,7 +856,8 @@
 				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
 			</LevelUpUpgrade>
 			
-			<FireWeaponWhenDead id="ModuleTag_CatalystDeathWeapon" xai:joinAction="Remove" xmlns:xai="uri:ea.com:eala:asset:instance" />
+			<FireWeaponWhenDead 
+				id="ModuleTag_CatalystDeathWeapon" xai:joinAction="Remove" xmlns:xai="uri:ea.com:eala:asset:instance" />
 			
 			<Physics
 				id="ModuleTag_Physics" />
