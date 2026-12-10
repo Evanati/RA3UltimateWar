@@ -3,19 +3,19 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<Includes>
 		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" />
-		<Include type="all"	source="ART:Japan/Structures/JapanBaseDefenseAdvanced/JapanBaseDefenseAdvanced_Art_Includes.xml" />
-		<Include type="all" source="ART:JBBaseDefenseAdvanced_SKN.w3x" />				
+		<Include type="all" source="ART:Japan/Structures/JapanBaseDefenseAdvanced/JapanBaseDefenseAdvanced_Art_Includes.xml" />
+		<Include type="all" source="ART:JBBaseDefenseAdvanced_SKN.w3x" />
 		<Include type="all" source="ART:JBBaseDefenseAdvanced_BLD.w3x" />
 		<Include type="all" source="ART:JBBaseDefenseAdvanced_BLD2.w3x" />
 		<Include type="all" source="ART:JBBaseDefenseAdvanced_FX.w3x" />
 		<Include type="all" source="ART:JBBaseDefenseAdvanced_Platform_SKN.w3x" />
 		<Include type="all" source="ART:JBBaseDefenseAdvanced_Platform_BLD.w3x" />
-		<Include type="all" source="ART:JBBaseDefense_FX.w3x" />	
-			
+		<Include type="all" source="ART:JBBaseDefense_FX.w3x" />
+		
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseStructure.xml" />
 	</Includes>
-	
+
 	<GameObject
 		id="JapanBaseDefenseAdvanced"
 		inheritFrom="BaseStructure"
@@ -32,26 +32,23 @@
 		BuildPlacementTypeFlag="OTHER_STRUCTURE"
 		EditorName="JapanBaseDefenseAdvanced"
 		WeaponCategory="CANNON"
-		HasFiredRecentlyTime="2s"
-		CampnessValue="2000"
-		CampnessValueRadius="300"
-		SubGroupPriority="500"
+		CampnessValue="=$CAMPNESS_DEFENSIVE_STRUCTURE"
 		TypeDescription="Type:JapanBaseDefenseAdvanced"
 		Description="Desc:JapanBaseDefenseAdvanced">
-		
+
 		<DisplayName
-			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:JapanBaseDefenseAdvanced</DisplayName>
-			
+			xmlns:xai="uri:ea.com:eala:asset:instance" xai:joinAction="Replace">Name:JapanBaseDefenseAdvanced</DisplayName>
+
 		<ObjectResourceInfo>
-			<BuildCost 
-				Account="=$ACCOUNT_ORE" 
-				Amount="1400"/>
+			<BuildCost
+				Account="=$ACCOUNT_ORE"
+				Amount="1400" />
 		</ObjectResourceInfo>
-		
+
 		<ArmorSet
 			Armor="JapanBaseDefenseAdvancedArmor"
 			DamageFX="FactionStructureDamageFX" />
-			
+
 		<SkirmishAIInformation
 			BaseBuildingLocation="DEFENSE" >
 			<ConstructionBaseSelectionCriteria
@@ -59,7 +56,7 @@
 				PreferredBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 				SortOrder="PREFER_MOST_RECENTLY_ATTACKED" />
 		</SkirmishAIInformation>
-		
+
 		<Draws>
 			<!-- DRAW BODY -->
 			<ScriptedModelDraw
@@ -89,187 +86,183 @@
 					ConditionsYes="BUILD_PLACEMENT_CURSOR">
 					<Model
 						Name="JBBaseDefenseAdvanced_SKN" />
-					<Material 
-						ShaderName="ObjectsGeneric.fx" 
+					<Material
+						ShaderName="ObjectsGeneric.fx"
 						TechniqueName="Default">
 						<Constants>
-							<Texture 
+							<Texture
 								Name="DiffuseTexture">
 								<Value>JBBaseDefenseAdvanced</Value>
 							</Texture>
-							<Texture 
+							<Texture
 								Name="NormalMap">
 								<Value>JBBaseDefenseAdvanced_NRM</Value>
 							</Texture>
-							<Texture 
+							<Texture
 								Name="SpecMap">
 								<Value>JBBaseDefenseAdvanced_SPM</Value>
 							</Texture>
-							<Float 
+							<Float
 								Name="BumpScale">
 								<Value>1.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="AmbientColor">
 								<Value>0.400000</Value>
 								<Value>0.400000</Value>
 								<Value>0.400000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="DiffuseColor">
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="SpecularColor">
 								<Value>0.800000</Value>
 								<Value>0.800000</Value>
 								<Value>0.800000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="SpecularExponent">
 								<Value>50.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="EnvMult">
 								<Value>1.000000</Value>
 							</Float>
-							<Bool 
+							<Bool
 								Name="AlphaTestEnable">
 								<Value>false</Value>
 							</Bool>
 						</Constants>
-					</Material>						
+					</Material>
 				</ModelConditionState>
-				
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING">
 					<Model
 						Name="JBBaseDefenseAdvanced_SKN" />
-					<Material 
-						ShaderName="BasicW3DHolographic.fx" 
+					<Material
+						ShaderName="BasicW3DHolographic.fx"
 						TechniqueName="Default">
 						<Constants>
-							<Float 
+							<Float
 								Name="ColorAmbient">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorDiffuse">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorSpecular">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="Shininess">
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorEmissive">
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 							</Float>
-							<Texture 
+							<Texture
 								Name="Texture_0">
 								<Value>FXJapanBuildMask</Value>
 							</Texture>
-							<Bool 
+							<Bool
 								Name="DepthWriteEnable">
 								<Value>false</Value>
 							</Bool>
-							<Bool 
+							<Bool
 								Name="AlphaTestEnable">
 								<Value>false</Value>
 							</Bool>
-							<Bool 
+							<Bool
 								Name="CullingEnable">
 								<Value>true</Value>
 							</Bool>
-							<Int 
+							<Int
 								Name="BlendMode">
 								<Value>1</Value>
 							</Int>
 						</Constants>
 					</Material>
 				</ModelConditionState>
-				
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD">
 					<Model
 						Name="JBBaseDefenseAdvanced_SKN" />
-					<Material 
-						ShaderName="BasicW3DHolographic.fx" 
+					<Material
+						ShaderName="BasicW3DHolographic.fx"
 						TechniqueName="Default">
 						<Constants>
-							<Float 
+							<Float
 								Name="ColorAmbient">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorDiffuse">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorSpecular">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="Shininess">
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorEmissive">
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 							</Float>
-							<Texture 
+							<Texture
 								Name="Texture_0">
 								<Value>FXJapanBuildMask</Value>
 							</Texture>
-							<Bool 
+							<Bool
 								Name="DepthWriteEnable">
 								<Value>false</Value>
 							</Bool>
-							<Bool 
+							<Bool
 								Name="AlphaTestEnable">
 								<Value>false</Value>
 							</Bool>
-							<Bool 
+							<Bool
 								Name="CullingEnable">
 								<Value>true</Value>
 							</Bool>
-							<Int 
+							<Int
 								Name="BlendMode">
 								<Value>1</Value>
 							</Int>
 						</Constants>
 					</Material>
-				</ModelConditionState>		
-				
-				<AnimationState
-					ParseCondStateType="PARSE_DEFAULT">
-				</AnimationState>
-				
+				</ModelConditionState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="BUILD_PLACEMENT_CURSOR"
@@ -280,9 +273,9 @@
 						AnimationBlendTime="0" />
 					<Script>
 						CurDrawableHideSubObjectPermanently("NewSkin_Fill")
-					</Script>							
-				</AnimationState>	
-				
+					</Script>
+				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING">
@@ -292,9 +285,9 @@
 						AnimationBlendTime="0" />
 					<Script>
 						CurDrawableHideSubObjectPermanently("NewSkin_Fill")
-					</Script>							
+					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD"
@@ -302,16 +295,61 @@
 					<Animation
 						AnimationName="JBBaseDefenseAdvanced_BLD2"
 						AnimationMode="ONCE_BACKWARDS"
-						AnimationAbsoluteTime="2s"/>
+						AnimationAbsoluteTime="2s" />
 					<Script>
 						CurDrawableHideSubObjectPermanently("NewSkin_Fill")
-					</Script>						
-				</AnimationState>								
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FIRING_A"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="JBBASEDEFENSEADVANCED_ATKA"
+						AnimationMode="ONCE"
+						Distance="0"
+						AnimationBlendTime="0"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="1s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="JBBASEDEFENSEADVANCED_AIDA"
+						AnimationMode="ONCE"
+						Distance="0"
+						AnimationBlendTime="0"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
 			</ScriptedModelDraw>
 
-			<!-- DRAW BUILD UP BODY -->
+			<!-- DRAW BODY BUILD UP -->
 			<ScriptedModelDraw
-				id="ModuleTag_Draw_Build_Up_Body"
+				id="ModuleTag_Draw_Body_Build_Up"
 				ExtraPublicBone="BONE_CONTACT_POINT_01 BONE_CONTACT_POINT_02 BONE_CONTACT_POINT_03 BONE_CONTACT_POINT_04 BONE_CONTACT_POINT_05 BONE_CONTACT_POINT_06"
 				OkToChangeModelColor="true">
 				<ModelConditionState
@@ -319,77 +357,77 @@
 					<Model
 						Name="" />
 				</ModelConditionState>
-				
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING">
 					<Model
 						Name="JBBaseDefenseAdvanced_SKN" />
-					<Material 
-						ShaderName="BuildingsJapanBuildup.fx" 
+					<Material
+						ShaderName="BuildingsJapanBuildup.fx"
 						TechniqueName="Default">
 						<Constants>
-							<Texture 
+							<Texture
 								Name="DiffuseTexture">
 								<Value>JBBaseDefenseAdvanced</Value>
 							</Texture>
-							<Texture 
+							<Texture
 								Name="NormalMap">
 								<Value>JBBaseDefenseAdvanced_NRM</Value>
 							</Texture>
-							<Texture 
+							<Texture
 								Name="SpecMap">
 								<Value>JBBaseDefenseAdvanced_SPM</Value>
 							</Texture>
-							<Float 
+							<Float
 								Name="EnvMult">
 								<Value>1.000000</Value>
 							</Float>
-							<Bool 
+							<Bool
 								Name="AlphaTestEnable">
 								<Value>true</Value>
 							</Bool>
 						</Constants>
 					</Material>
 				</ModelConditionState>
-				
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD">
 					<Model
 						Name="JBBaseDefenseAdvanced_SKN" />
-					<Material 
-						ShaderName="BuildingsJapanBuildup.fx" 
+					<Material
+						ShaderName="BuildingsJapanBuildup.fx"
 						TechniqueName="Default">
 						<Constants>
-							<Texture 
+							<Texture
 								Name="DiffuseTexture">
 								<Value>JBBaseDefenseAdvanced</Value>
 							</Texture>
-							<Texture 
+							<Texture
 								Name="NormalMap">
 								<Value>JBBaseDefenseAdvanced_NRM</Value>
 							</Texture>
-							<Texture 
+							<Texture
 								Name="SpecMap">
 								<Value>JBBaseDefenseAdvanced_SPM</Value>
 							</Texture>
-							<Float 
+							<Float
 								Name="EnvMult">
 								<Value>1.000000</Value>
 							</Float>
-							<Bool 
+							<Bool
 								Name="AlphaTestEnable">
 								<Value>true</Value>
 							</Bool>
 						</Constants>
 					</Material>
-				</ModelConditionState>		
-				
+				</ModelConditionState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT">
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING">
@@ -399,9 +437,9 @@
 						AnimationBlendTime="0" />
 					<Script>
 						CurDrawableHideSubObjectPermanently("NewSkin_Fill")
-					</Script>							
+					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD"
@@ -409,58 +447,283 @@
 					<Animation
 						AnimationName="JBBaseDefenseAdvanced_BLD"
 						AnimationMode="ONCE_BACKWARDS"
-						AnimationAbsoluteTime="2s"/>
+						AnimationAbsoluteTime="2s" />
 					<Script>
 						CurDrawableHideSubObjectPermanently("NewSkin_Fill")
-					</Script>						
-				</AnimationState>					
+					</Script>
+				</AnimationState>
 			</ScriptedModelDraw>
 			
+			<!-- DRAW CHARGE -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Charge"
+				AttachToBoneInAnotherModule="FX_WEAPON_01">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						Name="JBDACHARGEFX"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false" />
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false" />
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PARALYZED"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false" />
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="AFFECTED_BY_EMP"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false" />
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="UNDERPOWERED"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false" />
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PREATTACK_A"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Charge1"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Charge2"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Charge3"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Charge4"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Charge5"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Glow"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Glow2"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Distort"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Light1"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Light2"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Light3"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Light4"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_CHARGE"
+						FXParticleSystemTemplate="FX_JASV_Lasere_PERFire_Light5"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false" />
+			</ScriptedModelDraw>
+
 			<!-- DRAW FIRING -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Firing"
 				AttachToBoneInAnotherModule="Turret_Pitch">
 				<ModelConditionState
-					ParseCondStateType="PARSE_DEFAULT">
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
 					<Model
-						Name="" />
+						Name="JBBaseDefenseAdvanced_FX"
+						ExtraMesh="false" />
 				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="PREATTACK_A">
-					<Model
-						Name="JBBaseDefenseAdvanced_FX" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="FIRING_A">
-					<Model
-						Name="JBBaseDefenseAdvanced_FX" />
-				</ModelConditionState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FIRING_A"
-					Flags="START_FRAME_LAST">
+					Flags="START_FRAME_LAST"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
 					<Animation
 						AnimationName="JBBaseDefenseAdvanced_FX"
 						AnimationMode="ONCE_BACKWARDS"
+						Distance="0"
 						AnimationBlendTime="0"
-						AnimationAbsoluteTime="1s"/>
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="1s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+					<Script>
+						CurDrawableShowSubObjectPermanently("PLANE01")
+					</Script>
 				</AnimationState>
-		
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="PREATTACK_A">
+					ConditionsYes="PREATTACK_A"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
 					<Animation
 						AnimationName="JBBaseDefenseAdvanced_FX"
 						AnimationMode="ONCE"
-						AnimationBlendTime="0"/>
+						Distance="0"
+						AnimationBlendTime="0"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="4s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+					<Script>
+						CurDrawableShowSubObjectPermanently("PLANE01")
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Script>
+						CurDrawableHideSubObjectPermanently("PLANE01")
+					</Script>
 				</AnimationState>
 			</ScriptedModelDraw>
-      
+
 			<!-- DRAW PLATFORM -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Platform"
@@ -470,129 +733,129 @@
 					<Model
 						Name="JBBaseDefenseAdvanced_Platform_SKN" />
 				</ModelConditionState>
-				
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER STRUCTURE_UNPACKING">
 					<Model
-						Name="JBBaseDefenseAdvanced_Platform_SKN" />					
-					<Material 
-						ShaderName="BasicW3DHolographic.fx" 
+						Name="JBBaseDefenseAdvanced_Platform_SKN" />
+					<Material
+						ShaderName="BasicW3DHolographic.fx"
 						TechniqueName="Default">
 						<Constants>
-							<Float 
+							<Float
 								Name="ColorAmbient">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorDiffuse">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorSpecular">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="Shininess">
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorEmissive">
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 							</Float>
-							<Texture 
+							<Texture
 								Name="Texture_0">
 								<Value>FXJapanBuildMask</Value>
 							</Texture>
-							<Bool 
+							<Bool
 								Name="DepthWriteEnable">
 								<Value>false</Value>
 							</Bool>
-							<Bool 
+							<Bool
 								Name="AlphaTestEnable">
 								<Value>false</Value>
 							</Bool>
-							<Bool 
+							<Bool
 								Name="CullingEnable">
 								<Value>true</Value>
 							</Bool>
-							<Int 
+							<Int
 								Name="BlendMode">
 								<Value>1</Value>
 							</Int>
 						</Constants>
-					</Material>				          
+					</Material>
 				</ModelConditionState>
-				
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER SOLD">
 					<Model
-						Name="JBBaseDefenseAdvanced_Platform_SKN" />					
-					<Material 
-						ShaderName="BasicW3DHolographic.fx" 
+						Name="JBBaseDefenseAdvanced_Platform_SKN" />
+					<Material
+						ShaderName="BasicW3DHolographic.fx"
 						TechniqueName="Default">
 						<Constants>
-							<Float 
+							<Float
 								Name="ColorAmbient">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorDiffuse">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorSpecular">
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="Shininess">
 								<Value>0.000000</Value>
 							</Float>
-							<Float 
+							<Float
 								Name="ColorEmissive">
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 								<Value>1.000000</Value>
 							</Float>
-							<Texture 
+							<Texture
 								Name="Texture_0">
 								<Value>FXJapanBuildMask</Value>
 							</Texture>
-							<Bool 
+							<Bool
 								Name="DepthWriteEnable">
 								<Value>false</Value>
 							</Bool>
-							<Bool 
+							<Bool
 								Name="AlphaTestEnable">
 								<Value>false</Value>
 							</Bool>
-							<Bool 
+							<Bool
 								Name="CullingEnable">
 								<Value>true</Value>
 							</Bool>
-							<Int 
+							<Int
 								Name="BlendMode">
 								<Value>1</Value>
 							</Int>
 						</Constants>
-					</Material>				          
-				</ModelConditionState>		
-				
+					</Material>
+				</ModelConditionState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Script>
@@ -600,10 +863,10 @@
 						CurDrawableHideSubObjectPermanently("Platform")
 						CurDrawableHideSubObjectPermanently("Platform_FX")
 					</Script>
-				</AnimationState>	
-				
+				</AnimationState>
+
 				<AnimationState
-					ParseCondStateType="PARSE_NORMAL"  
+					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER">
 					<Animation
 						AnimationName="JBBaseDefenseAdvanced_Platform_BLD"
@@ -612,17 +875,27 @@
 						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
-					</Script>						
+					</Script>
 					<ParticleSysBone
 						BoneName="None"
-						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupFroth"
-						FollowBone="true" />
+						FXParticleSystemTemplate="JPWaterBuildup_Froth_Tiny"
+						FollowBone="true"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
 					<ParticleSysBone
 						BoneName="None"
-						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupMist"
-						FollowBone="true" />
+						FXParticleSystemTemplate="JPWaterBuildup_Mist_Tiny"
+						FollowBone="true"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD OVER_WATER"
@@ -630,14 +903,14 @@
 					<Animation
 						AnimationName="JBBaseDefenseAdvanced_Platform_BLD"
 						AnimationMode="ONCE_BACKWARDS"
-						AnimationAbsoluteTime="2s"/>
+						AnimationAbsoluteTime="2s" />
 					<Script>
 						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
-					</Script>						
-				</AnimationState>	
-				
+					</Script>
+				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER">
@@ -646,85 +919,85 @@
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
 					</Script>
-				</AnimationState>																				
+				</AnimationState>
 			</ScriptedModelDraw>
-
-			<!-- DRAW BUILD UP PLATFORM -->
+			
+			<!-- DRAW PLATFORM BUILD UP -->
 			<ScriptedModelDraw
-				id="ModuleTag_Draw_Build_Up_Platform"
+				id="ModuleTag_Draw_Platform_Build_Up"
 				OkToChangeModelColor="true">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Model
 						Name="" />
 				</ModelConditionState>
-				
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER STRUCTURE_UNPACKING">
 					<Model
-						Name="JBBaseDefenseAdvanced_Platform_SKN" />					
-					<Material 
-						ShaderName="BuildingsJapanBuildup.fx" 
+						Name="JBBaseDefenseAdvanced_Platform_SKN" />
+					<Material
+						ShaderName="BuildingsJapanBuildup.fx"
 						TechniqueName="Default">
 						<Constants>
-							<Texture 
+							<Texture
 								Name="DiffuseTexture">
 								<Value>JBPlatform</Value>
 							</Texture>
-							<Texture 
+							<Texture
 								Name="NormalMap">
 								<Value>JBPlatform_NRM</Value>
 							</Texture>
-							<Texture 
+							<Texture
 								Name="SpecMap">
 								<Value>JBPlatform_SPM</Value>
 							</Texture>
-							<Float 
+							<Float
 								Name="EnvMult">
 								<Value>1.000000</Value>
 							</Float>
-							<Bool 
+							<Bool
 								Name="AlphaTestEnable">
 								<Value>true</Value>
 							</Bool>
 						</Constants>
-					</Material>						          
+					</Material>
 				</ModelConditionState>
-				
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER SOLD">
 					<Model
-						Name="JBBaseDefenseAdvanced_Platform_SKN" />				
-					<Material 
-						ShaderName="BuildingsJapanBuildup.fx" 
+						Name="JBBaseDefenseAdvanced_Platform_SKN" />
+					<Material
+						ShaderName="BuildingsJapanBuildup.fx"
 						TechniqueName="Default">
 						<Constants>
-							<Texture 
+							<Texture
 								Name="DiffuseTexture">
 								<Value>JBPlatform</Value>
 							</Texture>
-							<Texture 
+							<Texture
 								Name="NormalMap">
 								<Value>JBPlatform_NRM</Value>
 							</Texture>
-							<Texture 
+							<Texture
 								Name="SpecMap">
 								<Value>JBPlatform_SPM</Value>
 							</Texture>
-							<Float 
+							<Float
 								Name="EnvMult">
 								<Value>1.000000</Value>
 							</Float>
-							<Bool 
+							<Bool
 								Name="AlphaTestEnable">
 								<Value>true</Value>
 							</Bool>
 						</Constants>
-					</Material>						          
+					</Material>
 				</ModelConditionState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Script>
@@ -732,10 +1005,10 @@
 						CurDrawableHideSubObjectPermanently("Platform")
 						CurDrawableHideSubObjectPermanently("Platform_FX")
 					</Script>
-				</AnimationState>	
-				
+				</AnimationState>
+
 				<AnimationState
-					ParseCondStateType="PARSE_NORMAL"  
+					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER">
 					<Animation
 						AnimationName="JBBaseDefenseAdvanced_Platform_BLD"
@@ -744,9 +1017,9 @@
 						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
-					</Script>						
+					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD OVER_WATER"
@@ -754,201 +1027,15 @@
 					<Animation
 						AnimationName="JBBaseDefenseAdvanced_Platform_BLD"
 						AnimationMode="ONCE_BACKWARDS"
-						AnimationAbsoluteTime="2s"/>
+						AnimationAbsoluteTime="2s" />
 					<Script>
 						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
-					</Script>						
-				</AnimationState>					
-			</ScriptedModelDraw>
-
-			<!-- DRAW EGG UNPACK -->
-			<ScriptedModelDraw
-				id="ModuleTag_Draw_Egg_Unpack"
-				OkToChangeModelColor="true"
-				StaticModelLODMode="true">
-				<ModelConditionState
-					ParseCondStateType="PARSE_DEFAULT">
-					<Model
-						Name="" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING">
-					<Model
-						Name="JUEgg_Unpack" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="SOLD">
-					<Model
-						Name="" />
-				</ModelConditionState>		
-				
-				<AnimationState
-					ParseCondStateType="PARSE_DEFAULT">
-				</AnimationState>
-				
-				<AnimationState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING">
-					<Animation
-						AnimationName="JUEgg_Unpack"
-						AnimationMode="MATCH_UNPACKING" />
+					</Script>
 				</AnimationState>
 			</ScriptedModelDraw>
 
-			<!-- DRAW PARTICLES -->
-			<ScriptedModelDraw
-				id="ModuleTag_Draw_Particles"
-				OkToChangeModelColor="true">
-				<ModelConditionState
-					ParseCondStateType="PARSE_DEFAULT">
-					<Model
-						Name="JBBaseDefense_FX" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="DAMAGED">
-					<Model
-						Name="JBBaseDefense_FX" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="JapanVehicleDamagedSmoke"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="JapanVehicleDamagedSparks"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="JapanVehicleDamagedFire"
-						FollowBone="true" />
-				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="REALLYDAMAGED">
-					<Model
-						Name="JBBaseDefense_FX" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="JapanVehicleDamagedSmoke"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="JapanVehicleDamagedSparks"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="FX_BONE01"
-						FXParticleSystemTemplate="JapanVehicleDamagedFire"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="FX_BONE02"
-						FXParticleSystemTemplate="JapanVehicleDamagedSmoke"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="FX_BONE02"
-						FXParticleSystemTemplate="JapanVehicleDamagedSparks"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="FX_BONE02"
-						FXParticleSystemTemplate="JapanVehicleDamagedFire"
-						FollowBone="true" />						
-				</ModelConditionState>	
-			</ScriptedModelDraw>
-			
-			<!-- DRAW LASER -->
-			<LaserDraw
-				id="ModuleTag_Draw_Laser1"
-				Texture1_UTile="1"
-				Texture1_VTile="1"
-				Texture1_UScrollRate="0"
-				Texture1_VScrollRate=".5"
-				Texture1_NumFrames="1"
-				Texture1_FrameRate="30"
-				Texture2_UTile="1"
-				Texture2_VTile="1.2"
-				Texture2_UScrollRate="0"
-				Texture2_VScrollRate=".7"
-				Texture2_NumFrames="1"
-				Texture2_FrameRate="30"
-				FadeInTime="0.1s"
-				FadeOutTime="0.25s"
-				LaserWidth="30"
-				LaserStateID="1">
-				<FXShader
-					ShaderName="Laser.fx"
-					TechniqueIndex="0">
-					<Constants>
-						<Texture
-							Name="Texture1">
-							<Value>FXJapanLaser</Value>
-						</Texture>
-						<Texture
-							Name="Texture2">
-							<Value>FXLaserOverlay</Value>
-						</Texture>
-						<Float 
-							Name="ColorEmissive">
-							<Value>4.000000</Value>
-							<Value>4.000000</Value>
-							<Value>4.000000</Value>
-						</Float>
-					</Constants>
-				</FXShader>
-				
-				<ObjectStatusValidation
-					ForbiddenStatus="WEAPON_UPGRADED_02" />
-			</LaserDraw>
-	  
-			<LaserDraw
-				id="ModuleTag_Draw_Laser2"
-				Texture1_UTile="1"
-				Texture1_VTile="1"
-				Texture1_UScrollRate="0"
-				Texture1_VScrollRate=".9"
-				Texture1_NumFrames="1"
-				Texture1_FrameRate="30"
-				Texture2_UTile="1"
-				Texture2_VTile="1.2"
-				Texture2_UScrollRate="0"
-				Texture2_VScrollRate=".4"
-				Texture2_NumFrames="1"
-				Texture2_FrameRate="30"
-				FadeInTime="0.1s"
-				FadeOutTime="0.5s"
-				LaserWidth="30"
-				LaserStateID="1">
-				<FXShader
-					ShaderName="Laser.fx"
-					TechniqueIndex="0">
-					<Constants>
-						<Texture
-							Name="Texture1">
-							<Value>FXJapanLaser</Value>
-						</Texture>
-						<Texture
-							Name="Texture2">
-							<Value>FXJapanLaser</Value>
-						</Texture>
-						<Float 
-							Name="ColorEmissive">
-							<Value>5.000000</Value>
-							<Value>5.000000</Value>
-							<Value>5.000000</Value>
-						</Float>
-					</Constants>
-				</FXShader>
-				
-				<ObjectStatusValidation
-					ForbiddenStatus="WEAPON_UPGRADED_02" />
-			</LaserDraw>
-			
 			<!-- DRAW TORPEDO SYSTEM -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Torpedo_System"
@@ -956,31 +1043,7 @@
 				MaxRecoilDistance="5"
 				RecoilDamping="1"
 				RecoilSettleSpeed="0.3"
-				MinLODRequired="LOW"
-				HighDetailLODThreshold="0"
-				LowDetailLODThreshold="0"
-				AlphaCameraFadeOuterRadius="0"
-				AlphaCameraFadeInnerRadius="0"
-				AlphaCameraAtInnerRadius="100%"
-				BirthFadeTime="0"
-				OkToChangeModelColor="true"
-				AnimationsRequirePower="true"
-				UseYAxisForTurretRotation="false"
-				TrackMarksOnlyWhenCorneringQuickly="false"
-				UseProducerTexture="false"
-				NoRotate="false"
-				UseFiringArcRotation="false"
-				Selectable="true"
-				RandomTextureFixedRandomIndex="false"
-				ParticleBonesCheckDrawable="false"
-				ShadowForceDisable="false"
-				SwitchModelLODMode="false"
-				StaticModelLODMode="false"
-				ShowShadowWhileContained="false"
-				MultiPlayerOnly="false"
-				AffectedByStealth="true"
-				InvertStealthOpacity="false"
-				HighDetailOnly="false">
+				OkToChangeModelColor="true">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT"
 					RetainSubObjects="false">
@@ -1009,31 +1072,126 @@
 				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="BUILD_PLACEMENT_CURSOR"
-					RetainSubObjects="false">
+					ConditionsYes="OVER_WATER STRUCTURE_UNPACKING">
 					<Model
-						Name="JBTORPEDOTURRET_L_SKN"
-						ExtraMesh="false" />
+						Name="JBTORPEDOTURRET_L_SKN" />
+					<Material
+						ShaderName="BasicW3DHolographic.fx"
+						TechniqueName="Default">
+						<Constants>
+							<Float
+								Name="ColorAmbient">
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+							</Float>
+							<Float
+								Name="ColorDiffuse">
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+							</Float>
+							<Float
+								Name="ColorSpecular">
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+							</Float>
+							<Float
+								Name="Shininess">
+								<Value>0.000000</Value>
+							</Float>
+							<Float
+								Name="ColorEmissive">
+								<Value>1.000000</Value>
+								<Value>1.000000</Value>
+								<Value>1.000000</Value>
+							</Float>
+							<Texture
+								Name="Texture_0">
+								<Value>FXJapanBuildMask</Value>
+							</Texture>
+							<Bool
+								Name="DepthWriteEnable">
+								<Value>false</Value>
+							</Bool>
+							<Bool
+								Name="AlphaTestEnable">
+								<Value>false</Value>
+							</Bool>
+							<Bool
+								Name="CullingEnable">
+								<Value>true</Value>
+							</Bool>
+							<Int
+								Name="BlendMode">
+								<Value>1</Value>
+							</Int>
+						</Constants>
+					</Material>
 				</ModelConditionState>
 				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER"
-					RetainSubObjects="false">
+					ConditionsYes="SOLD OVER_WATER">
 					<Model
-						Name="JBTORPEDOTURRET_L_SKN"
-						ExtraMesh="false" />
+						Name="JBTORPEDOTURRET_L_SKN" />
+					<Material
+						ShaderName="BasicW3DHolographic.fx"
+						TechniqueName="Default">
+						<Constants>
+							<Float
+								Name="ColorAmbient">
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+							</Float>
+							<Float
+								Name="ColorDiffuse">
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+							</Float>
+							<Float
+								Name="ColorSpecular">
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+								<Value>0.000000</Value>
+							</Float>
+							<Float
+								Name="Shininess">
+								<Value>0.000000</Value>
+							</Float>
+							<Float
+								Name="ColorEmissive">
+								<Value>1.000000</Value>
+								<Value>1.000000</Value>
+								<Value>1.000000</Value>
+							</Float>
+							<Texture
+								Name="Texture_0">
+								<Value>FXJapanBuildMask</Value>
+							</Texture>
+							<Bool
+								Name="DepthWriteEnable">
+								<Value>false</Value>
+							</Bool>
+							<Bool
+								Name="AlphaTestEnable">
+								<Value>false</Value>
+							</Bool>
+							<Bool
+								Name="CullingEnable">
+								<Value>true</Value>
+							</Bool>
+							<Int
+								Name="BlendMode">
+								<Value>1</Value>
+							</Int>
+						</Constants>
+					</Material>
 				</ModelConditionState>
-				
-				<ModelConditionState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="SOLD OVER_WATER"
-					RetainSubObjects="false">
-					<Model
-						Name="JBTORPEDOTURRET_L_SKN"
-						ExtraMesh="false" />
-				</ModelConditionState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT"
 					Flags="NONE"
@@ -1041,7 +1199,7 @@
 					ShareAnimation="false"
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
-					<Script> 
+					<Script>
 						CurDrawableShowSubObjectPermanently("Bib")
 						CurDrawableHideSubObjectPermanently("Platform")
 						CurDrawableHideSubObjectPermanently("Platform_FX")
@@ -1052,28 +1210,10 @@
 						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX")
 					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER"
-					Flags="START_FRAME_LAST"
-					FrameForPristineBonePositions="0"
-					ShareAnimation="false"
-					AllowRepeatInRandomPick="false"
-					SimilarRestart="false">
-					<Animation
-						AnimationName="JBBaseDefenseAdvanced_BLD"
-						AnimationMode="ONCE_BACKWARDS"
-						Distance="0"
-						AnimationBlendTime="5"
-						AnimationSpeedFactorMin="1"
-						AnimationSpeedFactorMax="1"
-						AnimationAbsoluteTime="0s"
-						WeaponTimingOrdering="PRIMARY_WEAPON"
-						WeaponTimingSlotID="1"
-						AnimationPriority="1"
-						AnimationMustCompleteBlend="false"
-						UseWeaponTiming="false" />
+					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER">
 					<Script>
 						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
@@ -1084,81 +1224,8 @@
 						CurDrawableShowSubObjectPermanently("NEWSKIN_JBTORPEDOTURRETBASE")
 						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX")
 					</Script>
-					<ParticleSysBone
-						BoneName="None"
-						FXParticleSystemTemplate="WaterBuildup_Froth_Tiny"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-					<ParticleSysBone
-						BoneName="None"
-						FXParticleSystemTemplate="WaterBuildup_Mist_Tiny"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_LightsW"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_FlashW"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
 				</AnimationState>
-				
-				<AnimationState
-					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="STRUCTURE_UNPACKING"
-					Flags="NONE"
-					FrameForPristineBonePositions="0"
-					ShareAnimation="false"
-					AllowRepeatInRandomPick="false"
-					SimilarRestart="false">
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_LightsW"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_FlashW"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-					<ParticleSysBone
-						BoneName="NONE"
-						FXParticleSystemTemplate="Con_Tiny"
-						FXTrigger="NONE"
-						FXAction="NONE"
-						PersistID="0"
-						FollowBone="true"
-						OnlyIfOnWater="false"
-						OnlyIfOnLand="false" />
-				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD OVER_WATER"
@@ -1167,20 +1234,7 @@
 					ShareAnimation="false"
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
-					<Animation
-						AnimationName="JBBaseDefenseAdvanced_BLD"
-						AnimationMode="ONCE"
-						Distance="0"
-						AnimationBlendTime="5"
-						AnimationSpeedFactorMin="1"
-						AnimationSpeedFactorMax="1"
-						AnimationAbsoluteTime="2s"
-						WeaponTimingOrdering="PRIMARY_WEAPON"
-						WeaponTimingSlotID="1"
-						AnimationPriority="1"
-						AnimationMustCompleteBlend="false"
-						UseWeaponTiming="false" />
-					<Script> 
+					<Script>
 						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
@@ -1191,7 +1245,7 @@
 						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX")
 					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER"
@@ -1212,40 +1266,379 @@
 					</Script>
 				</AnimationState>
 			</ScriptedModelDraw>
-			
-			<!-- DRAW STEALTH EFFECTS -->
+
+			<!-- DRAW EGG UNPACK -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Egg_Unpack"
+				OkToChangeModelColor="true"
+				StaticModelLODMode="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Model
+						Name="JUEgg_Unpack" />
+					<Texture
+						Original="JUEgg"
+						New="JUEgg_New" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD">
+					<Model
+						Name="" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT">
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Animation
+						AnimationName="JUEgg_Unpack"
+						AnimationMode="MATCH_UNPACKING" />
+				</AnimationState>
+			</ScriptedModelDraw>
+
+			<!-- DRAW PARTICLES -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Particles"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="IRONCURTAIN"
+					RetainSubObjects="false">
+					<Model
+						Name="JBBASEDEFENSEADVANCED_NFX"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FROZEN"
+					RetainSubObjects="false">
+					<Model
+						Name="JBBASEDEFENSEADVANCED_NFX"
+						ExtraMesh="false" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="BuildingFrozenMistC10x15x10"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="false"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PARALYZED"
+					RetainSubObjects="false">
+					<Model
+						Name="JBBASEDEFENSEADVANCED_NFX"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="REALLYDAMAGED"
+					RetainSubObjects="false">
+					<Model
+						Name="JBBASEDEFENSEADVANCED_NFX"
+						ExtraMesh="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Smoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="JapanVehicleDamaged_Small_Fire"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE02"
+						FXParticleSystemTemplate="VehicleDamaged_Mini_Smoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE02"
+						FXParticleSystemTemplate="JapanVehicleDamaged_Mini_Fire"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DAMAGED"
+					RetainSubObjects="false">
+					<Model
+						Name="JBBASEDEFENSEADVANCED_NFX"
+						ExtraMesh="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Smoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="JapanDamaged_Sparks_Large"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE02"
+						FXParticleSystemTemplate="VehicleDamaged_Mini_Smoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE02"
+						FXParticleSystemTemplate="JapanDamaged_Sparks_Large"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+
+			<!-- DRAW LASERS -->
+			<LaserDraw
+				id="ModuleTag_Draw_Laser1"
+				Texture1_UTile="1"
+				Texture1_VTile="1"
+				Texture2_UTile="1"
+				Texture2_VTile="1.2"
+				Texture1_UScrollRate="0"
+				Texture1_VScrollRate="2"
+				Texture2_UScrollRate="0"
+				Texture2_VScrollRate="0.7"
+				Texture1_NumFrames="1"
+				Texture1_FrameRate="0.5"
+				Texture2_NumFrames="1"
+				Texture2_FrameRate="30"
+				LaserWidth="80"
+				FadeInTime="0.1s"
+				FadeOutTime="0.5s"
+				WeaponSlotID="-1"
+				LaserStateID="1"
+				UseDistortionShader="false">
+				<FXShader
+					ShaderName="Laser.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>EXLaser</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>RNbeam01blue</Value>
+						</Texture>
+						<Float
+							Name="ColorEmissive">
+							<Value>1</Value>
+							<Value>1</Value>
+							<Value>1</Value>
+						</Float>
+					</Constants>
+				</FXShader>
+			</LaserDraw>
+
+			<LaserDraw
+				id="ModuleTag_Draw_Laser2"
+				Texture1_UTile="1"
+				Texture1_VTile="1"
+				Texture2_UTile="1"
+				Texture2_VTile="1.2"
+				Texture1_UScrollRate="0"
+				Texture1_VScrollRate="2"
+				Texture2_UScrollRate="0"
+				Texture2_VScrollRate="0.7"
+				Texture1_NumFrames="1"
+				Texture1_FrameRate="30"
+				Texture2_NumFrames="1"
+				Texture2_FrameRate="30"
+				LaserWidth="30"
+				FadeInTime="0.1s"
+				FadeOutTime="0.5s"
+				WeaponSlotID="-1"
+				LaserStateID="1"
+				UseDistortionShader="false">
+				<FXShader
+					ShaderName="Laser.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>FXJapanLaser</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>FXLaserOverlay</Value>
+						</Texture>
+						<Float
+							Name="ColorEmissive">
+							<Value>2</Value>
+							<Value>2</Value>
+							<Value>2</Value>
+						</Float>
+					</Constants>
+				</FXShader>
+			</LaserDraw>
+
+			<LaserDraw
+				id="ModuleTag_Draw_Laser3"
+				Texture1_UTile="1"
+				Texture1_VTile="1"
+				Texture2_UTile="1"
+				Texture2_VTile="1.2"
+				Texture1_UScrollRate="0"
+				Texture1_VScrollRate="0.9"
+				Texture2_UScrollRate="0"
+				Texture2_VScrollRate="0.4"
+				Texture1_NumFrames="1"
+				Texture1_FrameRate="30"
+				Texture2_NumFrames="1"
+				Texture2_FrameRate="30"
+				LaserWidth="30"
+				FadeInTime="0.1s"
+				FadeOutTime="0.5s"
+				WeaponSlotID="-1"
+				LaserStateID="1"
+				UseDistortionShader="false">
+				<FXShader
+					ShaderName="Laser.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>FXLaser</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>FXJapanLaser</Value>
+						</Texture>
+						<Float
+							Name="ColorEmissive">
+							<Value>2</Value>
+							<Value>2</Value>
+							<Value>2</Value>
+						</Float>
+					</Constants>
+				</FXShader>
+			</LaserDraw>
+
+			<LaserDraw
+				id="ModuleTag_Draw_Laser4"
+				Texture1_UTile="1"
+				Texture1_VTile="1"
+				Texture2_UTile="1"
+				Texture2_VTile="1.2"
+				Texture1_UScrollRate="0"
+				Texture1_VScrollRate="1"
+				Texture2_UScrollRate="0"
+				Texture2_VScrollRate="2"
+				Texture1_NumFrames="1"
+				Texture1_FrameRate="30"
+				Texture2_NumFrames="1"
+				Texture2_FrameRate="30"
+				LaserWidth="20"
+				FadeInTime="0.1s"
+				FadeOutTime="0.5s"
+				WeaponSlotID="-1"
+				LaserStateID="1"
+				UseDistortionShader="true">
+				<FXShader
+					ShaderName="Laser.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>fxrailguncoredistortion</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>fxrailguncoredistortion</Value>
+						</Texture>
+						<Float
+							Name="ColorEmissive">
+							<Value>2</Value>
+							<Value>2</Value>
+							<Value>2</Value>
+						</Float>
+					</Constants>
+				</FXShader>
+			</LaserDraw>
+
+			<!-- DRAW STEALTH DETECTION EFFECTS -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Stealth_Detection"
-				InitialRecoilSpeed="2"
-				MaxRecoilDistance="3"
-				RecoilDamping="0.4"
-				RecoilSettleSpeed="0.065"
-				MinLODRequired="LOW"
 				ExtraPublicBone="BONE_JBDA_STEALTH_SCAN BONE_JBDA_STEALTH_BEACON"
-				HighDetailLODThreshold="0"
-				LowDetailLODThreshold="0"
-				AlphaCameraFadeOuterRadius="0"
-				AlphaCameraFadeInnerRadius="0"
-				AlphaCameraAtInnerRadius="100%"
-				BirthFadeTime="0"
-				OkToChangeModelColor="true"
-				AnimationsRequirePower="true"
-				UseYAxisForTurretRotation="false"
-				TrackMarksOnlyWhenCorneringQuickly="false"
-				UseProducerTexture="false"
-				NoRotate="false"
-				UseFiringArcRotation="false"
-				Selectable="true"
-				RandomTextureFixedRandomIndex="false"
-				ParticleBonesCheckDrawable="false"
-				ShadowForceDisable="false"
-				SwitchModelLODMode="false"
-				StaticModelLODMode="false"
-				ShowShadowWhileContained="false"
-				MultiPlayerOnly="false"
-				AffectedByStealth="true"
-				InvertStealthOpacity="false"
-				HighDetailOnly="false">
+				OkToChangeModelColor="true">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT"
 					RetainSubObjects="false">
@@ -1254,39 +1647,11 @@
 						ExtraMesh="false" />
 				</ModelConditionState>
 			</ScriptedModelDraw>
-			
+
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Stealth_Scan"
-				InitialRecoilSpeed="2"
-				MaxRecoilDistance="3"
-				RecoilDamping="0.4"
-				RecoilSettleSpeed="0.065"
-				MinLODRequired="LOW"
 				AttachToBoneInAnotherModule="BONE_JBDA_STEALTH_SCAN"
-				HighDetailLODThreshold="0"
-				LowDetailLODThreshold="0"
-				AlphaCameraFadeOuterRadius="0"
-				AlphaCameraFadeInnerRadius="0"
-				AlphaCameraAtInnerRadius="100%"
-				BirthFadeTime="0"
-				OkToChangeModelColor="true"
-				AnimationsRequirePower="true"
-				UseYAxisForTurretRotation="false"
-				TrackMarksOnlyWhenCorneringQuickly="false"
-				UseProducerTexture="false"
-				NoRotate="false"
-				UseFiringArcRotation="false"
-				Selectable="true"
-				RandomTextureFixedRandomIndex="false"
-				ParticleBonesCheckDrawable="false"
-				ShadowForceDisable="false"
-				SwitchModelLODMode="false"
-				StaticModelLODMode="false"
-				ShowShadowWhileContained="false"
-				MultiPlayerOnly="false"
-				AffectedByStealth="true"
-				InvertStealthOpacity="false"
-				HighDetailOnly="false">
+				OkToChangeModelColor="true">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT"
 					RetainSubObjects="false">
@@ -1295,6 +1660,15 @@
 						ExtraMesh="false" />
 				</ModelConditionState>
 				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT"
 					Flags="NONE"
@@ -1302,11 +1676,24 @@
 					ShareAnimation="false"
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
-					<Script> 
+					<Script>
 						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
 					</Script>
 				</AnimationState>
 				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Script>
+						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
+					</Script>
+				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SELECTED UNDERPOWERED"
@@ -1315,11 +1702,11 @@
 					ShareAnimation="false"
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
-					<Script> 
+					<Script>
 						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
 					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SELECTED"
@@ -1341,13 +1728,13 @@
 						AnimationPriority="1"
 						AnimationMustCompleteBlend="false"
 						UseWeaponTiming="false" />
-					<Script> 
+					<Script>
 						CurDrawableShowSubObjectPermanently("FXSPOTLIGHTNEW")
 					</Script>
 				</AnimationState>
 			</ScriptedModelDraw>
 		</Draws>
-		
+
 		<Behaviors>
 			<WeaponSetUpdate
 				id="ModuleTag_WeaponSetUpdate">
@@ -1355,9 +1742,10 @@
 					ID="1">
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
-						Template="JapanBaseDefenseAdvancedBeamWeapon"/>
+						Template="JapanBaseDefenseAdvancedBeamWeapon" />
 						
 					<TurretSettings
+						InvalidIdleScanObjectStatus="UNPACKING SOLD"
 						TurretTurnRate="180"
 						TurretPitchRate="100"
 						AllowsPitch="true"
@@ -1376,13 +1764,14 @@
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="JapanBaseDefenseTorpedo"
-						ObjectStatus="OVER_WATER"/>
-					
+						ObjectStatus="OVER_WATER" />
+						
 					<TurretSettings
+						InvalidIdleScanObjectStatus="UNPACKING SOLD"
 						TurretTurnRate="360"
 						MinimumPitch="-30d"
-						AllowsPitch="true" 
-						TurretPitchRate="180" 
+						AllowsPitch="true"
+						TurretPitchRate="180"
 						MinIdleScanTime="1.0s"
 						MaxIdleScanTime="4.0s"
 						MinIdleScanAngle="30.0"
@@ -1395,6 +1784,64 @@
 				</WeaponSlotTurret>
 			</WeaponSetUpdate>
 			
+			<LaserState
+				id="ModuleTag_LaserState"
+				LaserId="1">
+				<LaserEndParticleSystem>DFX_VE_WaveForceHitFlash</LaserEndParticleSystem>
+			</LaserState>
+			
+			<PrematureDischargeSpecialPower
+				id="ModuleTag_FireKiCannonSpecialPower"
+				SpecialPowerTemplate="SpecialPower_JapanBaseDefenseAdvanced_FireKiCannon" />
+				
+			<SpawnBehavior
+				id="ModuleTag_SpawnBehavior_Upgrade_PointDefenseDrones"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				SpawnNumberData="1"
+				SpawnReplaceDelayData="15s"
+				InitialBurst="0"
+				DamageTypesToPropagateToSlaves="ALL"
+				FadeInTime="0s"
+				InitialDelay="0s"
+				IsOneShotData="false"
+				CanReclaimOrphans="false"
+				AggregateHealth="false"
+				ExitByBudding="false"
+				SpawnedRequireSpawner="true"
+				RespectCommandLimit="false"
+				KillSpawnBasedOnModelConditionState="false"
+				ShareUpgrades="false"
+				SpawnInsideBuilding="true"
+				CombineOnCreate="false"
+				KillSpawnsOnDisabled="true"
+				PassExperienceToSpawned="false"
+				KillSpawnsOnCaptured="true"
+				SpawnOnUnpack="false"
+				SetPurchasePrice="false">
+				<TriggeredBy>Upgrade_PointDefenseDrones</TriggeredBy>
+				<Die
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL" />
+				<SpawnTemplate>JapanPointDefenseDroneUpVet</SpawnTemplate>
+			</SpawnBehavior>
+			
+			<AttributeModifierUpgrade
+				id="ModuleTag_AttributeModifierUpgrade_Upgrade_PointDefenseDrones"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_JapanPointDefenseDrones">
+				<TriggeredBy>Upgrade_PointDefenseDrones</TriggeredBy>
+			</AttributeModifierUpgrade>
+
 			<StealthDetectorUpdate
 				id="ModuleTag_StealthDetectorUpdate"
 				RequiresAllTriggers="false"
@@ -1413,13 +1860,59 @@
 				InitiallyDisabled="false"
 				CanDetectWhileGarrisoned="false"
 				CanDetectWhileContained="false" />
+				
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Veteran"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_VETERAN</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Elite"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_ELITE</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Heroic"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
+			</LevelUpUpgrade>
+				
+			<FireWeaponWhenDead
+				id="ModuleTag_CatalystDeathWeapon" ns30:joinAction="Remove" xmlns:ns30="uri:ea.com:eala:asset:instance" />
 
 			<Physics
-				id="ModuleTag_Physics"/>
-			
+				id="ModuleTag_Physics" />
+
 			<StancesBehavior
 				id="ModuleTag_Stance"
 				StanceTemplate="OffensiveStructures" />
+				
+			<StructureUnpackUpdate
+				id="ModuleTag_StructureUnpack"
+				UnpackTime="20s" />
 
 			<BuildingDestructionBehavior
 				id="ModuleTag_BuildingDestruction">
@@ -1428,83 +1921,150 @@
 				<Item
 					BonePrefix="BONE_CONTACT_POINT_"
 					FX="JapanStructureHit"
-					FlingVelocity="100.0"/>
+					FlingVelocity="100.0" />
 			</BuildingDestructionBehavior>
-			
+
 			<FXListBehavior
-				xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_FXList">
+				id="ModuleTag_AllDeathSoundFX" ns0:joinAction="Replace" xmlns:ns0="uri:ea.com:eala:asset:instance">
 				<DieMuxData
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
 				<Event
 					Index="onDeath"
-					FX="FX_YU_Hotel02_Explode" />
-				<Event
-					Index="onDeath"
-					FX="FX_LargeBuildingDieExplosionRumble" />
-			</FXListBehavior>
-			
-			<FXListBehavior 
-				xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_DieSound">
-				<DieMuxData 
-					DeathTypes="ALL"
-					DeathTypesForbidden="SUICIDED" />
-				<Event 
-					Index="onDeath" 
+					MinThreshold="0"
+					MaxThreshold="0"
+					Direction="Default"
+					OrientToObject="true"
+					ForceUseDoFXObj="false"
 					FX="FX_SmallBuildingDieExplosion" />
 			</FXListBehavior>
-			
-			<CreateObjectDie
-				id="ModuleTag_CreateObjectDie"
-				CreationList="JBBaseDefenseAdvanced_Die_OCL">
+
+			<FXListBehavior
+				id="ModuleTag_SoldDeathFX">
 				<DieMuxData
-					DeathTypes="ALL"
-					DeathTypesForbidden="SUICIDED"
-					ExemptStatus="OVER_WATER" />
-			</CreateObjectDie>
-			
-			<CreateObjectDie
-				id="ModuleTag_Platform_CreateObjectDie"
-				CreationList="JBBaseDefense_Platform_Die_OCL">
+					ExemptStatus="UNDER_FROZEN"
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="SUICIDED" />
+				<Event
+					Index="onDeath"
+					MinThreshold="0"
+					MaxThreshold="0"
+					Direction="Default"
+					OrientToObject="true"
+					ForceUseDoFXObj="false"
+					FX="FX_Civ_Explosion_TinySold" />
+			</FXListBehavior>
+
+			<FXListBehavior
+				id="ModuleTag_AllDeathFX">
 				<DieMuxData
-					DeathTypes="ALL"
-					DeathTypesForbidden="SUICIDED"
-					RequiredStatus="OVER_WATER" />
-			</CreateObjectDie>
-						
-			<DestroyDie
-				id="ModuleTag_Die">
-				<DieMuxData
+					ExemptStatus="UNDER_FROZEN"
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
-			</DestroyDie>		
+				<Event
+					Index="onDeath"
+					MinThreshold="0"
+					MaxThreshold="0"
+					Direction="Default"
+					OrientToObject="true"
+					ForceUseDoFXObj="false"
+					FX="FX_JP_Explosion_TinyHighDie" />
+			</FXListBehavior>
 
-			<ChargeWeaponUpdate
-				id="ModuleTag_ChargeWeapon"
-				ChargeTime="5.0s"
-				OverChargeTime="2.0s"
-				OverChargePercent="40%">
-				<ObjectStatusValidation
-					ForbiddenStatus="IS_FIRING_WEAPON IS_RELOADING_WEAPON"/>
-			</ChargeWeaponUpdate>
+			<FXListBehavior
+				id="ModuleTag_AllFrozenDeathFX">
+				<DieMuxData
+					RequiredStatus="UNDER_FROZEN"
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL" />
+				<Event
+					Index="onDeath"
+					MinThreshold="0"
+					MaxThreshold="0"
+					Direction="Default"
+					OrientToObject="true"
+					ForceUseDoFXObj="false"
+					FX="FX_BuildingFrozenS2" />
+			</FXListBehavior>
 
-			<PrematureDischargeSpecialPower
-				id="ModuleTag_FireKiCannonSpecialPower"
-				SpecialPowerTemplate="SpecialPower_JapanBaseDefenseAdvanced_FireKiCannon"/>
+			<CreateObjectDie
+				id="ModuleTag_AllCreateDie"
+				CreationList="JBBaseDefenseAdvanced_Die_OCL">
+				<DieMuxData
+					ExemptStatus="OVER_WATER UNDER_FROZEN"
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+			</CreateObjectDie>
 
-			<StructureUnpackUpdate
-				id="ModuleTag_StructureUnpack"
-				UnpackTime="40s" />
+			<CreateObjectDie
+				id="ModuleTag_AllFrozenCreateDie"
+				CreationList="JBBaseDefenseAdvanced_Die_OCL">
+				<DieMuxData
+					ExemptStatus="OVER_WATER"
+					RequiredStatus="UNDER_FROZEN"
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_AllWaterCreateDie"
+				CreationList="JBBaseDefenseAdvanced_Platform_Die_OCL">
+				<DieMuxData
+					ExemptStatus="UNDER_FROZEN"
+					RequiredStatus="OVER_WATER"
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_AllFrozenWaterCreateDie"
+				CreationList="JBBaseDefenseAdvanced_Platform_Die_OCL">
+				<DieMuxData
+					RequiredStatus="OVER_WATER UNDER_FROZEN"
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+
+			<DestroyDie
+				id="ModuleTag_AllDestroyDie">
+				<DieMuxData
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+			</DestroyDie>
+
+			<DestroyDie
+				id="ModuleTag_FrozenSoldDestroyDie">
+				<DieMuxData
+					RequiredStatus="UNDER_FROZEN"
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="SUICIDED" />
+			</DestroyDie>
 				
-			<LaserState
-				id="ModuleTag_LaserState"        
-				LaserId="1">
-				<LaserEndParticleSystem>JapanOniLaserHitFlash</LaserEndParticleSystem>
-				<LaserEndParticleSystem>JapanOniLaserHitLight</LaserEndParticleSystem>
-				<LaserEndParticleSystem>JapanOniLaserHitMolt</LaserEndParticleSystem>
-				<LaserEndParticleSystem>JapanOniLaserHitSpark</LaserEndParticleSystem>
-			</LaserState>
-	  
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />
 			<xi:include
@@ -1512,9 +2072,9 @@
 
 			<LUAEventList
 				id="ModuleTag_LUAEventList"
-				EventListName="JapanBaseDefenseAdvancedFunctions" />				
+				EventListName="JapanBaseDefenseAdvancedFunctions" />
 		</Behaviors>
-		
+
 		<AI>
 			<AIUpdate
 				id="ModuleTag_AIUpdate"
@@ -1533,7 +2093,7 @@
 		<Geometry
 			IsSmall="false">
 			<PlacementShape
-				Type="BOX"
+				Type= "BOX"
 				MajorRadius="30.0"
 				MinorRadius="30.0"
 				Height="5.0" />
@@ -1555,7 +2115,7 @@
 		
 		<ClientBehaviors>
 			<ModelConditionAudioLoopClientBehavior 
-				xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_StructureConstructionAudio">
+				id="ModuleTag_StructureConstructionAudio" xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">
 				<ModelConditionSound
 					Sound="JAP_Nanocore_DeployStructureLand" RequiredFlags="STRUCTURE_UNPACKING" ExcludedFlags="OVER_WATER"/>
 				<ModelConditionSound

@@ -648,7 +648,7 @@
 				</ModelConditionState>
 			</ScriptedModelDraw>
 
-			<!-- DRAW STEALTH EFFECTS -->
+			<!-- DRAW STEALTH DETECTION EFFECTS -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Stealth_Detection"
 				ExtraPublicBone="BONE_ABDA_STEALTH_SCAN BONE_ABDA_STEALTH_BEACON"
@@ -674,6 +674,15 @@
 						ExtraMesh="false" />
 				</ModelConditionState>
 				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT"
 					Flags="NONE"
@@ -681,11 +690,24 @@
 					ShareAnimation="false"
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
-					<Script> 
+					<Script>
 						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
 					</Script>
 				</AnimationState>
 				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Script>
+						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
+					</Script>
+				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SELECTED UNDERPOWERED"
@@ -694,11 +716,11 @@
 					ShareAnimation="false"
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
-					<Script> 
+					<Script>
 						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
 					</Script>
 				</AnimationState>
-				
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SELECTED"
@@ -720,7 +742,7 @@
 						AnimationPriority="1"
 						AnimationMustCompleteBlend="false"
 						UseWeaponTiming="false" />
-					<Script> 
+					<Script>
 						CurDrawableShowSubObjectPermanently("FXSPOTLIGHTNEW")
 					</Script>
 				</AnimationState>
@@ -749,6 +771,7 @@
 						ObjectStatus="OVER_WATER"/>
 					
 					<TurretSettings
+						InvalidIdleScanObjectStatus="UNPACKING SOLD"
 						TurretTurnRate="360"
 						MinimumPitch="-30d"
 						AllowsPitch="true" 

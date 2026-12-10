@@ -645,6 +645,7 @@
 						Upgrade="Upgrade_AlliedBaseDefenseTech2" />
 
 					<TurretSettings
+						InvalidIdleScanObjectStatus="UNPACKING SOLD"
 						TurretTurnRate="360"
 						MinimumPitch="-30d"
 						AllowsPitch="true"
@@ -672,6 +673,7 @@
 						ObjectStatus="OVER_WATER" />
 
 					<TurretSettings
+						InvalidIdleScanObjectStatus="UNPACKING SOLD"
 						TurretTurnRate="360"
 						MinimumPitch="-30d"
 						AllowsPitch="true"

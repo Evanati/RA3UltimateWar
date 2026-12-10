@@ -866,11 +866,14 @@
 						Ordering="PRIMARY_WEAPON"
 						Template="JapanBaseDefenseGunGround"
 						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE"/>
+						
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="JapanBaseDefenseGunAir"
 						ObjectStatus="GENERIC_TOGGLE_STATE" />
+						
 					<TurretSettings
+						InvalidIdleScanObjectStatus="UNPACKING"
 						TurretTurnRate="480"
 						TurretPitchRate="360"
 						AllowsPitch="true"
@@ -992,7 +995,7 @@
 
 			<StructureUnpackUpdate
 				id="ModuleTag_StructureUnpack"
-				UnpackTime="15s" />
+				UnpackTime="10s" />
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />			
 			<xi:include
