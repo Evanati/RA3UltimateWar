@@ -9,7 +9,6 @@
 		<Include type="instance" source="DATA:BaseObjects/BaseVehicle.xml" />
 	</Includes>
 
-	<!-- Need CAN_ATTACK for AI to use the unit -->
 	<GameObject
 		id="SovietTransportAircraft"
 		inheritFrom="BaseVehicle"
@@ -1308,7 +1307,7 @@
 				id="ModuleTag_TransportContain"
 				ObjectStatusOfContained="UNSELECTABLE NO_ATTACK"
 				ObjectStatusWhileContaining="CONTAINER_OCCUPIED CANNOT_LAND_AT_AIRFIELD"
-				ContainMax="30"
+				ContainMax="15"
 				AllowEnemiesInside="false"
 				AllowAlliesInside="true"
 				AllowNeutralInside="false"

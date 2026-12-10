@@ -51,12 +51,45 @@
 			</EnemyNearbyHeuristic>
 		</Heuristic>
 		
-		<TargetHeuristic
-			TargetHeuristic="SafestToGroundStructureHeuristic"
-			Priority="20" />
-		<TargetHeuristic
-			TargetHeuristic="SafestToGroundUnitHeuristic"
-			Priority="10" />
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyTechStructureHeuristic" 
+			Priority="4"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
+			Priority="3"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
+			Priority="3"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
+			Priority="3"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			Priority="3"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
+			Priority="2"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
+			Priority="2"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
+			Priority="2"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
+			Priority="2"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
+			Priority="2"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
+			Priority="2"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
+			Priority="1"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
+			Priority="1"/>
 		<Tactic 
 			id="SovietLightAttackByMassAirTransportOfUnits" 
 			Tactic="DefenseAvoidanceAttack" 
@@ -69,35 +102,42 @@
 			EndBehavior="DISBAND">
 			<TeamTemplate 
 				MinUnits="4" 
-				MaxUnits="19" 
-				RegisteredObjectSet="UNITS"
-				IncludeKindOf="INFANTRY" 
-				ExcludeKindOf="IGNORES_SELECT_ALL INFILTRATOR"	
+				MaxUnits="30"
+				RegisteredObjectSet="INFANTRY"
+				IncludeKindOf="CAN_ATTACK" 
+				ExcludeKindOf="VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"
 				AllowedLocomotorTypes="LAND AIR"
 				DistanceSortPoint="TARGET_POINT"
 				SortByDistance="true"
-				Priority="STANDARD" 
+				Priority="LOW" 
 				ReleaseType="RELEASE_TO_PRIORITY"
 				MicroManager="StandardMicroManager">
 				<CreateUnits 
 					UnitName="SovietAntiInfantryVehicle" 
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietAntiVehicleVehicleTech1" 
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietAntiVehicleVehicleTech2" 
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietTransportAircraft" 
 					MinUnits="1" 
 					MaxUnits="1" />
+				<ObjectFilter 
+					Rule="ANY"
+					Relationship="SAME_PLAYER"
+					Include="CAN_ATTACK"
+					Exclude="VEHICLE IGNORES_SELECT_ALL INFILTRATOR"
+					StatusBitFlagsExclude="DAMAGED REALLYDAMAGED">
+				</ObjectFilter>
 			</TeamTemplate>
 		</Tactic>
 	</AIStrategicStateDefinition>
@@ -203,10 +243,10 @@
 			EndBehavior="DISBAND">
 			<TeamTemplate 
 				MinUnits="4" 
-				MaxUnits="19" 
-				RegisteredObjectSet="UNITS"
-				IncludeKindOf="INFANTRY" 
-				ExcludeKindOf="IGNORES_SELECT_ALL INFILTRATOR"	
+				MaxUnits="30"
+				RegisteredObjectSet="INFANTRY"
+				IncludeKindOf="CAN_ATTACK" 
+				ExcludeKindOf="VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"
@@ -218,20 +258,27 @@
 				MicroManager="StandardMicroManager">
 				<CreateUnits 
 					UnitName="SovietAntiVehicleVehicleTech1" 
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietAntiVehicleVehicleTech2" 
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietAntiStructureVehicle" 
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietTransportAircraft" 
 					MinUnits="1" 
 					MaxUnits="1" />
+				<ObjectFilter 
+					Rule="ANY"
+					Relationship="SAME_PLAYER"
+					Include="CAN_ATTACK"
+					Exclude="VEHICLE IGNORES_SELECT_ALL INFILTRATOR"
+					StatusBitFlagsExclude="DAMAGED REALLYDAMAGED">
+				</ObjectFilter>
 			</TeamTemplate>
 		</Tactic>
 	</AIStrategicStateDefinition>
@@ -337,35 +384,42 @@
 			EndBehavior="DISBAND">
 			<TeamTemplate 
 				MinUnits="4" 
-				MaxUnits="19" 
-				RegisteredObjectSet="UNITS"
-				IncludeKindOf="INFANTRY" 
-				ExcludeKindOf="IGNORES_SELECT_ALL INFILTRATOR"	
+				MaxUnits="30"
+				RegisteredObjectSet="INFANTRY"
+				IncludeKindOf="CAN_ATTACK" 
+				ExcludeKindOf="VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"
 				AllowedLocomotorTypes="LAND AIR"
 				DistanceSortPoint="TARGET_POINT"
 				SortByDistance="true"
-				Priority="STANDARD" 
+				Priority="HIGH" 
 				ReleaseType="RELEASE_TO_PRIORITY"
 				MicroManager="StandardMicroManager">
 				<CreateUnits 
 					UnitName="SovietAntiVehicleVehicleTech2"
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietAntiVehicleVehicleTech3" 
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietAntiStructureVehicle" 
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietTransportAircraft" 
 					MinUnits="1" 
 					MaxUnits="1" />
+				<ObjectFilter 
+					Rule="ANY"
+					Relationship="SAME_PLAYER"
+					Include="CAN_ATTACK"
+					Exclude="VEHICLE IGNORES_SELECT_ALL INFILTRATOR"
+					StatusBitFlagsExclude="DAMAGED REALLYDAMAGED">
+				</ObjectFilter>
 			</TeamTemplate>
 		</Tactic>
 	</AIStrategicStateDefinition>

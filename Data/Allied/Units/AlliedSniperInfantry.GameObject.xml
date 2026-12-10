@@ -2059,8 +2059,7 @@
 				id="ModuleTag_WeaponSetUpdate">
 				<WeaponSlotHardpoint
 					ID="1"
-					AllowInterleavedFiring="false"
-					WeaponChoiceCriteria="PREFER_LONGEST_RANGE">
+					AllowInterleavedFiring="false">
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedSniperInfantryWeaponStanding"

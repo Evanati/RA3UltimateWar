@@ -812,7 +812,6 @@
 					Rule="NONE"
 					Relationship="ALLIES">
 					<IncludeThing>AlliedBaseDefenseAdvanced</IncludeThing>
-					<IncludeThing>AlliedAntiVehicleVehicleTech3</IncludeThing>
 				</AcceptableFriends>
 			</NotifyWhenAttackingBehavior>
 			
