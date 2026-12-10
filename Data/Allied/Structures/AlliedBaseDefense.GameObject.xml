@@ -2,160 +2,81 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<Includes>
-		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" /> 			
-		<Include type="all"	source="ART:ABBaseDefense_BLD_SKN.w3x" />				
-		<Include type="all"	source="ART:ABBaseDefense_BLD_BLD.w3x" />
-		<Include type="all"	source="ART:ABBaseDefense_BLD_BLDW.w3x" />		
-		<Include type="all"	source="ART:ABBaseDefense_Platform.w3x" />
-		<Include type="all"	source="ART:ABBaseDefense_Platform_BLD.w3x" />	
-		
+		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" />
+		<Include type="all" source="ART:ABBaseDefense_BLD_SKN.w3x" />
+		<Include type="all" source="ART:ABBaseDefense_BLD_BLD.w3x" />
+		<Include type="all" source="ART:ABBaseDefense_BLD_BLDW.w3x" />
+
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseStructure.xml" />
 	</Includes>
-	
+
 	<GameObject
 		id="AlliedBaseDefense"
 		inheritFrom="BaseStructure"
-		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +POWERED +COVER +HIDE_IF_FOGGED +ACTIVATE_AFTER_UNPACK"
-		Description="Desc:AlliedBaseDefense"
-		TypeDescription="Type:AlliedBaseDefense"
-		RadarPriority="STRUCTURE"
-		FenceWidth="0"
-		FenceXOffset="0"
-		RemoveTerrainRadius="0"
-		EmotionRange="0"
-		PlacementViewAngle="225d"
-		JustBuiltTime="0s"
-		FactoryExitWidth="0"
-		FactoryExtraBibWidth="0"
-		Side="Allies"
-		EditorName="AlliedBaseDefense"
-		EditorSorting="STRUCTURE"
-		BountyValue="0"
-		BuildTime="20"
-		EnergyProduction="-25"
-		EnergyBonus="0"
-		CommandSet="AlliedBaseDefenseCommandSet"
 		SelectPortrait="Portrait_AlliedBaseDefense"
 		ButtonImage="Button_AlliedBaseDefense_on"
-		VoicePriority="0"
-		MinZIncreaseForVoiceMoveToHigherGround="-1"
-		CampnessValue="2000"
-		CampnessValueRadius="300"
-		Scale="1"
+		Side="Allies"
 		HealthBoxHeightOffset="20"
-		LiveCameraFXPitch="0"
-		FormationWidth="1"
-		FormationDepth="1"
-		InstanceScaleFuzziness="0"
-		StructureRubbleHeight="0"
-		RamPower="0"
-		RamZMult="1"
-		ShockwaveResistance="0"
-		CommandPoints="0"
-		CommandPointBonus="0"
-		VoiceAttackChargeTimeout="150"
-		VoiceMoveLandToWaterTimeout="5s"
-		VoiceMoveWaterToLandTimeout="5s"
-		VoiceSelectUnderFireTimeout="20s"
-		VoiceSelectUnderFireDamageTime="3s"
-		MaxDistanceForEngaged="150"
-		EngagedStateTimeout="30"
-		ThreatLevel="1"
-		SlopeLimitIndex="0"
-		PathfindDiameter="-1"
-		SupplyOverride="0"
-		FiringArc="360"
-		CamouflageDetectorLevel="1"
-		PathPriority="25"
+		EditorSorting="STRUCTURE"		
+		BuildTime="20"
+		EnergyProduction="-25"
+		CommandSet="AlliedBaseDefenseCommandSet"
+		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +GARRISONABLE_UNTIL_DESTROYED +POWERED"
+		RadarPriority="STRUCTURE"
+		PlacementViewAngle="225d"
+		CampnessValue="=$CAMPNESS_DEFENSIVE_STRUCTURE"
 		ProductionQueueType="OTHER_STRUCTURE"
 		BuildPlacementTypeFlag="OTHER_STRUCTURE"
-		UnitCategory="STRUCTURE"
+		EditorName="AlliedBaseDefense"
 		WeaponCategory="GUN"
-		HasFiredRecentlyTime="2s"
-		ReinvisibilityDelay="0.5s"
-		InvisibilityOpacityMin="0.4"
-		InvisibilityOpacityMax="0.9"
-		SubGroupPriority="500"
-		EvaEventSecondDamageFarFromFirstScanRange="200"
-		EvaEventSecondDamageFarFromFirstTimeoutMS="155">
-		
+		TypeDescription="Type:AlliedBaseDefense"
+		Description="Desc:AlliedBaseDefense">
+
 		<DisplayName>Name:AlliedBaseDefense</DisplayName>
+		
 		<GameDependency>
 			<RequiredObject>AlliedPowerPlant</RequiredObject>
 		</GameDependency>
+
 		<ObjectResourceInfo>
 			<BuildCost
 				Account="0"
 				Amount="800" />
 		</ObjectResourceInfo>
+
+		<ArmorSet
+			Armor="AlliedPrimaryBaseDefenseArmor"
+			DamageFX="FactionStructureDamageFX" />
 		<ArmorSet
 			Armor="CryoBeamFrozenArmor"
 			DamageFX="VehicleDamageFX"
 			Conditions="SECONDARY_DAMAGE" />
-		<ArmorSet
-			Armor="AlliedPrimaryBaseDefenseArmor"
-			DamageFX="FactionStructureDamageFX" />
+			
 		<DisplayColor
 			R="0"
 			G="0"
 			B="0"
 			A="0" />
+			
 		<SkirmishAIInformation
-			BaseBuildingLocation="DEFENSE"
-			AdditionalRotation="0d"
-			BaseBuildingMaxNudges="3"
-			CrushSpeedBonus="0"
-			OutOfRangePenalty="1.3"
-			ConquerMetricsOverrideDamageType="UNDEFINED"
-			ConquerMetricsOverrideAntiMask="ANTI_GROUND ANTI_WATER"
-			ConquerMetricsDpsBonusAgainstDefenses="1"
-			NearResourceNodeType="ORE"
-			DodgeSafetyDistance="300"
-			BlockIfUnpackTargetBuildingCannotBeRebuilt="true"
-			UnitBuilderStandardCombatUnit="false"
-			TargetDuringCrush="false"
-			CanFireUpCliffs="false"
-			DoesSecondaryDamage="false">
+			BaseBuildingLocation="DEFENSE" >
 			<ConstructionBaseSelectionCriteria
 				ExcludedBaseTypes="NO_BUILD_RADIUS"
 				PreferredBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 				SortOrder="PREFER_MOST_RECENTLY_ATTACKED" />
 		</SkirmishAIInformation>
-		
+
 		<Draws>
+			<!-- DRAW BODY -->
 			<ScriptedModelDraw
-				id="ModuleTag_Draw_Gun"
+				id="ModuleTag_Draw_Body"
 				InitialRecoilSpeed="0.75"
 				MaxRecoilDistance="7"
 				RecoilDamping="2"
 				RecoilSettleSpeed="1"
-				MinLODRequired="LOW"
-				ExtraPublicBone="BONE_CONTACT_POINT_01 BONE_CONTACT_POINT_02 BONE_CONTACT_POINT_03 BONE_CONTACT_POINT_04 BONE_ABBDBEACN BONE_ABBDSCAN BONE_ABBDSPOTLIGHT warhead01 warhead02 warhead03 upwarhead01 upwarhead02 upwarhead03 upwarhead04 upwarhead05 upwarhead06"
-				HighDetailLODThreshold="0"
-				LowDetailLODThreshold="0"
-				AlphaCameraFadeOuterRadius="0"
-				AlphaCameraFadeInnerRadius="0"
-				AlphaCameraAtInnerRadius="100%"
-				BirthFadeTime="0"
 				OkToChangeModelColor="true"
-				AnimationsRequirePower="true"
-				UseYAxisForTurretRotation="false"
-				TrackMarksOnlyWhenCorneringQuickly="false"
-				UseProducerTexture="false"
-				NoRotate="false"
-				UseFiringArcRotation="false"
-				Selectable="true"
-				RandomTextureFixedRandomIndex="false"
-				ParticleBonesCheckDrawable="false"
-				ShadowForceDisable="false"
-				SwitchModelLODMode="false"
-				StaticModelLODMode="false"
-				ShowShadowWhileContained="false"
-				MultiPlayerOnly="false"
-				AffectedByStealth="true"
-				InvertStealthOpacity="false"
-				HighDetailOnly="false">
+				ExtraPublicBone="BONE_CONTACT_POINT_01 BONE_CONTACT_POINT_02 BONE_CONTACT_POINT_03 BONE_CONTACT_POINT_04 warhead01 warhead02 warhead03 upwarhead01 upwarhead02 upwarhead03 upwarhead04 upwarhead05 upwarhead06">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT"
 					RetainSubObjects="false">
@@ -193,6 +114,7 @@
 						TurretArtPitch="0d"
 						TurretID="1" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="BUILD_PLACEMENT_CURSOR"
@@ -201,6 +123,7 @@
 						Name="ABBaseDefense_BLD_SKN"
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING"
@@ -209,6 +132,7 @@
 						Name="ABBaseDefense_BLD_SKN"
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD"
@@ -217,6 +141,7 @@
 						Name="ABBaseDefense_BLD_SKN"
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT"
 					Flags="NONE"
@@ -224,6 +149,7 @@
 					ShareAnimation="false"
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false" />
+					
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="BUILD_PLACEMENT_CURSOR"
@@ -242,6 +168,7 @@
 						CurDrawableHideSubObjectPermanently("upwarhead06")
 					</Script>
 				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER"
@@ -264,6 +191,7 @@
 						AnimationMustCompleteBlend="false"
 						UseWeaponTiming="false" />
 				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING"
@@ -286,6 +214,7 @@
 						AnimationMustCompleteBlend="false"
 						UseWeaponTiming="false" />
 				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD"
@@ -309,38 +238,15 @@
 						UseWeaponTiming="false" />
 				</AnimationState>
 			</ScriptedModelDraw>
-		
+
+			<!-- DRAW TORPEDO SYSTEM -->
 			<ScriptedModelDraw
-				id="ModuleTag_Draw_Torpedo"
+				id="ModuleTag_Draw_Torpedo_System"
 				InitialRecoilSpeed="10"
 				MaxRecoilDistance="5"
 				RecoilDamping="1"
 				RecoilSettleSpeed="0.3"
-				MinLODRequired="LOW"
-				HighDetailLODThreshold="0"
-				LowDetailLODThreshold="0"
-				AlphaCameraFadeOuterRadius="0"
-				AlphaCameraFadeInnerRadius="0"
-				AlphaCameraAtInnerRadius="100%"
-				BirthFadeTime="0"
-				OkToChangeModelColor="true"
-				AnimationsRequirePower="true"
-				UseYAxisForTurretRotation="false"
-				TrackMarksOnlyWhenCorneringQuickly="false"
-				UseProducerTexture="false"
-				NoRotate="false"
-				UseFiringArcRotation="false"
-				Selectable="true"
-				RandomTextureFixedRandomIndex="false"
-				ParticleBonesCheckDrawable="false"
-				ShadowForceDisable="false"
-				SwitchModelLODMode="false"
-				StaticModelLODMode="false"
-				ShowShadowWhileContained="false"
-				MultiPlayerOnly="false"
-				AffectedByStealth="true"
-				InvertStealthOpacity="false"
-				HighDetailOnly="false">
+				OkToChangeModelColor="true">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT"
 					RetainSubObjects="false">
@@ -366,6 +272,7 @@
 						TurretArtPitch="0d"
 						TurretID="2" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="BUILD_PLACEMENT_CURSOR"
@@ -374,6 +281,7 @@
 						Name="ABTORPEDO_SKN"
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER"
@@ -382,6 +290,7 @@
 						Name="ABTORPEDO_SKN"
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD OVER_WATER"
@@ -390,6 +299,7 @@
 						Name="ABTORPEDO_SKN"
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT"
 					Flags="NONE"
@@ -397,7 +307,7 @@
 					ShareAnimation="false"
 					AllowRepeatInRandomPick="false"
 					SimilarRestart="false">
-					<Script> 
+					<Script>
 						CurDrawableShowSubObjectPermanently("Bib")
 						CurDrawableHideSubObjectPermanently("Platform")
 						CurDrawableHideSubObjectPermanently("Platform_FX")
@@ -415,6 +325,7 @@
 						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX01")
 					</Script>
 				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER"
@@ -490,6 +401,7 @@
 						OnlyIfOnWater="false"
 						OnlyIfOnLand="false" />
 				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING"
@@ -526,6 +438,7 @@
 						OnlyIfOnWater="false"
 						OnlyIfOnLand="false" />
 				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD OVER_WATER"
@@ -547,7 +460,7 @@
 						AnimationPriority="1"
 						AnimationMustCompleteBlend="false"
 						UseWeaponTiming="false" />
-					<Script> 
+					<Script>
 						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
@@ -565,6 +478,7 @@
 						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX01")
 					</Script>
 				</AnimationState>
+
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER"
@@ -592,61 +506,37 @@
 					</Script>
 				</AnimationState>
 			</ScriptedModelDraw>
-		
+
+			<!-- DRAW STATUS EFFECTS -->
 			<ScriptedModelDraw
-				id="ModuleTag_Draw_Platform"
-				InitialRecoilSpeed="2"
-				MaxRecoilDistance="3"
-				RecoilDamping="0.4"
-				RecoilSettleSpeed="0.065"
-				MinLODRequired="LOW"
-				HighDetailLODThreshold="0"
-				LowDetailLODThreshold="0"
-				AlphaCameraFadeOuterRadius="0"
-				AlphaCameraFadeInnerRadius="0"
-				AlphaCameraAtInnerRadius="100%"
-				BirthFadeTime="0"
-				OkToChangeModelColor="true"
-				AnimationsRequirePower="true"
-				UseYAxisForTurretRotation="false"
-				TrackMarksOnlyWhenCorneringQuickly="false"
-				UseProducerTexture="false"
-				NoRotate="false"
-				UseFiringArcRotation="false"
-				Selectable="true"
-				RandomTextureFixedRandomIndex="false"
-				ParticleBonesCheckDrawable="false"
-				ShadowForceDisable="false"
-				SwitchModelLODMode="false"
-				StaticModelLODMode="false"
-				ShowShadowWhileContained="false"
-				MultiPlayerOnly="false"
-				AffectedByStealth="true"
-				InvertStealthOpacity="false"
-				HighDetailOnly="false">
+				id="ModuleTag_Draw_Status_Effects"
+				OkToChangeModelColor="true">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT"
 					RetainSubObjects="false">
 					<Model
-						Name="ABBaseDefense_Platform"
+						Name=""
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="SOLD"
 					RetainSubObjects="false">
 					<Model
-						Name="ABBaseDefense_Platform_BLD"
+						Name=""
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING"
 					RetainSubObjects="false">
 					<Model
-						Name="ABBaseDefense_Platform_BLD"
+						Name=""
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="IRONCURTAIN"
@@ -655,6 +545,7 @@
 						Name="ABBDFX"
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FROZEN"
@@ -672,6 +563,7 @@
 						OnlyIfOnWater="false"
 						OnlyIfOnLand="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="PARALYZED"
@@ -680,6 +572,7 @@
 						Name="ABBDFX"
 						ExtraMesh="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="REALLYDAMAGED"
@@ -706,6 +599,7 @@
 						OnlyIfOnWater="false"
 						OnlyIfOnLand="false" />
 				</ModelConditionState>
+
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DAMAGED"
@@ -734,15 +628,8 @@
 				</ModelConditionState>
 			</ScriptedModelDraw>
 		</Draws>
-		
+
 		<Behaviors>
-			<ObjectSMCHelper
-				id="ModuleTag_SMCHelper" />
-			<ObjectDefectionHelper
-				id="ModuleTag_DefectionHelper" />
-			<AttributeModifierPoolUpdate
-				id="ModuleTag_AttributeModifier_Pool" />
-				
 			<WeaponSetUpdate
 				id="ModuleTag_WeaponSetUpdate">
 				<WeaponSlotTurret
@@ -751,24 +638,21 @@
 					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
 					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
 					AutoChooseWeapon="true">
-
-					<!-- Missile Turret (missiles, default) -->
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedBaseDefenseRockets"
-						ForbiddenObjectStatus="WEAPON_UPGRADED_02"/>
-					
-					<!-- Missile Turret (missiles, upgraded) -->
+						ForbiddenObjectStatus="WEAPON_UPGRADED_02" />
+
 					<Weapon
 						Ordering="SECONDARY_WEAPON"
 						Template="AlliedBaseDefenseRocketsUpgrade"
-						Upgrade="Upgrade_AlliedBaseDefenseTech2"/>
-					
+						Upgrade="Upgrade_AlliedBaseDefenseTech2" />
+
 					<TurretSettings
 						TurretTurnRate="360"
 						MinimumPitch="-30d"
-						AllowsPitch="true" 
-						TurretPitchRate="180" 
+						AllowsPitch="true"
+						TurretPitchRate="180"
 						MinIdleScanTime="1.0s"
 						MaxIdleScanTime="4.0s"
 						MinIdleScanAngle="30.0"
@@ -779,25 +663,23 @@
 						</TurretAITargetChooserData>
 					</TurretSettings>
 				</WeaponSlotTurret>
-				
+
 				<WeaponSlotTurret
 					ID="2"
 					AllowInterleavedFiring="false"
 					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
 					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
 					AutoChooseWeapon="true">
-
-					<!-- Missile Turret (torpedoes, default) -->
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedBaseDefenseTorpedoLauncher"
-						ObjectStatus="OVER_WATER"/>
-					
+						ObjectStatus="OVER_WATER" />
+
 					<TurretSettings
 						TurretTurnRate="360"
 						MinimumPitch="-30d"
-						AllowsPitch="true" 
-						TurretPitchRate="180" 
+						AllowsPitch="true"
+						TurretPitchRate="180"
 						MinIdleScanTime="1.0s"
 						MaxIdleScanTime="4.0s"
 						MinIdleScanAngle="30.0"
@@ -809,7 +691,7 @@
 					</TurretSettings>
 				</WeaponSlotTurret>
 			</WeaponSetUpdate>
-			
+
 			<LevelUpUpgrade
 				id="ModuleTag_LevelUpUpgrade_Veteran"
 				RequiresAllTriggers="false"
@@ -822,7 +704,7 @@
 				DoFlash="true">
 				<TriggeredBy>Upgrade_CreationVeterancy_VETERAN</TriggeredBy>
 			</LevelUpUpgrade>
-			
+
 			<LevelUpUpgrade
 				id="ModuleTag_LevelUpUpgrade_Elite"
 				RequiresAllTriggers="false"
@@ -835,7 +717,7 @@
 				DoFlash="true">
 				<TriggeredBy>Upgrade_CreationVeterancy_ELITE</TriggeredBy>
 			</LevelUpUpgrade>
-			
+
 			<LevelUpUpgrade
 				id="ModuleTag_LevelUpUpgrade_Heroic"
 				RequiresAllTriggers="false"
@@ -849,6 +731,8 @@
 				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
 			</LevelUpUpgrade>
 			
+			<FireWeaponWhenDead id="ModuleTag_CatalystDeathWeapon" xai:joinAction="Remove" xmlns:xai="uri:ea.com:eala:asset:instance" />
+
 			<Physics
 				id="ModuleTag_Physics"
 				MaxXRotationVelocity="360"
@@ -874,23 +758,26 @@
 				KillWhenRestingOnGround="false"
 				OrientToFlightPath="false"
 				IgnoreTerrainHeight="true" />
-				
+
 			<StancesBehavior
 				id="ModuleTag_Stance"
 				StanceTemplate="OffensiveStructures" />
-			
+
 			<ProductionUpdate
 				id="ModuleTag_ProductionUpdate"
 				Type="UPGRADE"
 				MaxQueueEntries="1">
 			</ProductionUpdate>
-				
+			
+			<StructureUnpackUpdate
+				id="ModuleTag_StructureUnpack"
+				UnpackTime="2.0s" />
+
 			<ObjectCreationUpgrade
-				id="ModuleTag_ObjectCreationUpgrade"
+				id="ModuleTag_ObjectCreationUpgrade_AI"
 				Delay="1440"
 				GrantUpgrade="Upgrade_AlliedBaseDefenseTech2"
 				UseBuildingProduction="true">
-				
 				<TriggeredBy>Upgrade_AlliedBaseDefenseUpgraderAI</TriggeredBy>
 			</ObjectCreationUpgrade>
 			
@@ -928,7 +815,7 @@
 				AttributeModifier="AttributeModifer_AlliedBaseDefenseTech2">
 				<TriggeredBy>Upgrade_AlliedBaseDefenseTech2</TriggeredBy>
 			</AttributeModifierUpgrade>
-			
+
 			<BuildingDestructionBehavior
 				id="ModuleTag_BuildingDestructionBehavior"
 				AssociatedModule="ModuleTag_Draw_Gun"
@@ -942,12 +829,13 @@
 					DeathTypes="ALL" />
 				<Item
 					BonePrefix="BONE_CONTACT_POINT_"
+					FX="SovietRefineryHit"
 					CreationObject="AlliedNewDebris"
 					FlingVelocity="50" />
 			</BuildingDestructionBehavior>
-			
+
 			<FXListBehavior
-				id="ModuleTag_FXListBehavior_NAD">
+				id="ModuleTag_AllDeathSoundFX" xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">
 				<DieMuxData
 					DamageAmountRequired="-1"
 					MinKillerAngle="1d"
@@ -956,30 +844,34 @@
 					DeathTypesForbidden="SUICIDED" />
 				<Event
 					Index="onDeath"
+					FX="FX_SmallBuildingDieExplosion"
 					MinThreshold="0"
 					MaxThreshold="0"
 					Direction="Default"
 					OrientToObject="true"
 					ForceUseDoFXObj="false" />
 			</FXListBehavior>
+
 			<FXListBehavior
-				id="ModuleTag_FXListBehavior_SD">
+				id="ModuleTag_SoldDeathFX">
 				<DieMuxData
 					ExemptStatus="UNDER_FROZEN"
 					DamageAmountRequired="-1"
 					MinKillerAngle="1d"
 					MaxKillerAngle="-1d"
-					DeathTypes="SUICIDED"/>
+					DeathTypes="SUICIDED" />
 				<Event
 					Index="onDeath"
+					FX="FX_Civ_Explosion_TinySold"
 					MinThreshold="0"
 					MaxThreshold="0"
 					Direction="Default"
 					OrientToObject="true"
 					ForceUseDoFXObj="false" />
 			</FXListBehavior>
+
 			<FXListBehavior
-				id="ModuleTag_FXListBehavior_AD">
+				id="ModuleTag_AllDeathFX">
 				<DieMuxData
 					ExemptStatus="UNDER_FROZEN"
 					DamageAmountRequired="-1"
@@ -989,31 +881,35 @@
 					DeathTypesForbidden="SUICIDED" />
 				<Event
 					Index="onDeath"
+					FX="FX_Civ_Explosion_TinyDie"
 					MinThreshold="0"
 					MaxThreshold="0"
 					Direction="Default"
 					OrientToObject="true"
 					ForceUseDoFXObj="false" />
 			</FXListBehavior>
+
 			<FXListBehavior
-				id="ModuleTag_FXListBehavior_FAD">
+				id="ModuleTag_AllFrozenDeathFX">
 				<DieMuxData
 					RequiredStatus="UNDER_FROZEN"
 					DamageAmountRequired="-1"
 					MinKillerAngle="1d"
 					MaxKillerAngle="-1d"
-					DeathTypes="ALL"/>
+					DeathTypes="ALL" />
 				<Event
 					Index="onDeath"
+					FX="FX_BuildingFrozenS"
 					MinThreshold="0"
 					MaxThreshold="0"
 					Direction="Default"
 					OrientToObject="true"
 					ForceUseDoFXObj="false" />
 			</FXListBehavior>
-			
+
 			<CreateObjectDie
-				id="ModuleTag_CreateObjectDie_A">
+				id="ModuleTag_AllCreateDie"
+				CreationList="ABBaseDefense_Die_OCL">
 				<DieMuxData
 					ExemptStatus="OVER_WATER UNDER_FROZEN"
 					DamageAmountRequired="-1"
@@ -1022,8 +918,10 @@
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
 			</CreateObjectDie>
+
 			<CreateObjectDie
-				id="ModuleTag_CreateObjectDie_FA">
+				id="ModuleTag_AllFrozenCreateDie"
+				CreationList="ABBaseDefense_Die_OCL">
 				<DieMuxData
 					ExemptStatus="OVER_WATER"
 					RequiredStatus="UNDER_FROZEN"
@@ -1032,8 +930,10 @@
 					MaxKillerAngle="-1d"
 					DeathTypes="ALL" />
 			</CreateObjectDie>
+
 			<CreateObjectDie
-				id="ModuleTag_CreateObjectDie_WA">
+				id="ModuleTag_AllWaterCreateDie"
+				CreationList="ABBaseDefensePlatform_Die_OCL">
 				<DieMuxData
 					ExemptStatus="UNDER_FROZEN"
 					RequiredStatus="OVER_WATER"
@@ -1043,8 +943,10 @@
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
 			</CreateObjectDie>
+
 			<CreateObjectDie
-				id="ModuleTag_CreateObjectDie_WFA">
+				id="ModuleTag_AllFrozenWaterCreateDie"
+				CreationList="ABBaseDefensePlatform_Die_OCL">
 				<DieMuxData
 					RequiredStatus="OVER_WATER UNDER_FROZEN"
 					DamageAmountRequired="-1"
@@ -1052,17 +954,19 @@
 					MaxKillerAngle="-1d"
 					DeathTypes="ALL" />
 			</CreateObjectDie>
+
 			<CreateObjectDie
-				id="ModuleTag_CreateObjectDie_NS">
+				id="ModuleTag_SoldCreateDie"
+				CreationList="ABBaseDefense_DieCancel_OCL">
 				<DieMuxData
 					DamageAmountRequired="-1"
 					MinKillerAngle="1d"
 					MaxKillerAngle="-1d"
-					DeathTypes="SUICIDED"/>
+					DeathTypes="SUICIDED" />
 			</CreateObjectDie>
-			
+
 			<DestroyDie
-				id="ModuleTag_DestroyDie_NA">
+				id="ModuleTag_AllDestroyDie">
 				<DieMuxData
 					DamageAmountRequired="-1"
 					MinKillerAngle="1d"
@@ -1070,25 +974,22 @@
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
 			</DestroyDie>
+
 			<DestroyDie
-				id="ModuleTag_DestroyDie_FS">
+				id="ModuleTag_FrozenSoldDestroyDie">
 				<DieMuxData
 					RequiredStatus="UNDER_FROZEN"
 					DamageAmountRequired="-1"
 					MinKillerAngle="1d"
 					MaxKillerAngle="-1d"
-					DeathTypes="SUICIDED"/>
+					DeathTypes="SUICIDED" />
 			</DestroyDie>
-			
-			<StructureUnpackUpdate
-				id="ModuleTag_StructureUnpack"
-				UnpackTime="2.0s" />
-				
+
 			<xi:include
-				href="DATA:Includes/GenericBuildingRepair.xml" />	
+				href="DATA:Includes/GenericBuildingRepair.xml" />
 			<xi:include
-				href="DATA:Includes/GenericEngineerContain.xml" />				
-				
+				href="DATA:Includes/GenericEngineerContain.xml" />
+
 			<LUAEventList
 				id="ModuleTag_LUAEventList"
 				EventListName="AlliedBaseDefenseFunctions" />
@@ -1105,67 +1006,63 @@
 				</UnitAITargetChooserData>	
 			</AIUpdate>
 		</AI>
+		
 		<Body>
 			<ActiveBody
 				id="ModuleTag_Body"
 				MaxHealth="1000" />
 		</Body>
+		
 		<Geometry
 			IsSmall="false">
 			<PlacementShape
-				Type= "BOX"
-				MajorRadius = "15.0"
-				MinorRadius = "15.0"
-				Height = "3.0" >
+				Type="BOX"
+				MajorRadius="15.0"
+				MinorRadius="15.0"
+				Height="3.0" >
 				<Offset
-					x = "0.0"
-					y = "0.0"
-					z = "0.0" />
+					x="0.0"
+					y="0.0"
+					z="0.0" />
 			</PlacementShape>
 			<Shape 
-				Type= "BOX"
-				MajorRadius = "4.02"
-				MinorRadius = "5.25141"
-				Height = "19.227"
-				ContactPointGeneration = "STRUCTURE" >
+				Type="BOX"
+				MajorRadius="4.02"
+				MinorRadius="5.25141"
+				Height="19.227"
+				ContactPointGeneration="STRUCTURE">
 				<Offset
-					x = "0.0"
-					y = "0.0"
-					z = "0.0" />
+					x="0.0"
+					y="0.0"
+					z="0.0" />
 			</Shape>
 			<Shape 
-				Type= "BOX"
-				MajorRadius = "8.93276"
-				MinorRadius = "8.02577"
-				Height = "7.9023"
-				ContactPointGeneration = "STRUCTURE" >
+				Type="BOX"
+				MajorRadius="8.93276"
+				MinorRadius="8.02577"
+				Height="7.9023"
+				ContactPointGeneration="STRUCTURE">
 				<Offset
-					x = "0.0"
-					y = "0.0"
-					z = "12.9889" />
+					x="0.0"
+					y="0.0"
+					z="12.9889" />
 			</Shape>
 			<Shape
-				Type= "BOX"
-				MajorRadius = "7.5"
-				MinorRadius = "10.0"
-				Height = "6.09" >
+				Type="BOX"
+				MajorRadius="7.5"
+				MinorRadius="10.0"
+				Height="6.09">
 				<Offset
-					x = "0.0"
-					y = "0.0"
-					z = "0.0" />
+					x="0.0"
+					y="0.0"
+					z="0.0" />
 			</Shape>
 		</Geometry>
+		
 		<AudioArrayVoice>
-			<AudioEntry
-				Sound="AudioEvent:ALL_TurretSelect"
-				AudioType="voiceSelect" />
+			<AudioEntry Sound="AudioEvent:ALL_TurretSelect" AudioType="voiceSelect" />
 		</AudioArrayVoice>
-		<AudioArraySound>
-<!--
-			<AudioEntry Sound="HumanFaction_SmallBuilding_LightDamageMS" AudioType="soundOnDamaged" />
-			<AudioEntry Sound="HumanFaction_SmallBuilding_HeavyDamageMS" AudioType="soundOnReallyDamaged" />
--->
-		</AudioArraySound>
+
 		<VisionInfo
 			VisionRange="310"
 			ShroudClearingRange="500" />
