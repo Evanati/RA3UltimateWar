@@ -3,10 +3,9 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <Includes>
 		<!-- Micro managers -->
-		<Include type="all" source="DATA:SkirmishAI/MicroManagers/Allied/AlliedBomberAircraftMicroManager.AIMicroManagerData.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/MicroManagers/Allied/AlliedBomberAircraftStealthMicroManager.AIMicroManagerData.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/MicroManagers/Allied/AlliedFighterAircraftMicroManager.AIMicroManagerData.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/MicroManagers/Allied/AlliedFighterAircraftStealthMicroManager.AIMicroManagerData.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/MicroManagers/Allied/AlliedBomberAircraftAttackMicroManager.AIMicroManagerData.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/MicroManagers/Allied/AlliedFighterAircraftUnitEscortMicroManager.AIMicroManagerData.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/MicroManagers/Soviet/SovietMassAirTransportAttackMicroManager.AIMicroManagerData.xml"/>
 	
 		<!-- Opening moves -->
 		<Include type="all" source="DATA:SkirmishAI/OpeningMoves/Allied/AlliedBalanced.SkirmishOpeningMove.xml"/>
@@ -36,15 +35,15 @@
 		<Include type="all" source="DATA:SkirmishAI/States/Allied/BuildStates/AlliedCommon.AIBuildStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Allied/BuildStates/AlliedSpecialForces.AIBuildStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Allied/BuildStates/AlliedSquadronLeader.AIBuildStateDefinition.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/States/Allied/StrategicStates/AlliedCapturePriorityTech.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Allied/StrategicStates/AlliedBomberAircraftAttacks.AIStrategicStateDefinition.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/States/Allied/StrategicStates/AlliedCapturePriorityTech.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Allied/StrategicStates/AlliedDefensiveGarrisons.AIStrategicStateDefinition.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/States/Allied/StrategicStates/AlliedUnitEscort.AIStrategicStateDefinition.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/States/Allied/StrategicStates/AlliedFighterAircraftUnitEscorts.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Allied/StrategicStates/AlliedNavalOutpostExpansionBase.AIStrategicStateDefinition.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/States/Common/StrategicStates/FighterAircraftUnitEscorts.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Common/StrategicStates/HealInfantryByFriendlyFieldHospital.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Common/StrategicStates/RepairVehicleByFriendlyRepairTurret.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Common/StrategicStates/RetreatMCV.AIStrategicStateDefinition.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/States/Common/StrategicStates/UnitEscort.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Japan/BudgetStates/JapanBudgets.AIBudgetStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Japan/BuildStates/JapanBalanced.AIBuildStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Japan/BuildStates/JapanCommon.AIBuildStateDefinition.xml"/>
@@ -59,7 +58,7 @@
 		<Include type="all" source="DATA:SkirmishAI/States/Soviet/BuildStates/SovietShockSpecialist.AIBuildStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietCapturePriorityTech.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietDefensiveGarrisons.AIStrategicStateDefinition.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietMassAirTransportAttack.AIStrategicStateDefinition.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietMassAirTransportAttacks.AIStrategicStateDefinition.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietNavalOutpostExpansionBase.AIStrategicStateDefinition.xml"/>
 			
 		<!-- Targeting heuristics -->

@@ -300,6 +300,10 @@
 			State="EscortMCV"
 			Difficulty="MEDIUM HARD BRUTAL" />
 		<StrategicState
+			id="FighterAircraftHighValueAircraftEscort"
+			State="FighterAircraftHighValueAircraftEscort"
+			Difficulty="MEDIUM HARD BRUTAL" />
+		<StrategicState
 			id="FleetCommand_LandAttackNew"
 			State="FleetCommand_LandAttackNew"
 			Difficulty="MEDIUM HARD BRUTAL" />
@@ -322,10 +326,6 @@
 		<StrategicState
 			id="HealInfantryByFriendlyFieldHospital"
 			State="HealInfantryByFriendlyFieldHospital"
-			Difficulty="MEDIUM HARD BRUTAL" />
-		<StrategicState
-			id="HighValueAircraftFighterAircraftEscort"
-			State="HighValueAircraftFighterAircraftEscort"
 			Difficulty="MEDIUM HARD BRUTAL" />
 		<StrategicState
 			id="JapanCaptureHighPriorityTech"

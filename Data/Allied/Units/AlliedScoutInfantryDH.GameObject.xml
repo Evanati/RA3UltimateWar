@@ -63,7 +63,7 @@
 		WeaponCategory="GUN"
 		CamouflageDetectorLevel="2"
 		VoicePriority="1"
-		Scale="0.62"
+		Scale="0.63"
 		EditorName="AlliedScoutInfantryDH"
 		Description="Desc:AlliedScoutInfantryDH"
 		TypeDescription="Type:AlliedScoutInfantry"

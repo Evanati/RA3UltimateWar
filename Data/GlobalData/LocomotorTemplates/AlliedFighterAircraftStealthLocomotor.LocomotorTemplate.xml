@@ -13,7 +13,7 @@
 		LiftDamaged="80%"
 		BrakingSeconds="0.1s"
 		MinTurnSpeed="150%"
-		PreferredHeight="300"
+		PreferredHeight="350"
 		PreferredHeightDamping="0.1"
 		LookAheadMult="2.0"
 		AllowMotiveForceWhileAirborne="true"

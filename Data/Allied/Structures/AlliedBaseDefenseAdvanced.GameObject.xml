@@ -28,6 +28,7 @@
 		CommandSet="AlliedBaseDefenseAdvancedCommandSet"
 		KindOf="+CAN_ATTACK +FS_BASE_DEFENSE +POWERED +CAN_SEE_THROUGH_STRUCTURE +LINE_OF_SIGHT_IGNORES_BUILDINGS -NOT_AUTOACQUIRABLE"
 		RadarPriority="STRUCTURE"
+		CamouflageDetectorLevel="2"
 		PlacementViewAngle="315d"
 		CampnessValue="=$CAMPNESS_DEFENSIVE_STRUCTURE"
 		ProductionQueueType="OTHER_STRUCTURE"
@@ -41,7 +42,6 @@
 			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:AlliedBaseDefenseAdvanced</DisplayName>
 			
 		<GameDependency>
-			<RequiredObject>AlliedPowerPlant</RequiredObject>
 			<RequiredObject>AlliedTechStructure</RequiredObject>
 		</GameDependency>
 		

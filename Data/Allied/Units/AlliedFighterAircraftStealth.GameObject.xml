@@ -48,7 +48,7 @@
 		</GameDependency>
 			
 		<ObjectResourceInfo>
-			<BuildCost Account="=$ACCOUNT_ORE" Amount="2000"/>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="1500"/>
 		</ObjectResourceInfo>
 		
 		<ArmorSet

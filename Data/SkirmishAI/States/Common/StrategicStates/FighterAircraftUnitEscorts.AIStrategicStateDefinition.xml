@@ -2,7 +2,7 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<AIStrategicStateDefinition
-		id="HighValueAircraftFighterAircraftEscort"
+		id="FighterAircraftHighValueAircraftEscort"
 		MaxRunningCopies="2"
 		MaxInactiveCopies="1"
 		MaxTargets="1">

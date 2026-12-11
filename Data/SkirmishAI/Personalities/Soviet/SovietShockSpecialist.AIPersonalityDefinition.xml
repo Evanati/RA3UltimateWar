@@ -308,16 +308,16 @@
 			State="FighterAircraftFlankAttack_New"
 			Difficulty="HARD BRUTAL" />
 		<StrategicState
+			id="FighterAircraftHighValueAircraftEscort"
+			State="FighterAircraftHighValueAircraftEscort"
+			Difficulty="MEDIUM HARD BRUTAL" />
+		<StrategicState
 			id="HarvesterController"
 			State="HarvesterController"
 			Difficulty="EASY MEDIUM HARD BRUTAL" />
 		<StrategicState
 			id="HealInfantryByFriendlyFieldHospital"
 			State="HealInfantryByFriendlyFieldHospital"
-			Difficulty="MEDIUM HARD BRUTAL" />
-		<StrategicState
-			id="HighValueAircraftFighterAircraftEscort"
-			State="HighValueAircraftFighterAircraftEscort"
 			Difficulty="MEDIUM HARD BRUTAL" />
 		<StrategicState
 			id="JapanEggUnpacker"
@@ -428,16 +428,12 @@
 			State="SovietGrinderVehicleHarrassment"
 			Difficulty="EASY MEDIUM HARD BRUTAL" />
 		<StrategicState
-			id="SovietMassAirTransportHeavyAttack"
-			State="SovietMassAirTransportHeavyAttack"
-			Difficulty="BRUTAL" />
-		<StrategicState
-			id="SovietMassAirTransportLightAttack"
-			State="SovietMassAirTransportLightAttack"
+			id="SovietMassAirTransportDefensiveAttack"
+			State="SovietMassAirTransportDefensiveAttack"
 			Difficulty="MEDIUM HARD BRUTAL" />
 		<StrategicState
-			id="SovietMassAirTransportMediumAttack"
-			State="SovietMassAirTransportMediumAttack"
+			id="SovietMassAirTransportOffensiveAttack"
+			State="SovietMassAirTransportOffensiveAttack"
 			Difficulty="HARD BRUTAL" />
 		<StrategicState
 			id="SovietMortarcycleHarrassment"

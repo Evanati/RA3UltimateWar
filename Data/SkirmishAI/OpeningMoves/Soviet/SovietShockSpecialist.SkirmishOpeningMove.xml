@@ -40,7 +40,7 @@
 		<!-- Rush units -->
 		<Order Time="70s" Build="SovietAntiInfantryInfantry" />
 		<Order Time="74s" Build="SovietAntiInfantryInfantry" />
-		<Order Time="78s" Build="SovietAntiVehicleInfantry" />
+		<Order Time="78s" Build="SovietAntiInfantryInfantry" />
 		<!-- Rush units -->
 		
 		<Order Time="80s" Build="SovietPowerPlantAdvanced" />

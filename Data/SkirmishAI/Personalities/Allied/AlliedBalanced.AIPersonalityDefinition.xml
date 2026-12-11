@@ -248,12 +248,12 @@
 			State="AlliedExpansion_BRUTALNEW"
 			Difficulty="MEDIUM HARD BRUTAL"/>
 		<StrategicState
-			id="AlliedHighValueAircraftFighterAircraftEscort"
-			State="AlliedHighValueAircraftFighterAircraftEscort"
+			id="AlliedFighterAircraftHighValueAircraftEscort"
+			State="AlliedFighterAircraftHighValueAircraftEscort"
 			Difficulty="MEDIUM HARD BRUTAL" />
 		<StrategicState
-			id="AlliedHighValueAircraftStealthFighterAircraftEscort"
-			State="AlliedHighValueAircraftStealthFighterAircraftEscort"
+			id="AlliedFighterAircraftStealthHighValueAircraftEscort"
+			State="AlliedFighterAircraftStealthHighValueAircraftEscort"
 			Difficulty="MEDIUM HARD BRUTAL" />
 		<StrategicState
 			id="AlliedInfantryAttack"

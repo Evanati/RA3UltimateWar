@@ -24,7 +24,7 @@
 		<Nuggets>
 			<DamageNugget
 				id="DefaultDamageNugget"
-				Damage="18.0"
+				Damage="16.0"
 				DamageType="AUTO_CANNON"
 				DelayTimeSeconds="0.5s"
 				DamageFXType="ALLIED_FIGHTER"

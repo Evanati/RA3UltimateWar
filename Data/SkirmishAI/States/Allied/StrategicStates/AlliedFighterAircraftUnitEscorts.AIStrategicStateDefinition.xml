@@ -2,7 +2,7 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<AIStrategicStateDefinition
-		id="AlliedHighValueAircraftFighterAircraftEscort"
+		id="AlliedFighterAircraftHighValueAircraftEscort"
 		MaxRunningCopies="2"
 		MaxInactiveCopies="1"
 		MaxTargets="1">
@@ -97,7 +97,7 @@
 				SortByDistance="true"
 				Priority="HIGH" 
 				ReleaseType="NEVER_RELEASE"
-				MicroManager="AlliedFighterAircraftMicroManager">
+				MicroManager="AlliedFighterAircraftEscortMicroManager">
 				<CreateUnits 
 					UnitName="AlliedFighterAircraft" 
 					MinUnits="0" 
@@ -113,7 +113,7 @@
 	</AIStrategicStateDefinition>
 	
 	<AIStrategicStateDefinition
-		id="AlliedHighValueAircraftStealthFighterAircraftEscort"
+		id="AlliedFighterAircraftStealthHighValueAircraftEscort"
 		MaxRunningCopies="2"
 		MaxInactiveCopies="1"
 		MaxTargets="1">
@@ -199,7 +199,7 @@
 				SortByDistance="true"
 				Priority="HIGH" 
 				ReleaseType="NEVER_RELEASE"
-				MicroManager="AlliedFighterAircraftStealthMicroManager">
+				MicroManager="AlliedFighterAircraftStealthEscortMicroManager">
 				<CreateUnits 
 					UnitName="AlliedFighterAircraftStealth" 
 					MinUnits="0" 

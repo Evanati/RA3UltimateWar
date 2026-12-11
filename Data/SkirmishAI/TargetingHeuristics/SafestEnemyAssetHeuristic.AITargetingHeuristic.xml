@@ -193,12 +193,13 @@
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
-		id="SafestToAirEnemyCivilianGarrisonHeuristic"
-		HeuristicType="EnemyGarrison"
-		VitalKindOf="GARRISON"
+		id="SafestToAirEnemyBaseDefenseHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL"
 		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
 		Relationship="ENEMIES"
-		RequireUniqueTarget="true"
+		RequireUniqueTarget="false"
 		SortType="ThreatToAir"
 		ThreatFinderRange="1000.0"
 		SearchRange="9999.0">
@@ -210,13 +211,12 @@
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
-		id="SafestToAirEnemyBaseDefenseHeuristic"
-		HeuristicType="EnemyStructure"
-		VitalKindOf="FS_BASE_DEFENSE"
-		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL"
+		id="SafestToAirEnemyCivilianGarrisonHeuristic"
+		HeuristicType="EnemyGarrison"
+		VitalKindOf="GARRISON"
 		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
 		Relationship="ENEMIES"
-		RequireUniqueTarget="false"
+		RequireUniqueTarget="true"
 		SortType="ThreatToAir"
 		ThreatFinderRange="1000.0"
 		SearchRange="9999.0">

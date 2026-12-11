@@ -27,6 +27,7 @@
 		CommandSet="JapanBaseDefenseAdvancedCommandSet"		
 		KindOf="+CAN_ATTACK +FS_BASE_DEFENSE +POWERED +CAN_SEE_THROUGH_STRUCTURE +LINE_OF_SIGHT_IGNORES_BUILDINGS +ACTIVATE_AFTER_UNPACK -NOT_AUTOACQUIRABLE"
 		RadarPriority="STRUCTURE"
+		CamouflageDetectorLevel="2"
 		PlacementViewAngle="45d"
 		ProductionQueueType="OTHER_STRUCTURE"
 		BuildPlacementTypeFlag="OTHER_STRUCTURE"

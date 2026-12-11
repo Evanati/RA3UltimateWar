@@ -44,45 +44,9 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyTechStructureHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
-			Priority="1"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
 			Priority="1"/>
 		<Tactic 
-			id="AlliedBomberAircraftOffensiveBombardmentAttack" 
+			id="AlliedBomberAircraftOffensiveBombardmentAttacks" 
 			Tactic="SimpleAttack"
 			Targetless="false"
 			Difficulty="HARD BRUTAL"
@@ -105,7 +69,7 @@
 				SortByDistance="true"
 				Priority="HIGH" 
 				ReleaseType="NEVER_RELEASE"
-				MicroManager="AlliedBomberAircraftOffensiveMicroManager">
+				MicroManager="AlliedBomberAircraftOffensiveAttackMicroManager">
 				<CreateUnits 
 					UnitName="AlliedBomberAircraft" 
 					MinUnits="1" 
@@ -166,21 +130,12 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyNonAerialCommandoHeuristic" 
-			Priority="5"/>
+			Priority="1"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyHighValueNonAerialVehicleHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMediumValueNonAerialVehicleHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyLowValueNonAerialVehicleHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyInfantryHeuristic" 
 			Priority="1"/>
 		<Tactic 
-			id="AlliedBomberAircraftDefensiveBombardmentAttack" 
+			id="AlliedBomberAircraftDefensiveBombardmentAttacks" 
 			Tactic="SimpleAttack"
 			Targetless="false"
 			Difficulty="MEDIUM HARD BRUTAL"
@@ -203,7 +158,7 @@
 				SortByDistance="true"
 				Priority="HIGH" 
 				ReleaseType="NEVER_RELEASE"
-				MicroManager="AlliedBomberAircraftDefensiveMicroManager">
+				MicroManager="AlliedBomberAircraftDefensiveAttackMicroManager">
 				<CreateUnits 
 					UnitName="AlliedBomberAircraft" 
 					MinUnits="0" 
@@ -252,45 +207,9 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyTechStructureHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
-			Priority="1"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
 			Priority="1"/>
 		<Tactic 
-			id="AlliedBomberAircraftStealthOffensiveBombardmentAttack" 
+			id="AlliedBomberAircraftStealthOffensiveBombardmentAttacks" 
 			Tactic="SimpleAttack"
 			Targetless="false"
 			Difficulty="HARD BRUTAL"
@@ -313,7 +232,7 @@
 				SortByDistance="true"
 				Priority="HIGH" 
 				ReleaseType="NEVER_RELEASE"
-				MicroManager="AlliedBomberAircraftStealthOffensiveMicroManager">
+				MicroManager="AlliedBomberAircraftStealthOffensiveAttackMicroManager">
 				<CreateUnits 
 					UnitName="AlliedBomberAircraftStealth" 
 					MinUnits="1" 
@@ -365,21 +284,12 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyNonAerialCommandoHeuristic" 
-			Priority="5"/>
+			Priority="1"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyHighValueNonAerialVehicleHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMediumValueNonAerialVehicleHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyLowValueNonAerialVehicleHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyInfantryHeuristic" 
 			Priority="1"/>
 		<Tactic 
-			id="AlliedBomberAircraftStealthDefensiveBombardmentAttack" 
+			id="AlliedBomberAircraftStealthDefensiveBombardmentAttacks" 
 			Tactic="SimpleAttack"
 			Targetless="false"
 			Difficulty="MEDIUM HARD BRUTAL"
@@ -402,7 +312,7 @@
 				SortByDistance="true"
 				Priority="HIGH" 
 				ReleaseType="NEVER_RELEASE"
-				MicroManager="AlliedBomberAircraftStealthDefensiveMicroManager">
+				MicroManager="AlliedBomberAircraftStealthDefensiveAttackMicroManager">
 				<CreateUnits 
 					UnitName="AlliedBomberAircraftStealth" 
 					MinUnits="0" 

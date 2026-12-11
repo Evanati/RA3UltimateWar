@@ -9,6 +9,7 @@
 		<!-- Experience level templates -->
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedBaseDefenseMGTExperienceLevels.ExperienceLevelTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedBarracksExperienceLevels.ExperienceLevelTemplate.xml"/>
+		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedOutpostUPGExperienceLevels.ExperienceLevelTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedScoutInfantryDHExperienceLevels.ExperienceLevelTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/ExperienceLevelTemplates/AlliedTransportHelicopterExperienceLevels.ExperienceLevelTemplate.xml"/>
 		
@@ -23,6 +24,7 @@
 		<Include type="all" source="DATA:GlobalData/LocomotorTemplates/AlliedFighterAircraftLocomotor.LocomotorTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/LocomotorTemplates/AlliedFighterAircraftStealthLocomotor.LocomotorTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/LocomotorTemplates/HumanReactiveLocomotor.LocomotorTemplate.xml"/>
+		<Include type="all" source="DATA:GlobalData/LocomotorTemplates/SovietTransportAircraftLocomotor.LocomotorTemplate.xml"/>
 		
 		<!-- Logic commands -->
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ConstructAlliedBaseDefenseMGT.LogicCommand.xml"/>
