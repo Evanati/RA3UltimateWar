@@ -12,6 +12,7 @@
 		<Include type="all" source="DATA:Allied/Structures/AlliedBaseDefenseMGT.GameObject.xml"/>
 		<Include type="all" source="DATA:Allied/Structures/AlliedBaseDefenseRT.GameObject.xml"/>
 		<Include type="all" source="DATA:Allied/Structures/AlliedOutpost.GameObject.xml"/>
+		<Include type="all" source="DATA:Allied/Structures/AlliedOutpostUPG.GameObject.xml"/>
 		
 		<!-- Units -->
 		<Include type="all" source="DATA:Allied/Units/AlliedAntiVehicleInfantry.GameObject.xml"/>

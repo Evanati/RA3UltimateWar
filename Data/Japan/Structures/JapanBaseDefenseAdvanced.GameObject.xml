@@ -25,7 +25,7 @@
 		EditorSorting="STRUCTURE"		
 		EnergyProduction="-75"
 		CommandSet="JapanBaseDefenseAdvancedCommandSet"		
-		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +POWERED +CAN_SEE_THROUGH_STRUCTURE +LINE_OF_SIGHT_IGNORES_BUILDINGS +ACTIVATE_AFTER_UNPACK"
+		KindOf="+CAN_ATTACK +FS_BASE_DEFENSE +POWERED +CAN_SEE_THROUGH_STRUCTURE +LINE_OF_SIGHT_IGNORES_BUILDINGS +ACTIVATE_AFTER_UNPACK -NOT_AUTOACQUIRABLE"
 		RadarPriority="STRUCTURE"
 		PlacementViewAngle="45d"
 		ProductionQueueType="OTHER_STRUCTURE"
@@ -1923,10 +1923,11 @@
 					FX="JapanStructureHit"
 					FlingVelocity="100.0" />
 			</BuildingDestructionBehavior>
-
+			
 			<FXListBehavior
-				id="ModuleTag_AllDeathSoundFX" ns0:joinAction="Replace" xmlns:ns0="uri:ea.com:eala:asset:instance">
+				id="ModuleTag_AllDeathFX">
 				<DieMuxData
+					ExemptStatus="UNDER_FROZEN"
 					DamageAmountRequired="-1"
 					MinKillerAngle="1d"
 					MaxKillerAngle="-1d"
@@ -1939,7 +1940,7 @@
 					Direction="Default"
 					OrientToObject="true"
 					ForceUseDoFXObj="false"
-					FX="FX_SmallBuildingDieExplosion" />
+					FX="FX_JP_Explosion_TinyHighDie" />
 			</FXListBehavior>
 
 			<FXListBehavior
@@ -1961,25 +1962,6 @@
 			</FXListBehavior>
 
 			<FXListBehavior
-				id="ModuleTag_AllDeathFX">
-				<DieMuxData
-					ExemptStatus="UNDER_FROZEN"
-					DamageAmountRequired="-1"
-					MinKillerAngle="1d"
-					MaxKillerAngle="-1d"
-					DeathTypes="ALL"
-					DeathTypesForbidden="SUICIDED" />
-				<Event
-					Index="onDeath"
-					MinThreshold="0"
-					MaxThreshold="0"
-					Direction="Default"
-					OrientToObject="true"
-					ForceUseDoFXObj="false"
-					FX="FX_JP_Explosion_TinyHighDie" />
-			</FXListBehavior>
-
-			<FXListBehavior
 				id="ModuleTag_AllFrozenDeathFX">
 				<DieMuxData
 					RequiredStatus="UNDER_FROZEN"
@@ -1995,6 +1977,24 @@
 					OrientToObject="true"
 					ForceUseDoFXObj="false"
 					FX="FX_BuildingFrozenS2" />
+			</FXListBehavior>
+			
+			<FXListBehavior
+				id="ModuleTag_DieSound" ns0:joinAction="Replace" xmlns:ns0="uri:ea.com:eala:asset:instance">
+				<DieMuxData
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+				<Event
+					Index="onDeath"
+					MinThreshold="0"
+					MaxThreshold="0"
+					Direction="Default"
+					OrientToObject="true"
+					ForceUseDoFXObj="false"
+					FX="FX_SmallBuildingDieExplosion" />
 			</FXListBehavior>
 
 			<CreateObjectDie

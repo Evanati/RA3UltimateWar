@@ -22,7 +22,7 @@
 		BuildTime="20"
 		EnergyProduction="-25"
 		CommandSet="AlliedBaseDefenseCommandSet"
-		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +GARRISONABLE_UNTIL_DESTROYED +POWERED"
+		KindOf="+CAN_ATTACK +FS_BASE_DEFENSE +POWERED -NOT_AUTOACQUIRABLE"
 		RadarPriority="STRUCTURE"
 		PlacementViewAngle="225d"
 		CampnessValue="=$CAMPNESS_DEFENSIVE_STRUCTURE"
@@ -832,10 +832,11 @@
 					CreationObject="AlliedNewDebris"
 					FlingVelocity="50" />
 			</BuildingDestructionBehavior>
-
+			
 			<FXListBehavior
-				id="ModuleTag_AllDeathSoundFX" xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">
+				id="ModuleTag_AllDeathFX">
 				<DieMuxData
+					ExemptStatus="UNDER_FROZEN"
 					DamageAmountRequired="-1"
 					MinKillerAngle="1d"
 					MaxKillerAngle="-1d"
@@ -843,7 +844,7 @@
 					DeathTypesForbidden="SUICIDED" />
 				<Event
 					Index="onDeath"
-					FX="FX_SmallBuildingDieExplosion"
+					FX="FX_Civ_Explosion_TinyDie"
 					MinThreshold="0"
 					MaxThreshold="0"
 					Direction="Default"
@@ -870,25 +871,6 @@
 			</FXListBehavior>
 
 			<FXListBehavior
-				id="ModuleTag_AllDeathFX">
-				<DieMuxData
-					ExemptStatus="UNDER_FROZEN"
-					DamageAmountRequired="-1"
-					MinKillerAngle="1d"
-					MaxKillerAngle="-1d"
-					DeathTypes="ALL"
-					DeathTypesForbidden="SUICIDED" />
-				<Event
-					Index="onDeath"
-					FX="FX_Civ_Explosion_TinyDie"
-					MinThreshold="0"
-					MaxThreshold="0"
-					Direction="Default"
-					OrientToObject="true"
-					ForceUseDoFXObj="false" />
-			</FXListBehavior>
-
-			<FXListBehavior
 				id="ModuleTag_AllFrozenDeathFX">
 				<DieMuxData
 					RequiredStatus="UNDER_FROZEN"
@@ -899,6 +881,24 @@
 				<Event
 					Index="onDeath"
 					FX="FX_BuildingFrozenS"
+					MinThreshold="0"
+					MaxThreshold="0"
+					Direction="Default"
+					OrientToObject="true"
+					ForceUseDoFXObj="false" />
+			</FXListBehavior>
+			
+			<FXListBehavior
+				id="ModuleTag_DieSound" xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">
+				<DieMuxData
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+				<Event
+					Index="onDeath"
+					FX="FX_SmallBuildingDieExplosion"
 					MinThreshold="0"
 					MaxThreshold="0"
 					Direction="Default"

@@ -6,8 +6,6 @@
 		<Include type="all" source="ART:AUOutPost.w3x" />
 		<Include type="all" source="ART:AUOutPost_FX.w3x" />
 		<Include type="all" source="ART:AUHarvester_Unpack.w3x" />
-		<Include type="all" source="ART:AUOutPost_Platform.w3x" />
-		<Include type="all" source="ART:AUOutPost_Platform_BLD.w3x" />
 		<Include type="all" source="ART:AUOutPost_UPGRADE.w3x" />
 		
 		<!-- Base Object -->
@@ -16,29 +14,36 @@
 
 	<Defines>
 		<Define 
-			name="ALLIED_OUTPOST_LOCAL_UNPACK_TIME" 
+			name="ALLIED_OUTPOST_UPG_LOCAL_UNPACK_TIME" 
 			value="30s" />
 	</Defines>
 
 	<GameObject
-		id="AlliedOutpostUPG"
+		id="AlliedOutPostUPG"
 		inheritFrom="BaseStructure"
-		SelectPortrait="Portrait_AlliedOutpost"
-		ButtonImage="Button_AlliedOutpost"
+		KindOf="+CAN_ATTACK +OUTPOST +FS_FACTORY +FS_AIR_FIELD +AIRFIELD +ACTIVATE_AFTER_UNPACK +IGNORE_FOR_VICTORY"
+		SelectPortrait="AlliedOutPostNewPortrait"
+		ButtonImage="AlliedOutPostNewButton"
 		Side="Allies"
+		ThreatLevel="1"
+		HealthBoxHeightOffset="10"
 		EditorSorting="STRUCTURE"
+		UnitCategory="STRUCTURE"
 		BuildTime="30"
 		CommandSet="AlliedOutpostCommandSet"
-		KindOf="+ACTIVATE_AFTER_UNPACK +OUTPOST +IGNORE_FOR_VICTORY"
 		RadarPriority="STRUCTURE"
+		PathPriority="25"
+		SubGroupPriority="500"
+		CampnessValue="2000"
+		CampnessValueRadius="300"
 		PlacementViewAngle="225d"
 		BuildPlacementTypeFlag="OTHER_STRUCTURE"
-		EditorName="AlliedOutpost"
-		Description="DESC:AlliedOutpost"
-		TypeDescription="Type:AlliedOutpost">
+		EditorName="AlliedOutPostUPG"
+		Description="DESC:AlliedOutPostUPG"
+		TypeDescription="Type:AlliedOutPostUPG">
 		
 		<DisplayName
-			xmlns:xai="uri:ea.com:eala:asset:instance" xai:joinAction="Replace">Name:AlliedOutpost</DisplayName>
+			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:AlliedOutPostUPG</DisplayName>
 
 		<GameDependency>
 			<RequiredObject>AlliedConstructionYard</RequiredObject>
@@ -55,10 +60,11 @@
 			DamageFX="FactionStructureDamageFX" />
 
 		<Draws>
+			<!-- DRAW BODY -->
 			<ScriptedModelDraw
-				id="ModuleTag_Draw"
+				id="ModuleTag_Draw_Body"
 				OkToChangeModelColor="true"
-				ExtraPublicBone="BONE_CONTACT_POINT_01 BONE_CONTACT_POINT_02 BONE_CONTACT_POINT_03 BONE_CONTACT_POINT_04 BONE_CONTACT_POINT_05 BONE_CONTACT_POINT_06 BONE_CONTACT_POINT_07 BONE_CONTACT_POINT_08 BONE_CONTACT_POINT_09 BONE_CONTACT_POINT_10">
+				ExtraPublicBone="ROOTTRANSFORM BONE_CONTACT_POINT_01 BONE_CONTACT_POINT_02 BONE_CONTACT_POINT_03 BONE_CONTACT_POINT_04 BONE_CONTACT_POINT_05 BONE_CONTACT_POINT_06 BONE_CONTACT_POINT_07 BONE_CONTACT_POINT_08 BONE_CONTACT_POINT_09 BONE_CONTACT_POINT_10">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Model
@@ -71,7 +77,7 @@
 					<Model
 						Name="AUHarvester_Unpack" />
 				</ModelConditionState>
-
+				
 				<AnimationState
 					ParseCondStateType="PARSE_DEFAULT"
 					Flags="RESTART_ANIM_WHEN_COMPLETE">
@@ -90,10 +96,183 @@
 						AnimationBlendTime="0" />
 				</AnimationState>
 			</ScriptedModelDraw>
-
-			<!-- DRAW UPGRADE -->
+			
+			<!-- DRAW AIRFIELD -->
 			<ScriptedModelDraw
-				id="ModuleTag_Draw_UPGRADE"
+				id="ModuleTag_Draw_Airfield"
+				OkToChangeModelColor="true"
+				ExtraPublicBone="Runway0Park0Han">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="ALLIEDOUTPOSTAIR_SKN" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Model
+						Name="ALLIEDOUTPOSTAIR_SKN" />
+				</ModelConditionState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					Flags="RESTART_ANIM_WHEN_COMPLETE">
+					<Animation
+						AnimationName="ALLIEDOUTPOSTAIR_IDLA"
+						AnimationMode="LOOP" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					StateName="STATE_StartUnpak">
+					<Animation
+						AnimationName="ALLIEDOUTPOSTAIR_BLD"
+						AnimationMode="MATCH_UNPACKING"
+						AnimationBlendTime="0" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD">
+					<Animation
+						AnimationName="ALLIEDOUTPOSTAIR_SOLD"
+						AnimationMode="ONCE" />
+				</AnimationState>
+			</ScriptedModelDraw>
+			
+			<!-- DRAW AIRFIELD ATTACHMENT -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Airfield_Attachment"
+				OkToChangeModelColor="true"
+				AttachToBoneInAnotherModule="BONE_ABHARVESTER_BASE">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Model
+						Name="AIRATTACHOP_SKN" />
+				</ModelConditionState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					StateName="STATE_StartUnpak">
+					<Animation
+						AnimationName="AIRATTACHOP_DOWN"
+						AnimationMode="ONCE"
+						AnimationBlendTime="0" />
+				</AnimationState>
+			</ScriptedModelDraw>
+			
+			<!-- DRAW MISSILE TURRET -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Missile_Turret"
+				OkToChangeModelColor="true"
+				ExtraPublicBone="FX_WEAPON_01 FX_WEAPON_02 FX_WEAPON_03 FX_WEAPONBACK_01 FX_WEAPONBACK_02 FX_WEAPONBACK_03 BONE_TURREPITCH BONE_BASE BONE_MISSILEPOD"
+				AttachToBoneInAnotherModule="ROOTTRANSFORM">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="ALLIEDOUTPOSTAIR_TURRET" />
+					<WeaponFireFXBone
+						WeaponSlotID="1"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_WEAPONBACK_" />
+					<WeaponLaunchBone
+						WeaponSlotID="1"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_WEAPON_" />
+					<Turret
+						TurretNameKey="BONE_BASE"
+						TurretArtAngle="0d"
+						TurretPitch="BONE_TURREPITCH"
+						TurretArtPitch="0d"
+						TurretID="1" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Script>
+						CurDrawableHideSubObjectPermanently("NEWSKIN")
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_2">
+					<Script>
+						CurDrawableHideSubObjectPermanently("NEWSKIN")
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_1">
+					<Script>
+						CurDrawableShowSubObjectPermanently("NEWSKIN")
+					</Script>
+				</AnimationState>
+			</ScriptedModelDraw>
+
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Upgraded_Missile_Turret"
+				OkToChangeModelColor="true"
+				ExtraPublicBone="BONE_ADVBASE BONE_ADVTURREPITCH BONE_MISSILEPODADV FX_ADVWEAPON_01 FX_ADVWEAPON_02 FX_ADVWEAPON_03 FX_ADVWEAPON_04 FX_ADVWEAPON_05 FX_ADVWEAPON_06 FX_ADVWEAPONBACK_01 FX_ADVWEAPONBACK_02 FX_ADVWEAPONBACK_03 FX_ADVWEAPONBACK_04 FX_ADVWEAPONBACK_05 FX_ADVWEAPONBACK_06"
+				AttachToBoneInAnotherModule="ROOTTRANSFORM">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="ALLIEDOUTPOSTAIR_TURRETADV" />
+					<WeaponFireFXBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_ADVWEAPONBACK_" />
+					<WeaponLaunchBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_ADVWEAPON_" />
+					<Turret
+						TurretNameKey="BONE_ADVBASE"
+						TurretArtAngle="0d"
+						TurretPitch="BONE_ADVTURREPITCH"
+						TurretArtPitch="0d"
+						TurretID="2" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Script>
+						CurDrawableHideSubObjectPermanently("ADVNEWSKIN")
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_2">
+					<Script>
+						CurDrawableShowSubObjectPermanently("ADVNEWSKIN")
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_1">
+					<Script>
+						CurDrawableHideSubObjectPermanently("ADVNEWSKIN")
+					</Script>
+				</AnimationState>
+			</ScriptedModelDraw>
+			
+			<!-- DRAW DISH UPGRADE -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Dish_Upgrade"
 				ExtraPublicBone="FX_BONE_UPGRADE_DISH">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT">
@@ -115,7 +294,7 @@
 						Name="" />
 				</ModelConditionState>
 			</ScriptedModelDraw>
-
+			
 			<!-- DRAW PLATFORM -->
 			<ScriptedModelDraw
 				id="ModuleTag_Draw_Platform"
@@ -123,105 +302,62 @@
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Model
-						Name="AUOutPost_Platform" />
+						Name="" />
 				</ModelConditionState>
 				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="FROZEN">
+					ConditionsYes="OVER_WATER">
 					<Model
-						Name="AUOutPost_Platform" />
-					<ParticleSysBone
-						BoneName="None"
-						FXParticleSystemTemplate="AlliedCryoFrozenMistBuildingSmall"
-						FollowBone="true" />
-					<Material
-						ShaderName="ObjectsFrozen.fx"
-						TechniqueName="Default">
-						<Constants>
-							<Texture
-								Name="DiffuseTexture">
-								<Value>ABPlatform</Value>
-							</Texture>
-							<Texture
-								Name="NormalMap">
-								<Value>ABPlatform_NRM</Value>
-							</Texture>
-							<Texture
-								Name="SpecMap">
-								<Value>ABPlatform_SPM</Value>
-							</Texture>
-							<Float
-								Name="EnvMult">
-								<Value>1.000000</Value>
-							</Float>
-							<Bool
-								Name="AlphaTestEnable">
-								<Value>false</Value>
-							</Bool>
-						</Constants>
-					</Material>
+						Name="ALLIEDOUTPOSTAIR_PLANTFORM_SKN" />
 				</ModelConditionState>
 				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="OVER_WATER STRUCTURE_UNPACKING">
+					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER">
 					<Model
-						Name="AUOutPost_Platform_BLD" />
-					<ParticleSysBone
-						BoneName="None"
-						FXParticleSystemTemplate="ABPowerPlantWakeSplash"
-						FollowBone="true" />
+						Name="ALLIEDOUTPOSTAIR_PLANTFORMBLD_SKN" />
 				</ModelConditionState>
-
+				
 				<AnimationState
-					ParseCondStateType="PARSE_DEFAULT">
-					<Script>
-						CurDrawableShowSubObjectPermanently("Bib")
-						CurDrawableHideSubObjectPermanently("Platform")
-						CurDrawableHideSubObjectPermanently("Platform_FX")
-					</Script>
-				</AnimationState>
-				
+					ParseCondStateType="PARSE_DEFAULT" />
+					
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER">
 					<Animation
-						AnimationName="AUOutPost_Platform_BLD"
-						AnimationMode="ONCE" />
+						AnimationName="ALLIEDOUTPOSTAIR_PLANTFORMBLD_BLD"
+						AnimationMode="ONCE_BACKWARDS" />
 					<ParticleSysBone
 						BoneName="None"
-						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupFroth"
+						FXParticleSystemTemplate="WaterBuildup_Mist_Tiny"
 						FollowBone="true" />
 					<ParticleSysBone
 						BoneName="None"
-						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupMist"
+						FXParticleSystemTemplate="WaterBuildup_Froth_Tiny"
 						FollowBone="true" />
 					<ParticleSysBone
 						BoneName="None"
-						FXParticleSystemTemplate="AlliedPowerPlantBuildupFlashes"
+						FXParticleSystemTemplate="WaterBuildup_Froth_AOPU"
 						FollowBone="true" />
 					<ParticleSysBone
 						BoneName="None"
-						FXParticleSystemTemplate="AlliedPowerPlantBuildupSparksSeed"
+						FXParticleSystemTemplate="WaterBuildup_Mist_AOPU"
 						FollowBone="true" />
 				</AnimationState>
 				
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER">
-					<Script>
-						CurDrawableShowSubObjectPermanently("Platform")
-						CurDrawableShowSubObjectPermanently("Platform_FX")
-						CurDrawableHideSubObjectPermanently("Bib")
-					</Script>
+					<Animation
+						AnimationName="ALLIEDOUTPOSTAIR_PLANTFORM_IDLA"
+						AnimationMode="LOOP" />
 				</AnimationState>
 			</ScriptedModelDraw>
-
+			
 			<!-- DRAW PARTICLES -->
-
 			<ScriptedModelDraw
-				id="ModuleTag_Draw_FX"
+				id="ModuleTag_Draw_Particles"
 				OkToChangeModelColor="true">
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT">
@@ -231,17 +367,41 @@
 				
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
-					ConditionsYes="DAMAGED">
+					ConditionsYes="SOLD">
+					<Model
+						Name="AUOutPost_FX" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Model
+						Name="AUOutPost_FX" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="IRONCURTAIN">
+					<Model
+						Name="AUOutPost_FX" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FROZEN">
 					<Model
 						Name="AUOutPost_FX" />
 					<ParticleSysBone
-						BoneName="FX_bone01"
-						FXParticleSystemTemplate="GenericDStateSmoke"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="FX_bone01"
-						FXParticleSystemTemplate="GenericDStateFire"
-						FollowBone="true" />
+						BoneName="None"
+						FXParticleSystemTemplate="BuildingFrozenMistC15x25x15"
+						FollowBone="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PARALYZED">
+					<Model
+						Name="AUOutPost_FX" />
 				</ModelConditionState>
 				
 				<ModelConditionState
@@ -250,99 +410,224 @@
 					<Model
 						Name="AUOutPost_FX" />
 					<ParticleSysBone
-						BoneName="FX_bone01"
-						FXParticleSystemTemplate="GenericDStateSmoke"
-						FollowBone="true" />
-					<ParticleSysBone
-						BoneName="FX_bone01"
-						FXParticleSystemTemplate="GenericDStateFire"
+						BoneName="FX_bone02"
+						FXParticleSystemTemplate="VehicleDamaged_Medium_Smoke"
 						FollowBone="true" />
 					<ParticleSysBone
 						BoneName="FX_bone02"
-						FXParticleSystemTemplate="GenericDStateSmoke"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Fire"
+						FollowBone="true" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DAMAGED">
+					<Model
+						Name="AUOutPost_FX" />
+					<ParticleSysBone
+						BoneName="FX_bone02"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Smoke"
 						FollowBone="true" />
 					<ParticleSysBone
 						BoneName="FX_bone02"
-						FXParticleSystemTemplate="GenericDStateFire"
+						FXParticleSystemTemplate="Damaged_Sparks_Large"
 						FollowBone="true" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+			
+			<!-- DRAW HEALING DECAL -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Healing_Decal"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Model
+						Name="" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SELECTED">
+					<Model
+						Name="FXInvisBone" />
+					<ShadowInfo
+						Type="ADDITIVE_DECAL"
+						SizeX="340"
+						SizeY="340"
+						OverrideLODVisibility="true"
+						MaxHeight="500"
+						UseHouseColor="true"
+						Texture="Decal_Heal_CO"
+						LocalPlayerOnly="true" />
 				</ModelConditionState>
 			</ScriptedModelDraw>
 		</Draws>
 
 		<Behaviors>
-			<Physics
-				id="ModuleTag_Physics" />
+			<WeaponSetUpdate
+				id="ModuleTag_WeaponSetUpdate">
+				<WeaponSlotTurret
+					ID="1"
+					AllowInterleavedFiring="true"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="AlliedOutPoseRockets"
+						ObjectStatus="WEAPON_UPGRADED_01"
+						ForbiddenObjectStatus="WEAPON_UPGRADED_02" />
 
-			<BuildingDestructionBehavior
-				id="ModuleTag_BuildingDestruction">
-				<DieMuxData
-					DeathTypes="ALL" />
-				<Item
-					BonePrefix="BONE_CONTACT_POINT_"
-					FX="SovietRefineryHit"
-					CreationObject="AlliedBarracks_Debris"
-					FlingVelocity="100.0" />
-			</BuildingDestructionBehavior>
+					<TurretSettings
+						InvalidIdleScanObjectStatus="UNPACKING SOLD"
+						TurretTurnRate="360"
+						MinimumPitch="-30d"
+						AllowsPitch="true"
+						TurretPitchRate="180"
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="90.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="2"
+					AllowInterleavedFiring="true"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="AlliedOutPoseRocketsAdv"
+						ObjectStatus="WEAPON_UPGRADED_02" />
 
-			<FXListBehavior
-				xmlns:xai="uri:ea.com:eala:asset:instance"
-				xai:joinAction="Replace"
-				id="ModuleTag_FXList">
-				<DieMuxData
-					DeathTypes="ALL" />
-				<Event
-					Index="onDeath"
-					FX="FX_SmallBuildingDieExplosion" />
-			</FXListBehavior>
-
-			<FXListBehavior
-				xmlns:xai="uri:ea.com:eala:asset:instance"
-				xai:joinAction="Replace"
-				id="ModuleTag_DieSound">
-				<DieMuxData
-					DeathTypes="ALL" />
-				<Event
-					Index="onDeath"
-					FX="FX_SmallBuildingDieExplosion" />
-			</FXListBehavior>
-
-			<CreateObjectDie
-				id="ModuleTag_CreateObjectDie"
-				CreationList="ABOutpost_Die_OCL">
-				<DieMuxData
-					DeathTypes="ALL"
-					ExemptStatus="OVER_WATER" />
-			</CreateObjectDie>
-
-			<CreateObjectDie
-				id="ModuleTag_CreateObjectDieOnWater"
-				CreationList="ABOutpostPlatform_Die_OCL">
-				<DieMuxData
-					DeathTypes="ALL"
-					RequiredStatus="OVER_WATER" />
-			</CreateObjectDie>
-
-			<DestroyDie
-				id="ModuleTag_Die">
-				<DieMuxData
-					DeathTypes="ALL" />
-			</DestroyDie>
-
-			<TechUpgrade
-				id="ModuleTag_TechUpgrade_Tech3"
-				Radius="390.0"
-				DistanceType="RECTANGULAR">
-				<TriggeredBy>Upgrade_AlliedTech3</TriggeredBy>
-				<ObjectFilter
+					<TurretSettings
+						InvalidIdleScanObjectStatus="UNPACKING SOLD"
+						TurretTurnRate="360"
+						MinimumPitch="-30d"
+						AllowsPitch="true"
+						TurretPitchRate="180"
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="90.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+			</WeaponSetUpdate>
+			
+			<ParkingPlaceBehavior
+				id="ModuleTag_ParkingPlaceBehavior"
+				NumRows="1"
+				NumCols="1"
+				ApproachHeight="130"
+				ParkInHangars="true"
+				DoorOpenTime="2s"
+				DoorCloseTime="2s"
+				QueueDistance="100"
+				HelipadBoneName="RUNWAY0PARK0HAN"
+				LimitedProductionAircraftSpots="1">
+				<CanParkHereFilter
+					Rule="ALL"
+					Relationship="SAME_PLAYER ALLIES"
+					Exclude="SUMMONED"
+					StatusBitFlagsExclude="CANNOT_LAND_AT_AIRFIELD">
+					<ExcludeThing>AlliedTransportHelicopter</ExcludeThing>
+					<ExcludeThing>Paladin</ExcludeThing>
+					<ExcludeThing>AlliedSupportAircraft</ExcludeThing>
+					<ExcludeThing>Kodiak</ExcludeThing>
+					<ExcludeThing>SovietAntiGroundAircraft</ExcludeThing>
+					<ExcludeThing>SovietBomberAircraft</ExcludeThing>
+					<ExcludeThing>SovietTransportAircraft</ExcludeThing>
+				</CanParkHereFilter>
+			</ParkingPlaceBehavior>
+			
+			<PassiveAreaEffectBehavior
+				id="ModuleTag_Passive_Infantry_Healing"
+				EffectRadius="150"
+				HealingPercentPerSecond="5%"
+				NonStackable="true"
+				AffectWoundedOnly="true"
+				AffectUnderAttack="true"
+				DisabledTypesToProcess="HELD">
+				<AllowFilter
 					Rule="ANY"
-					Relationship="ALLIES">
-					<IncludeThing>AlliedAirfield</IncludeThing>
-					<IncludeThing>AlliedBarracks</IncludeThing>
-					<IncludeThing>AlliedNavalYard</IncludeThing>
-					<IncludeThing>AlliedWarFactory</IncludeThing>
-				</ObjectFilter>
-			</TechUpgrade>
-
+					Relationship="ALLIES"
+					Include="INFANTRY">
+					<ExcludeThing>SovietScoutVehicle</ExcludeThing>
+				</AllowFilter>
+			</PassiveAreaEffectBehavior>
+			
+			<SpawnBehavior
+				id="ModuleTag_SpawnBehavior"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				SpawnNumberData="1"
+				SpawnReplaceDelayData="10s"
+				InitialBurst="1"
+				DamageTypesToPropagateToSlaves="ALL"
+				FadeInTime="0s"
+				InitialDelay="0s"
+				IsOneShotData="false"
+				CanReclaimOrphans="false"
+				AggregateHealth="false"
+				ExitByBudding="false"
+				SpawnedRequireSpawner="false"
+				RespectCommandLimit="false"
+				KillSpawnBasedOnModelConditionState="false"
+				ShareUpgrades="false"
+				SpawnInsideBuilding="true"
+				CombineOnCreate="false"
+				KillSpawnsOnDisabled="true"
+				PassExperienceToSpawned="false"
+				KillSpawnsOnCaptured="true"
+				SpawnOnUnpack="true"
+				SetPurchasePrice="false">
+				<Die
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL" />
+				<SpawnTemplate>AlliedOutPostRepairDrone</SpawnTemplate>
+			</SpawnBehavior>
+			
+			<FireWeaponWhenDead
+				id="ModuleTag_RepairDroneDeathWeapon"
+				DeathWeapon="DeathWeapon_BuildDieForRepairDrone"
+				DelayTime="0s"
+				InitiallyActive="true"
+				ActiveDuringConstruction="false">
+				<DieMuxData
+					DeathTypes="BURNED EXPLODED LASERED DETONATED ELECTROCUTED SUPERNATURAL CATALYST" />
+			</FireWeaponWhenDead>
+			
+			<FireWeaponWhenDead
+				id="ModuleTag_CatalystDeathWeapon" xai:joinAction="Remove" xmlns:xai="uri:ea.com:eala:asset:instance" />
+			
+			<CommandSetUpgrade
+				id="ModuleTag_CommandSetUpgrade"
+				CommandSet="AlliedOutpostCommandSetTech2">
+				<TriggeredBy>Upgrade_AlliedTech2</TriggeredBy>
+			</CommandSetUpgrade>
+			
 			<TechUpgrade
 				id="ModuleTag_TechUpgrade_Tech2"
 				Radius="390.0"
@@ -357,17 +642,41 @@
 					<IncludeThing>AlliedWarFactory</IncludeThing>
 				</ObjectFilter>
 			</TechUpgrade>
-
+			
+			<TechUpgrade
+				id="ModuleTag_TechUpgrade_Tech3"
+				Radius="390.0"
+				DistanceType="RECTANGULAR">
+				<TriggeredBy>Upgrade_AlliedTech3</TriggeredBy>
+				<ObjectFilter
+					Rule="ANY"
+					Relationship="ALLIES">
+					<IncludeThing>AlliedAirfield</IncludeThing>
+					<IncludeThing>AlliedBarracks</IncludeThing>
+					<IncludeThing>AlliedNavalYard</IncludeThing>
+					<IncludeThing>AlliedWarFactory</IncludeThing>
+				</ObjectFilter>
+			</TechUpgrade>
+			
+			<AttributeModifierUpgrade
+				id="ModuleTag_AlliedOutpostTech2_AttributeModifier"
+				AttributeModifier="AttributeModifer_AlliedTech2_AlliedOutpost">
+				<TriggeredBy>Upgrade_AlliedTech2</TriggeredBy>
+			</AttributeModifierUpgrade>
+			
+			<AttributeModifierUpgrade
+				id="ModuleTag_AlliedOutpostTech3_AttributeModifier"
+				AttributeModifier="AttributeModifer_AlliedTech3_AlliedOutpost">
+				<TriggeredBy>Upgrade_AlliedTech3</TriggeredBy>
+			</AttributeModifierUpgrade>
+			
 			<SubObjectsUpgrade
 				id="ModuleTag_Upgrade_Tech2">
 				<TriggeredBy>Upgrade_AlliedTech2</TriggeredBy>
 				<Nugget
 					ShowSubObjects="Upgrade_02"
 					HideSubObjects="Upgrade_01 Upgrade_03"
-					Upgrade="Upgrade_AlliedTech2">
-					<CustomAnimAndDuration
-						AnimState="USER_2" />
-				</Nugget>
+					Upgrade="Upgrade_AlliedTech2" />
 			</SubObjectsUpgrade>
 
 			<SubObjectsUpgrade
@@ -376,42 +685,86 @@
 				<Nugget
 					ShowSubObjects="Upgrade_03"
 					HideSubObjects="Upgrade_01 Upgrade_02"
-					Upgrade="Upgrade_AlliedTech3">
-					<CustomAnimAndDuration
-						AnimState="USER_3" />
-				</Nugget>
+					Upgrade="Upgrade_AlliedTech3" />
 			</SubObjectsUpgrade>
-
-			<!-- Attribute Modifiers based on the Tech Level of the building -->
-
-			<AttributeModifierUpgrade
-				id="ModuleTag_AlliedOutpostTech2_AttributeModifier"
-				AttributeModifier="AttributeModifer_AlliedTech2_AlliedOutpost">
-				<TriggeredBy>Upgrade_AlliedTech2</TriggeredBy>
-			</AttributeModifierUpgrade>
-
-			<AttributeModifierUpgrade
-				id="ModuleTag_AlliedOutpostTech3_AttributeModifier"
-				AttributeModifier="AttributeModifer_AlliedTech3_AlliedOutpost">
-				<TriggeredBy>Upgrade_AlliedTech3</TriggeredBy>
-			</AttributeModifierUpgrade>
-
-			<StructureUnpackUpdate
-				id="StructureUnpackUpdate"
-				UnpackCompleteSound=""
-				UnpackTime="=$ALLIED_OUTPOST_LOCAL_UNPACK_TIME" />
-
+			
+			<Physics
+				id="ModuleTag_Physics" />
+				
+			<StancesBehavior
+				id="ModuleTag_Stance"
+				StanceTemplate="OffensiveStructures" />
+				
 			<ProductionUpdate
 				id="ModuleTag_UpgradeProductionUpdate"
 				Type="UPGRADE"
 				MaxQueueEntries="1" />
-
-			<CommandSetUpgrade
-				id="ModuleTag_CommandSetUpgrade"
-				CommandSet="AlliedOutpostCommandSetTech2">
-				<TriggeredBy>Upgrade_AlliedTech2</TriggeredBy>
-			</CommandSetUpgrade>
-
+				
+			<StructureUnpackUpdate
+				id="StructureUnpackUpdate"
+				UnpackCompleteSound=""
+				UnpackTime="=$ALLIED_OUTPOST_UPG_LOCAL_UNPACK_TIME" />
+				
+			<BuildingDestructionBehavior
+				id="ModuleTag_BuildingDestruction">
+				<DieMuxData
+					DeathTypes="ALL" />
+				<Item
+					BonePrefix="BONE_CONTACT_POINT_"
+					FX="SovietRefineryHit"
+					CreationObject="AlliedNewDebris"
+					FlingVelocity="50" />
+			</BuildingDestructionBehavior>
+			
+			<FXListBehavior
+				id="ModuleTag_DieSound" xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">
+				<DieMuxData
+					DeathTypes="ALL" />
+				<Event
+					Index="onDeath"
+					FX="FX_SmallBuildingDieExplosion" />
+			</FXListBehavior>
+			
+			<CreateObjectDie
+				id="ModuleTag_SoldCreateDie"
+				CreationList="ABOutpostUpgrade_DieCancel_OCL">
+				<DieMuxData
+					ExemptStatus="OVER_WATER UNDER_FROZEN"
+					DeathTypes="SUICIDED" />
+			</CreateObjectDie>
+			
+			<CreateObjectDie
+				id="ModuleTag_FrozenCreateDie"
+				CreationList="ABOutpostUpgrade_Die_OCL">
+				<DieMuxData
+					ExemptStatus="OVER_WATER"
+					RequiredStatus="UNDER_FROZEN"
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+			
+			<CreateObjectDie
+				id="ModuleTag_AllCreateDie"
+				CreationList="ABOutpostUpgrade_Die_OCL">
+				<DieMuxData
+					DeathTypes="ALL"
+					ExemptStatus="OVER_WATER UNDER_FROZEN"
+					DeathTypesForbidden="SUICIDED" />
+			</CreateObjectDie>
+			
+			<CreateObjectDie
+				id="ModuleTag_AllWaterCreateDie"
+				CreationList="ABOutpostUpgradePlatform_Die_OCL">
+				<DieMuxData
+					DeathTypes="ALL"
+					RequiredStatus="OVER_WATER" />
+			</CreateObjectDie>
+			
+			<DestroyDie
+				id="ModuleTag_AllDestroyDie">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</DestroyDie>
+			
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />
 			<xi:include
@@ -433,7 +786,12 @@
 		<AI>
 			<AIUpdate
 				id="ModuleTag_AIUpdate"
-				StateMachine="StructureAIStateMachine" />
+				AutoAcquireEnemiesWhenIdle="YES"
+				StateMachine="OffensiveStructureAIStateMachine">
+				<UnitAITargetChooserData
+					CanPickDynamicTargets="false"
+					IdleScanDelay="=$FAST_IDLE_SCAN_DELAY" />
+			</AIUpdate>
 		</AI>
 
 		<Body>
@@ -454,9 +812,14 @@
 			IsSmall="false">
 			<PlacementShape
 				Type="BOX"
-				MajorRadius="30.0"
+				MajorRadius="57.0"
 				MinorRadius="30.0"
-				Height="5.0" />
+				Height="5.0">
+				<Offset
+					x="-27.0"
+					y="0.0"
+					z="0.0" />
+			</PlacementShape>
 			<Shape
 				Type="BOX"
 				MajorRadius="6.79338"
@@ -510,14 +873,24 @@
 					y="-20.0"
 					z="0.0" />
 			</Shape>
+			<Shape
+				Type="BOX"
+				MajorRadius="32.5"
+				MinorRadius="27.5"
+				Height="4.0">
+				<Offset
+					x="-50.7"
+					y="0.0"
+					z="0.0" />
+			</Shape>
 		</Geometry>
 
 		<AudioArrayVoice>
-			<AudioEntry Sound="AudioEvent:ALL_Outpost_Select"AudioType="voiceSelect" />
+			<AudioEntry Sound="AudioEvent:ALL_Outpost_Select" AudioType="voiceSelect" />
 		</AudioArrayVoice>
 
 		<VisionInfo
-			VisionRange="150"
+			VisionRange="300"
 			ShroudClearingRange="750" />
 
 		<ProjectedBuildabilityInfo
