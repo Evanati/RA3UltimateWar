@@ -1,0 +1,1572 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xmlns:xai="uri:ea.com:eala:asset:instance"  xmlns:xi="http://www.w3.org/2001/XInclude">
+	<Includes>
+		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" />
+		<Include type="all" source="ART:Soviet/Units/SovietTransportAircraft/SovietTransportAircraft_Art_Includes.xml" />
+
+		<!-- Base Object -->
+		<Include type="instance" source="DATA:BaseObjects/BaseVehicle.xml" />
+	</Includes>
+
+	<GameObject
+		id="SovietTransportAircraft"
+		inheritFrom="BaseVehicle"
+		KindOf="SELECTABLE VEHICLE AIRCRAFT TRANSPORT SCORE LINE_OF_SIGHT_IGNORES_BUILDINGS LEAVE_PARKING_ON_BUILD_COMPLETE CAN_BE_FAVORITE_UNIT CAN_CAST_REFLECTIONS"
+		SelectPortrait="SovietTransportAircraftPortrait"
+		ButtonImage="SovietTransportAircraftButton"
+		Side="Soviet"
+		SubGroupPriority="720"
+		EditorSorting="UNIT"
+		TransportSlotCount="20"
+		BuildTime="25"
+		CommandSet="SovietTransportAircraftCommandSet"
+		RadarPriority="UNIT"
+		ThreatLevel="15"
+		ProductionQueueType="AIRCRAFT"
+		Scale="1.3"
+		UnitCategory="AIRCRAFT"
+		WeaponCategory="MISSILE"
+		FiringArc="360"
+		PathPriority="30"
+		VoicePriority="148"
+		EditorName="SovietTransportAircraft"
+		Description="Desc:SovietTransportAircraft"
+		TypeDescription="Type:SovietTransportAircraft"
+		CampnessValue="0"
+		CampnessValueRadius="600"
+		ShockwaveResistance="90"
+		HealthBoxHeightOffset="35">
+		
+		<DisplayName
+			xmlns:xai="uri:ea.com:eala:asset:instance" xai:joinAction="Replace">Name:SovietTransportAircraft</DisplayName>
+
+		<GameDependency>
+			<RequiredObject>SovietAirFieldTechStructure</RequiredObject>
+		</GameDependency>
+
+		<ObjectResourceInfo>
+			<BuildCost
+				Account="=$ACCOUNT_ORE"
+				Amount="3000" />
+		</ObjectResourceInfo>
+		
+		<ArmorSet
+			Armor="CryoBeamFrozenArmor"
+			DamageFX="VehicleDamageFX"
+			Conditions="SECONDARY_DAMAGE" />
+		<ArmorSet
+			Armor="ShrinkRayEffectArmor"
+			DamageFX="VehicleDamageFX"
+			Conditions="SHRINK_EFFECT" />
+		<ArmorSet
+			Armor="SovietAntiGroundAircraftArmor"
+			DamageFX="AircraftDamageFX" />
+			
+		<LocomotorSet
+			Speed="10"
+			Condition="TAXIING"
+			Locomotor="SovietTransportAircraftTaxiLocomotor" />
+		<LocomotorSet
+			Speed="150"
+			Condition="NORMAL"
+			Locomotor="SovietTransportAircraftLocomotor" />
+
+		<!-- Need ConquerMetricsOverrideDefendingAntiMask or else the TAXIING locomotor will make the AI try to build anti-ground units against this -->
+		<SkirmishAIInformation
+			UnitBuilderStandardCombatUnit="true"
+			ConquerMetricsOverrideDefendingAntiMask="ANTI_AIRBORNE_VEHICLE" />
+
+		<Draws>
+			<!-- DRAW BODY -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Body"
+				InitialRecoilSpeed="2"
+				MaxRecoilDistance="3"
+				RecoilDamping="0.4"
+				RecoilSettleSpeed="0.065"
+				MinLODRequired="LOW"
+				ExtraPublicBone="VEHICLEATTACHBONE BONE_TOP BONE_EXIT fx_light VEHICLESMALL01 VEHICLESMALL02"
+				HighDetailLODThreshold="0"
+				LowDetailLODThreshold="0"
+				AlphaCameraFadeOuterRadius="0"
+				AlphaCameraFadeInnerRadius="0"
+				AlphaCameraAtInnerRadius="100%"
+				BirthFadeTime="0"
+				OkToChangeModelColor="true"
+				AnimationsRequirePower="true"
+				UseYAxisForTurretRotation="false"
+				TrackMarksOnlyWhenCorneringQuickly="false"
+				UseProducerTexture="false"
+				NoRotate="false"
+				UseFiringArcRotation="false"
+				Selectable="true"
+				RandomTextureFixedRandomIndex="false"
+				ParticleBonesCheckDrawable="false"
+				ShadowForceDisable="false"
+				SwitchModelLODMode="false"
+				StaticModelLODMode="false"
+				ShowShadowWhileContained="false"
+				MultiPlayerOnly="false"
+				AffectedByStealth="true"
+				InvertStealthOpacity="false"
+				HighDetailOnly="false">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FORMATION_PREVIEW USER_9"
+					RetainSubObjects="false">
+					<Model
+						Name="STA_FP_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="REALLYDAMAGED USER_9"
+					RetainSubObjects="false">
+					<Model
+						Name="STA_SKN"
+						ExtraMesh="false" />
+					<Texture
+						Original="SovietTransportAircraft"
+						New="SovietTransportAircraft_D" />
+					<ParticleSysBone
+						BoneName="fx_damage_01"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_02"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_03"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_04"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_05"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_06"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_07"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_08"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_01"
+						FXParticleSystemTemplate="ChopperDamageFire"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_03"
+						FXParticleSystemTemplate="ChopperDamageFire"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DAMAGED USER_9"
+					RetainSubObjects="false">
+					<Model
+						Name="STA_SKN"
+						ExtraMesh="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_01"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_02"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_03"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="fx_damage_04"
+						FXParticleSystemTemplate="ChopperDamageSmoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					RetainSubObjects="false">
+					<Model
+						Name="STA_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FORMATION_PREVIEW USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_FP_AIDA"
+						AnimationMode="ONCE"
+						Distance="0"
+						AnimationBlendTime="0"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_8 USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_BLD"
+						AnimationMode="ONCE"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="3s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="LANDING LOADED USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_LAND"
+						AnimationMode="ONCE"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="1s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="LANDING USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_LAND"
+						AnimationMode="ONCE"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="1s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="TURN_LEFT USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_TRUNL"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="TURN_RIGHT USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_TRUNR"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="MOVING USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_MOVA"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="WALKING LOADED USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_LAND"
+						AnimationMode="MANUAL"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="WALKING USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_LAND"
+						AnimationMode="MANUAL"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="LOADED USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_IDLA"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_IDLA"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_IDLA"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="15"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+			</ScriptedModelDraw>
+			
+			<!-- DRAW TOP -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Top"
+				InitialRecoilSpeed="2"
+				MaxRecoilDistance="3"
+				RecoilDamping="0.4"
+				RecoilSettleSpeed="0.065"
+				MinLODRequired="LOW"
+				AttachToBoneInAnotherModule="BONE_body"
+				HighDetailLODThreshold="0"
+				LowDetailLODThreshold="0"
+				AlphaCameraFadeOuterRadius="0"
+				AlphaCameraFadeInnerRadius="0"
+				AlphaCameraAtInnerRadius="100%"
+				BirthFadeTime="0"
+				OkToChangeModelColor="true"
+				AnimationsRequirePower="true"
+				UseYAxisForTurretRotation="false"
+				TrackMarksOnlyWhenCorneringQuickly="false"
+				UseProducerTexture="false"
+				NoRotate="false"
+				UseFiringArcRotation="false"
+				Selectable="true"
+				RandomTextureFixedRandomIndex="false"
+				ParticleBonesCheckDrawable="false"
+				ShadowForceDisable="false"
+				SwitchModelLODMode="false"
+				StaticModelLODMode="false"
+				ShowShadowWhileContained="false"
+				MultiPlayerOnly="false"
+				AffectedByStealth="true"
+				InvertStealthOpacity="false"
+				HighDetailOnly="false">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FORMATION_PREVIEW"
+					RetainSubObjects="false">
+					<Model
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="REALLYDAMAGED USER_9"
+					RetainSubObjects="false">
+					<Model
+						Name="STA_TOP_SKN"
+						ExtraMesh="false" />
+					<Texture
+						Original="SovietTransportAircraft"
+						New="SovietTransportAircraft_D" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					RetainSubObjects="false">
+					<Model
+						Name="STA_TOP_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_TOP_IDLA"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="5"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+			</ScriptedModelDraw>
+
+			<!-- DRAW BLADES -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Blade_F1"
+				InitialRecoilSpeed="2"
+				MaxRecoilDistance="3"
+				RecoilDamping="0.4"
+				RecoilSettleSpeed="0.065"
+				MinLODRequired="LOW"
+				AttachToBoneInAnotherModule="BONE_E01_BB"
+				HighDetailLODThreshold="0"
+				LowDetailLODThreshold="0"
+				AlphaCameraFadeOuterRadius="0"
+				AlphaCameraFadeInnerRadius="0"
+				AlphaCameraAtInnerRadius="100%"
+				BirthFadeTime="0"
+				OkToChangeModelColor="false"
+				AnimationsRequirePower="true"
+				UseYAxisForTurretRotation="false"
+				TrackMarksOnlyWhenCorneringQuickly="false"
+				UseProducerTexture="false"
+				NoRotate="false"
+				UseFiringArcRotation="false"
+				Selectable="true"
+				RandomTextureFixedRandomIndex="false"
+				ParticleBonesCheckDrawable="false"
+				ShadowForceDisable="false"
+				SwitchModelLODMode="false"
+				StaticModelLODMode="false"
+				ShowShadowWhileContained="false"
+				MultiPlayerOnly="false"
+				AffectedByStealth="true"
+				InvertStealthOpacity="false"
+				HighDetailOnly="false">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					RetainSubObjects="false">
+					<Model
+						Name="STA_BLADE_F_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_BLADE_F_IDLA"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="5"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+			</ScriptedModelDraw>
+
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Blade_F2"
+				InitialRecoilSpeed="2"
+				MaxRecoilDistance="3"
+				RecoilDamping="0.4"
+				RecoilSettleSpeed="0.065"
+				MinLODRequired="LOW"
+				AttachToBoneInAnotherModule="BONE_E02_BB"
+				HighDetailLODThreshold="0"
+				LowDetailLODThreshold="0"
+				AlphaCameraFadeOuterRadius="0"
+				AlphaCameraFadeInnerRadius="0"
+				AlphaCameraAtInnerRadius="100%"
+				BirthFadeTime="0"
+				OkToChangeModelColor="false"
+				AnimationsRequirePower="true"
+				UseYAxisForTurretRotation="false"
+				TrackMarksOnlyWhenCorneringQuickly="false"
+				UseProducerTexture="false"
+				NoRotate="false"
+				UseFiringArcRotation="false"
+				Selectable="true"
+				RandomTextureFixedRandomIndex="false"
+				ParticleBonesCheckDrawable="false"
+				ShadowForceDisable="false"
+				SwitchModelLODMode="false"
+				StaticModelLODMode="false"
+				ShowShadowWhileContained="false"
+				MultiPlayerOnly="false"
+				AffectedByStealth="true"
+				InvertStealthOpacity="false"
+				HighDetailOnly="false">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					RetainSubObjects="false">
+					<Model
+						Name="STA_BLADE_F_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_BLADE_F_IDLA"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="5"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+			</ScriptedModelDraw>
+
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Blade_B1"
+				InitialRecoilSpeed="2"
+				MaxRecoilDistance="3"
+				RecoilDamping="0.4"
+				RecoilSettleSpeed="0.065"
+				MinLODRequired="LOW"
+				AttachToBoneInAnotherModule="BONE_E03_BB"
+				HighDetailLODThreshold="0"
+				LowDetailLODThreshold="0"
+				AlphaCameraFadeOuterRadius="0"
+				AlphaCameraFadeInnerRadius="0"
+				AlphaCameraAtInnerRadius="100%"
+				BirthFadeTime="0"
+				OkToChangeModelColor="false"
+				AnimationsRequirePower="true"
+				UseYAxisForTurretRotation="false"
+				TrackMarksOnlyWhenCorneringQuickly="false"
+				UseProducerTexture="false"
+				NoRotate="false"
+				UseFiringArcRotation="false"
+				Selectable="true"
+				RandomTextureFixedRandomIndex="false"
+				ParticleBonesCheckDrawable="false"
+				ShadowForceDisable="false"
+				SwitchModelLODMode="false"
+				StaticModelLODMode="false"
+				ShowShadowWhileContained="false"
+				MultiPlayerOnly="false"
+				AffectedByStealth="true"
+				InvertStealthOpacity="false"
+				HighDetailOnly="false">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					RetainSubObjects="false">
+					<Model
+						Name="STA_BLADE_B_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_BLADE_B_IDLA"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="5"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+			</ScriptedModelDraw>
+
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Blade_B2"
+				InitialRecoilSpeed="2"
+				MaxRecoilDistance="3"
+				RecoilDamping="0.4"
+				RecoilSettleSpeed="0.065"
+				MinLODRequired="LOW"
+				AttachToBoneInAnotherModule="BONE_E04_BB"
+				HighDetailLODThreshold="0"
+				LowDetailLODThreshold="0"
+				AlphaCameraFadeOuterRadius="0"
+				AlphaCameraFadeInnerRadius="0"
+				AlphaCameraAtInnerRadius="100%"
+				BirthFadeTime="0"
+				OkToChangeModelColor="false"
+				AnimationsRequirePower="true"
+				UseYAxisForTurretRotation="false"
+				TrackMarksOnlyWhenCorneringQuickly="false"
+				UseProducerTexture="false"
+				NoRotate="false"
+				UseFiringArcRotation="false"
+				Selectable="true"
+				RandomTextureFixedRandomIndex="false"
+				ParticleBonesCheckDrawable="false"
+				ShadowForceDisable="false"
+				SwitchModelLODMode="false"
+				StaticModelLODMode="false"
+				ShowShadowWhileContained="false"
+				MultiPlayerOnly="false"
+				AffectedByStealth="true"
+				InvertStealthOpacity="false"
+				HighDetailOnly="false">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					RetainSubObjects="false">
+					<Model
+						Name="STA_BLADE_B_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="STA_BLADE_B_IDLA"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="5"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+				</AnimationState>
+			</ScriptedModelDraw>
+			
+			<!-- DRAW DECALS -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Decals"
+				InitialRecoilSpeed="2"
+				MaxRecoilDistance="3"
+				RecoilDamping="0.4"
+				RecoilSettleSpeed="0.065"
+				MinLODRequired="LOW"
+				HighDetailLODThreshold="0"
+				LowDetailLODThreshold="0"
+				AlphaCameraFadeOuterRadius="0"
+				AlphaCameraFadeInnerRadius="0"
+				AlphaCameraAtInnerRadius="100%"
+				BirthFadeTime="0"
+				OkToChangeModelColor="true"
+				AnimationsRequirePower="true"
+				UseYAxisForTurretRotation="false"
+				TrackMarksOnlyWhenCorneringQuickly="false"
+				UseProducerTexture="false"
+				NoRotate="false"
+				UseFiringArcRotation="false"
+				Selectable="true"
+				RandomTextureFixedRandomIndex="false"
+				ParticleBonesCheckDrawable="false"
+				ShadowForceDisable="false"
+				SwitchModelLODMode="false"
+				StaticModelLODMode="false"
+				ShowShadowWhileContained="false"
+				MultiPlayerOnly="false"
+				AffectedByStealth="true"
+				InvertStealthOpacity="false"
+				HighDetailOnly="false">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						Name="fxinvisbone"
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SELECTED USER_1"
+					RetainSubObjects="false">
+					<Model
+						Name="fxinvisbone"
+						ExtraMesh="false" />
+					<ShadowInfo
+						Type="ADDITIVE_DECAL"
+						Texture="decal_natasha"
+						SizeX="30"
+						SizeY="30"
+						OffsetX="0"
+						OffsetY="0"
+						OpacityStart="0"
+						OpacityFadeInTime="0s"
+						OpacityPeak="1"
+						OpacityFadeOutTime="0s"
+						OpacityEnd="0"
+						MaxHeight="200"
+						SunAngle="0"
+						OverrideLODVisibility="true"
+						UseHouseColor="true"
+						IsRotatingWithObject="false"
+						LocalPlayerOnly="true" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SELECTED USER_2"
+					RetainSubObjects="false">
+					<Model
+						Name="fxinvisbone"
+						ExtraMesh="false" />
+					<ShadowInfo
+						Type="ADDITIVE_DECAL"
+						Texture="Decal_yuriko"
+						SizeX="30"
+						SizeY="30"
+						OffsetX="0"
+						OffsetY="0"
+						OpacityStart="0"
+						OpacityFadeInTime="0s"
+						OpacityPeak="1"
+						OpacityFadeOutTime="0s"
+						OpacityEnd="0"
+						MaxHeight="200"
+						SunAngle="0"
+						OverrideLODVisibility="true"
+						UseHouseColor="true"
+						IsRotatingWithObject="false"
+						LocalPlayerOnly="true" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SELECTED USER_3"
+					RetainSubObjects="false">
+					<Model
+						Name="fxinvisbone"
+						ExtraMesh="false" />
+					<ShadowInfo
+						Type="ADDITIVE_DECAL"
+						Texture="decal_tanya"
+						SizeX="30"
+						SizeY="30"
+						OffsetX="0"
+						OffsetY="0"
+						OpacityStart="0"
+						OpacityFadeInTime="0s"
+						OpacityPeak="1"
+						OpacityFadeOutTime="0s"
+						OpacityEnd="0"
+						MaxHeight="200"
+						SunAngle="0"
+						OverrideLODVisibility="true"
+						UseHouseColor="true"
+						IsRotatingWithObject="false"
+						LocalPlayerOnly="true" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_1"
+					RetainSubObjects="false">
+					<Model
+						Name="fxinvisbone"
+						ExtraMesh="false" />
+					<ShadowInfo
+						Type="ADDITIVE_DECAL"
+						Texture="decal_natasha"
+						SizeX="30"
+						SizeY="30"
+						OffsetX="0"
+						OffsetY="0"
+						OpacityStart="0"
+						OpacityFadeInTime="0s"
+						OpacityPeak="1"
+						OpacityFadeOutTime="0s"
+						OpacityEnd="0"
+						MaxHeight="200"
+						SunAngle="0"
+						OverrideLODVisibility="true"
+						UseHouseColor="true"
+						IsRotatingWithObject="false"
+						LocalPlayerOnly="true" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_2"
+					RetainSubObjects="false">
+					<Model
+						Name="fxinvisbone"
+						ExtraMesh="false" />
+					<ShadowInfo
+						Type="ADDITIVE_DECAL"
+						Texture="Decal_yuriko"
+						SizeX="30"
+						SizeY="30"
+						OffsetX="0"
+						OffsetY="0"
+						OpacityStart="0"
+						OpacityFadeInTime="0s"
+						OpacityPeak="1"
+						OpacityFadeOutTime="0s"
+						OpacityEnd="0"
+						MaxHeight="200"
+						SunAngle="0"
+						OverrideLODVisibility="true"
+						UseHouseColor="true"
+						IsRotatingWithObject="false"
+						LocalPlayerOnly="true" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_3"
+					RetainSubObjects="false">
+					<Model
+						Name="fxinvisbone"
+						ExtraMesh="false" />
+					<ShadowInfo
+						Type="ADDITIVE_DECAL"
+						Texture="decal_tanya"
+						SizeX="30"
+						SizeY="30"
+						OffsetX="0"
+						OffsetY="0"
+						OpacityStart="0"
+						OpacityFadeInTime="0s"
+						OpacityPeak="1"
+						OpacityFadeOutTime="0s"
+						OpacityEnd="0"
+						MaxHeight="200"
+						SunAngle="0"
+						OverrideLODVisibility="true"
+						UseHouseColor="true"
+						IsRotatingWithObject="false"
+						LocalPlayerOnly="true" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SELECTED"
+					RetainSubObjects="false">
+					<Model
+						Name="fxinvisbone"
+						ExtraMesh="false" />
+					<ShadowInfo
+						Type="ADDITIVE_DECAL"
+						Texture="Decal_Aircraft"
+						SizeX="60"
+						SizeY="60"
+						OffsetX="0"
+						OffsetY="0"
+						OpacityStart="0"
+						OpacityFadeInTime="0s"
+						OpacityPeak="1"
+						OpacityFadeOutTime="0s"
+						OpacityEnd="0"
+						MaxHeight="200"
+						SunAngle="0"
+						OverrideLODVisibility="true"
+						UseHouseColor="true"
+						IsRotatingWithObject="false"
+						LocalPlayerOnly="true" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+
+			<!-- DRAW LIGHTS -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Lights"
+				InitialRecoilSpeed="2"
+				MaxRecoilDistance="3"
+				RecoilDamping="0.4"
+				RecoilSettleSpeed="0.065"
+				MinLODRequired="LOW"
+				AttachToBoneInAnotherModule="fx_light"
+				HighDetailLODThreshold="0"
+				LowDetailLODThreshold="0"
+				AlphaCameraFadeOuterRadius="0"
+				AlphaCameraFadeInnerRadius="0"
+				AlphaCameraAtInnerRadius="100%"
+				BirthFadeTime="0"
+				OkToChangeModelColor="true"
+				AnimationsRequirePower="true"
+				UseYAxisForTurretRotation="false"
+				TrackMarksOnlyWhenCorneringQuickly="false"
+				UseProducerTexture="false"
+				NoRotate="false"
+				UseFiringArcRotation="false"
+				Selectable="true"
+				RandomTextureFixedRandomIndex="false"
+				ParticleBonesCheckDrawable="false"
+				ShadowForceDisable="false"
+				SwitchModelLODMode="false"
+				StaticModelLODMode="false"
+				ShowShadowWhileContained="false"
+				MultiPlayerOnly="false"
+				AffectedByStealth="true"
+				InvertStealthOpacity="false"
+				HighDetailOnly="false">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="LOADED USER_9"
+					RetainSubObjects="false">
+					<Model 
+						Name="STA_LIGHT_RED_CTR"
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USER_9"
+					RetainSubObjects="false">
+					<Model 
+						Name="STA_LIGHT_GREEN_CTR"
+						ExtraMesh="false" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+		</Draws>
+
+		<Behaviors>
+			<Physics
+				id="ModuleTag_Physics"
+				GravityMultiplier="30" />
+
+			<DynamicsUpdate
+				id="ModuleTag_DefaultDynamicsUpdate" xai:joinAction="Remove" />
+
+			<AssignSlavesTargetObjectSpecialPower
+				id="ModuleTag_AssignSlavesTargetObject"
+				SpecialPowerTemplate="SpecialPower_TargetedRepairVehicle"
+				AttributeModifierRange="0"
+				WeatherDuration="0"
+				SetModelCondition="TOPPLED"
+				SetModelConditionTime="0s"
+				GiveLevels="0"
+				ChangeWeather="NORMAL"
+				BurnDecayModifier="0"
+				MaxDistanceFromCommandCenter="0"
+				DisabledTypesToIgnore="HELD"
+				CanAffectObjectFilter="GenericSpecialPowerObjectFilter"
+				ObjectFilterDistType="CENTER_2D"
+				UpdateModuleStartsAttack="false"
+				StartsPaused="false"
+				AttributeModifierAffectsSelf="false"
+				AttributeModifierWeatherBased="false"
+				DisableDuringAnimDuration="false"
+				IdleWhenStartingPower="false"
+				AffectGood="false"
+				AffectEvil="false"
+				AffectAllies="true"
+				AvailableAtStart="true"
+				AdjustVictim="false"
+				UseDistanceFromCommandCenter="false"
+				ChildModuleHandlesFX="false" />
+
+			<SpawnBehavior
+				id="ModuleTag_SpawnBehavior"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				SpawnNumberData="3"
+				SpawnReplaceDelayData="10s"
+				InitialBurst="1"
+				DamageTypesToPropagateToSlaves="ALL"
+				FadeInTime="0s"
+				InitialDelay="0s"
+				IsOneShotData="false"
+				CanReclaimOrphans="false"
+				AggregateHealth="false"
+				ExitByBudding="false"
+				SpawnedRequireSpawner="true"
+				RespectCommandLimit="false"
+				KillSpawnBasedOnModelConditionState="false"
+				ShareUpgrades="false"
+				SpawnInsideBuilding="true"
+				CombineOnCreate="false"
+				KillSpawnsOnDisabled="true"
+				PassExperienceToSpawned="false"
+				KillSpawnsOnCaptured="true"
+				SpawnOnUnpack="false"
+				SetPurchasePrice="false">
+				<Die
+					DamageAmountRequired="-1"
+					MinKillerAngle="1d"
+					MaxKillerAngle="-1d"
+					DeathTypes="ALL" />
+				<SpawnTemplate>SovietTransportAircraftRepairDrone</SpawnTemplate>
+			</SpawnBehavior>
+
+			<TransportContain
+				id="ModuleTag_TransportContain"
+				ObjectStatusOfContained="UNSELECTABLE NO_ATTACK"
+				ObjectStatusWhileContaining="CONTAINER_OCCUPIED CANNOT_LAND_AT_AIRFIELD"
+				ContainMax="15"
+				AllowEnemiesInside="false"
+				AllowAlliesInside="true"
+				AllowNeutralInside="false"
+				AllowOwnPlayerInsideOverride="true"
+				ShowPips="false"
+				EnterSound="VehicleEnter"
+				ExitSound="VehicleExit"
+				KillPassengersOnDeath="true"
+				ConditionForEntry="INVALID"
+				ExtendedExitContainerChecks="true">
+				<PassengerFilter
+					Rule="ANY"
+					Include="INFANTRY VEHICLE"
+					Exclude="AIRCRAFT SHIP SUBMARINE"
+					StatusBitFlagsExclude="AIRBORNE_TARGET">
+				</PassengerFilter>
+				
+				<DieMuxData
+					DeathTypes="ALL" />
+					
+				<PassengerData
+					BonePrefix="NONE">
+					<Filter
+						Rule="ANY"
+						Include="INFANTRY VEHICLE"
+						Exclude="T3_UNIT" />
+				</PassengerData>
+				
+				<PassengerData
+					BonePrefix="VEHICLEATTACHBONE"
+					MaxPassengers="1"
+					SlingUnderBone="true">
+					<Filter
+						Rule="ANY"
+						Include="T3_UNIT" />
+				</PassengerData>
+			</TransportContain>
+
+			<AttributeModifierUpgrade
+				id="ModuleTag_SovietDesolatorBomb_AttributeModifier"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_DesolatorBombForVEHICLE">
+				<TriggeredBy>Upgrade_SovietDesolatorBomb</TriggeredBy>
+			</AttributeModifierUpgrade>
+
+			<AttributeModifierUpgrade
+				id="ModuleTag_SovietAirMarshal_AttributeModifier"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_SovietAirMarshalTrans">
+				<TriggeredBy>Upgrade_SovietAirMarshal</TriggeredBy>
+			</AttributeModifierUpgrade>
+			
+			
+			<AttributeModifierUpgrade
+				id="ModuleTag_Uprade_IFV_SovietCommando"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_CommandoMakerSoviet">
+				<TriggeredBy>Uprade_IFV_SovietCommando</TriggeredBy>
+			</AttributeModifierUpgrade>
+
+			<AttributeModifierUpgrade
+				id="ModuleTag_Uprade_IFV_PsyonicCrush"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_CommandoMakerJapan">
+				<TriggeredBy>Uprade_IFV_PsyonicCrush</TriggeredBy>
+			</AttributeModifierUpgrade>
+
+			<AttributeModifierUpgrade
+				id="ModuleTag_Uprade_IFV_Pistol"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_CommandoMakerAllied">
+				<TriggeredBy>Uprade_IFV_Pistol</TriggeredBy>
+			</AttributeModifierUpgrade>
+
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Veteran"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_VETERAN</TriggeredBy>
+			</LevelUpUpgrade>
+
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Elite"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_ELITE</TriggeredBy>
+			</LevelUpUpgrade>
+
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Heroic"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
+			</LevelUpUpgrade>
+
+			<CreateObjectDie
+				id="ModuleTag_CreateObjectDie"
+				CreationList="SovietTransportAircraft_Die_OCL">
+				<DieMuxData
+					DeathTypes="ALL"
+					ExemptStatus="PARKED_AT_AIRFIELD" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_CreateObjectDieAtAirfield"
+				CreationList="SovietTransportAircraft_Collapse_OCL">
+				<DieMuxData
+					DeathTypes="ALL"
+					RequiredStatus="PARKED_AT_AIRFIELD" />
+			</CreateObjectDie>
+
+			<DestroyDie
+				id="ModuleTag_Die">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</DestroyDie>
+
+			<FXListBehavior
+				id="ModuleTag_FXList">
+				<DieMuxData
+					DeathTypes="ALL" />
+				<Event
+					Index="onDeath"
+					FX="FX_SOV_TwinbladeDie" />
+			</FXListBehavior>
+
+			<FireWeaponUpdate
+				id="ModuleTag_SUTAStart1"
+				FireInterval="0s"
+				ActiveWhenDisabled="DEFAULT"
+				AliveOnly="true">
+				<FireWeaponNugget
+					WeaponName="SUTAStart1Weapon"
+					FireDelay="0s"
+					OneShot="true" />
+			</FireWeaponUpdate>
+
+			<FireWeaponUpdate
+				id="ModuleTag_SUTAStart2"
+				FireInterval="0s"
+				ActiveWhenDisabled="DEFAULT"
+				AliveOnly="true">
+				<FireWeaponNugget
+					WeaponName="SUTAStart2Weapon"
+					FireDelay="0s"
+					OneShot="true" />
+			</FireWeaponUpdate>
+
+			<FireWeaponWhenDead
+				id="ModuleTag_CatalystDeathWeapon" xai:joinAction="Remove" />
+				
+			<LUAEventList
+				id="ModuleTag_LUAEventList"
+				EventListName="SovietTransportAircraftFunctions" />
+		</Behaviors>
+
+		<AI>
+			<JetAIUpdate
+				id="ModuleTag_AIUpdate"
+				AutoAcquireEnemiesWhenIdle="YES"
+				StateMachine="TransportHelicopterAIStateMachine">
+				<UnitAITargetChooserData 
+					IdleScanDelay="=$FAST_IDLE_SCAN_DELAY"/>
+			</JetAIUpdate>
+		</AI>
+		
+		<Body>
+			<ActiveBody
+				id="ModuleTag_Body"
+				MaxHealth="1500" />
+		</Body>
+		
+		<ClientBehaviors>
+			<ModelConditionAudioLoopClientBehavior 
+				id="ModuleTag_Flying">
+				<ModelConditionSound Sound="SOV_Hind_MoveLand" RequiredFlags="LANDING" />
+				<ModelConditionSound Sound="SOV_Hind_MoveLift" RequiredFlags="TAKING_OFF" />
+				<ModelConditionSound Sound="SOV_TransportAircraft_MoveLoop" RequiredFlags="FLYING MOVING" ExcludedFlags="DAMAGED REALLYDAMAGED DYING" />
+				<ModelConditionSound Sound="SOV_Hind_MoveDamagedLoop" RequiredFlags="FLYING MOVING DAMAGED" ExcludedFlags="REALLYDAMAGED DYING" />
+				<ModelConditionSound Sound="SOV_Hind_MoveReallyDamagedLoop" RequiredFlags="FLYING MOVING REALLYDAMAGED" ExcludedFlags="DAMAGED DYING" />
+				<ModelConditionSound Sound="SOV_TransportAircraft_IdleLoop" RequiredFlags="FLYING" ExcludedFlags="DAMAGED REALLYDAMAGED MOVING" />
+				<ModelConditionSound Sound="SOV_Hind_IdleDamagedLoop" RequiredFlags="FLYING DAMAGED" ExcludedFlags="REALLYDAMAGED MOVING" />
+				<ModelConditionSound Sound="SOV_Hind_IdleReallyDamagedLoop" RequiredFlags="FLYING REALLYDAMAGED" ExcludedFlags="DAMAGED MOVING" />
+				<ModelConditionSound Sound="SOV_TransportAircraft_VoiceSelectLoaded" RequiredFlags="SELECTED LOADED" />
+			</ModelConditionAudioLoopClientBehavior>
+		</ClientBehaviors>
+		
+		<CrusherInfo
+			id="ModuleTag_CrusherInfo"
+			CrusherLevel="0"
+			CrushableLevel="20" />
+			
+		<Geometry
+			IsSmall="false">
+			<Shape
+				Type="BOX"
+				MajorRadius="36.0"
+				MinorRadius="34.0"
+				Height="35.0"
+				ContactPointGeneration="VEHICLE">
+			</Shape>
+		</Geometry>
+		
+		<AudioArrayVoice>
+			<AudioEntry Sound="SOV_TransportAircraft_VoiceAttack" AudioType="voiceAttack" />
+			<AudioEntry Sound="SOV_TransportAircraft_VoiceMoveAttack" AudioType="voiceAttackAfterMoving" />
+			<AudioEntry Sound="SOV_TransportAircraft_VoiceCreate" AudioType="voiceCreated" />
+			<AudioEntry Sound="SOV_TransportAircraft_VoiceMove" AudioType="voiceMove" />
+			<AudioEntry Sound="SOV_TransportAircraft_VoiceRetreat" AudioType="voiceRetreatToCastle" />
+			<AudioEntry Sound="SOV_TransportAircraft_VoiceSelectMS" AudioType="voiceSelect" />
+			<AudioEntry Sound="SOV_TransportAircraft_VoiceSelectBattleMS" AudioType="voiceSelectBattle" />
+			<AudioEntry Sound="SOV_TransportAircraft_VoiceSelectUnderFireMS" AudioType="voiceSelectUnderFire" />
+			<AudioEntry Sound="SOV_TransportAircraft_VoiceUnload" AudioType="voiceUnload" />
+		</AudioArrayVoice>
+		
+		<AudioArraySound>
+			<AudioEntry Sound="SOV_Hind_MoveStart" AudioType="soundMoveStart" />
+		</AudioArraySound>
+
+		<VisionInfo
+			VisionRange="300"
+			ShroudClearingRange="400" />
+	</GameObject>
+</AssetDeclaration>

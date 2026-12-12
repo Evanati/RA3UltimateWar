@@ -3,16 +3,17 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset">
 	<UpgradeTemplate
 		id="Upgrade_AlliedBaseDefenseUpgraderAI"
-		DisplayName="UpgradeName:AlliedBaseDefenseTech2"
-		Description="UpgradeDesc:AlliedBaseDefenseTech2"
-		TypeDescription="UpgradeType:AlliedBaseDefenseTech2"
-		AcquireHint="UpgradePrereq:AlliedBaseDefenseTech2"
+		Options="OBJECT_UPGRADE_PROJECTED"
 		Type="OBJECT"
 		BuildTime="0s"
 		BuildCost="0"
 		GroupOrder="0"
-		Options="OBJECT_UPGRADE_PROJECTED"
-		IconImage="Button_UpgradeMortar">
+		UpgradeFX="FX_ABDUpgradeSound"
+		IconImage="Button_UpgradeMortar"
+		DisplayName="UpgradeName:AlliedBaseDefenseTech2"
+		Description="UpgradeDesc:AlliedBaseDefenseTech2"
+		TypeDescription="UpgradeType:AlliedBaseDefenseTech2"
+		AcquireHint="UpgradePrereq:AlliedBaseDefenseTech2">
 		
 		<GameDependency
 			ForbiddenModelConditions="UNDERPOWERED" />

@@ -10,9 +10,6 @@
 		<Heuristic>
 			<OpeningMoveHeuristic
 				Complete="true" />
-			<IncomeAdvantageHeuristic
-				Value="0.1"
-				Above="true" />
 			<ObjectOfTypeExistsHeuristic
 				Location="Land Water"
 				PassIfExists="true">
@@ -39,75 +36,43 @@
 					Rule="ANY"
 					Relationship="ENEMIES"
 					Include="CAN_ATTACK"
-					Exclude="AIRCRAFT"
+					Exclude="AIRCRAFT IGNORES_SELECT_ALL INFILTRATOR"
 					StatusBitFlagsExclude="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
 				</EnemyFilter>
 			</EnemyNearbyHeuristic>
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyTechStructureHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyRefineryHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyPowerPlantHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyOutpostHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyMCVExpansionUnitHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyNonMCVExpansionUnitHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemySuperWeaponHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyUltimateDefenseWeaponHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyTechnologyHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyConstructionYardHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyFactoryHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyCivilianGarrisonHeuristic" 
-			Priority="10"/>
+			TargetHeuristic="ClosestEnemyTechStructureHeuristic" 
+			Priority="1"/>
 		<Tactic 
-			id="AlliedBomberAircraftOffensiveBombardmentAttack" 
-			Tactic="SimpleAttack" 
-			EndBehavior="RETURN_HOME_AND_DISBAND"
-			EndIfStateTurnsOff="false"
-			Difficulty="HARD BRUTAL"
-			Distance="9999.0"
-			UpdateTime="1s"
+			id="AlliedBomberAircraftOffensiveBombardmentAttacks" 
+			Tactic="SimpleAttack"
 			Targetless="false"
-			UseTransports="false">
+			Difficulty="HARD BRUTAL"
+			UpdateTime="1s"
+			Distance="9999.0"
+			UseTransports="false"
+			EndIfStateTurnsOff="false"
+			EndBehavior="RETURN_HOME_AND_DISBAND">
 			<TeamTemplate 
 				MinUnits="1" 
 				MaxUnits="2" 
 				RegisteredObjectSet="AIRCRAFT"
 				IncludeKindOf="BOMBER_AIRCRAFT" 
-				AllowedLocomotorTypes="AIR"
-				Priority="HIGH"
-				ReleaseType="NEVER_RELEASE"
+				ExcludeKindOf="COMMANDO IGNORES_SELECT_ALL INFILTRATOR"
 				AlwaysRecruit="false"
-				AllowRecruitUnitsInCombat="true"
+				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="true"
-				SortByDistance="true"				
+				AllowedLocomotorTypes="AIR"
 				DistanceSortPoint="TARGET_POINT"
-				MicroManager="AlliedBomberAircraftOffensiveMicroManager">
+				SortByDistance="true"
+				Priority="HIGH" 
+				ReleaseType="NEVER_RELEASE"
+				MicroManager="AlliedBomberAircraftOffensiveAttackMicroManager">
 				<CreateUnits 
 					UnitName="AlliedBomberAircraft" 
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="2"/>
 				<ObjectFilter 
 					Rule="NONE"
@@ -121,9 +86,9 @@
 	
 	<AIStrategicStateDefinition
 		id="AlliedBomberAircraftDefensiveAttack"
-		MaxRunningCopies="4"
+		MaxRunningCopies="2"
 		MaxInactiveCopies="1"
-		MaxTargets="2">
+		MaxTargets="1">
 		
 		<Heuristic>
 			<OpeningMoveHeuristic
@@ -157,7 +122,7 @@
 					Rule="ANY"
 					Relationship="ENEMIES"
 					Include="CAN_ATTACK"
-					Exclude="AIRCRAFT"
+					Exclude="AIRCRAFT IGNORES_SELECT_ALL INFILTRATOR"
 					StatusBitFlagsExclude="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
 				</EnemyFilter>
 			</EnemyNearbyHeuristic>
@@ -165,53 +130,39 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyNonAerialCommandoHeuristic" 
-			Priority="6"/>
+			Priority="1"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyHighValueNonAerialVehicleHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMediumValueNonAerialVehicleHeuristic" 
-			Priority="5"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyLowValueNonAerialVehicleHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyInfantryHeuristic" 
 			Priority="1"/>
 		<Tactic 
-			id="AlliedBomberAircraftDefensiveBombardmentAttack" 
-			Tactic="SimpleAttack" 
-			EndBehavior="RETURN_HOME_AND_DISBAND"
-			EndIfStateTurnsOff="false"
-			Difficulty="MEDIUM HARD BRUTAL"
-			Distance="9999.0"
-			UpdateTime="1s"
+			id="AlliedBomberAircraftDefensiveBombardmentAttacks" 
+			Tactic="SimpleAttack"
 			Targetless="false"
-			UseTransports="false">
+			Difficulty="MEDIUM HARD BRUTAL"
+			UpdateTime="1s"
+			Distance="9999.0"
+			UseTransports="false"
+			EndIfStateTurnsOff="false"
+			EndBehavior="RETURN_HOME_AND_DISBAND">
 			<TeamTemplate 
 				MinUnits="1" 
-				MaxUnits="2" 
+				MaxUnits="1" 
 				RegisteredObjectSet="AIRCRAFT"
 				IncludeKindOf="BOMBER_AIRCRAFT" 
+				ExcludeKindOf="COMMANDO IGNORES_SELECT_ALL INFILTRATOR"
+				AlwaysRecruit="false"
+				AllowRecruitUnitsInCombat="false"
+				RequireCanAttackTarget="true"
 				AllowedLocomotorTypes="AIR"
+				DistanceSortPoint="TARGET_POINT"
+				SortByDistance="true"
 				Priority="HIGH" 
 				ReleaseType="NEVER_RELEASE"
-				AlwaysRecruit="false"
-				AllowRecruitUnitsInCombat="true"
-				RequireCanAttackTarget="true"
-				SortByDistance="true"				
-				DistanceSortPoint="TARGET_POINT"
-				MicroManager="AlliedBomberAircraftDefensiveMicroManager">
+				MicroManager="AlliedBomberAircraftDefensiveAttackMicroManager">
 				<CreateUnits 
 					UnitName="AlliedBomberAircraft" 
 					MinUnits="0" 
-					MaxUnits="2"/>
+					MaxUnits="1"/>
 				<ObjectFilter 
 					Rule="NONE"
 					Relationship="SAME_PLAYER"
@@ -231,9 +182,6 @@
 		<Heuristic>
 			<OpeningMoveHeuristic
 				Complete="true" />
-			<IncomeAdvantageHeuristic
-				Value="0.1"
-				Above="true" />
 			<ObjectOfTypeExistsHeuristic
 				Location="Land Water"
 				PassIfExists="true">
@@ -251,75 +199,43 @@
 					Rule="ANY"
 					Relationship="ENEMIES"
 					Include="CAN_ATTACK"
-					Exclude="AIRCRAFT"
+					Exclude="AIRCRAFT IGNORES_SELECT_ALL INFILTRATOR"
 					StatusBitFlagsExclude="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
 				</EnemyFilter>
 			</EnemyNearbyHeuristic>
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyTechStructureHeuristic" 
-			Priority="7"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyRefineryHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyPowerPlantHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyOutpostHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyMCVExpansionUnitHeuristic" 
-			Priority="5"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyNonMCVExpansionUnitHeuristic" 
-			Priority="5"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemySuperWeaponHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyUltimateDefenseWeaponHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyTechnologyHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyConstructionYardHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyFactoryHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestToAirEnemyCivilianGarrisonHeuristic" 
+			TargetHeuristic="ClosestEnemyTechStructureHeuristic" 
 			Priority="1"/>
 		<Tactic 
-			id="AlliedBomberAircraftStealthOffensiveBombardmentAttack" 
-			Tactic="SimpleAttack" 
-			EndBehavior="RETURN_HOME_AND_DISBAND"
-			EndIfStateTurnsOff="false"
-			Difficulty="HARD BRUTAL"
-			Distance="9999.0"
-			UpdateTime="1s"
+			id="AlliedBomberAircraftStealthOffensiveBombardmentAttacks" 
+			Tactic="SimpleAttack"
 			Targetless="false"
-			UseTransports="false">
+			Difficulty="HARD BRUTAL"
+			UpdateTime="1s"
+			Distance="9999.0"
+			UseTransports="false"
+			EndIfStateTurnsOff="false"
+			EndBehavior="RETURN_HOME_AND_DISBAND">
 			<TeamTemplate 
 				MinUnits="1" 
 				MaxUnits="2" 
 				RegisteredObjectSet="AIRCRAFT"
 				IncludeKindOf="BOMBER_AIRCRAFT" 
-				AllowedLocomotorTypes="AIR"
-				Priority="HIGH"
-				ReleaseType="NEVER_RELEASE"
+				ExcludeKindOf="COMMANDO IGNORES_SELECT_ALL INFILTRATOR"
 				AlwaysRecruit="false"
-				AllowRecruitUnitsInCombat="true"
+				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="true"
-				SortByDistance="true"				
+				AllowedLocomotorTypes="AIR"
 				DistanceSortPoint="TARGET_POINT"
-				MicroManager="AlliedBomberAircraftStealthOffensiveMicroManager">
+				SortByDistance="true"
+				Priority="HIGH" 
+				ReleaseType="NEVER_RELEASE"
+				MicroManager="AlliedBomberAircraftStealthOffensiveAttackMicroManager">
 				<CreateUnits 
 					UnitName="AlliedBomberAircraftStealth" 
-					MinUnits="0" 
+					MinUnits="1" 
 					MaxUnits="2"/>
 				<ObjectFilter 
 					Rule="NONE"
@@ -333,9 +249,9 @@
 	
 	<AIStrategicStateDefinition
 		id="AlliedBomberAircraftStealthDefensiveAttack"
-		MaxRunningCopies="4"
+		MaxRunningCopies="2"
 		MaxInactiveCopies="1"
-		MaxTargets="2">
+		MaxTargets="1">
 		
 		<Heuristic>
 			<OpeningMoveHeuristic
@@ -360,7 +276,7 @@
 					Rule="ANY"
 					Relationship="ENEMIES"
 					Include="CAN_ATTACK"
-					Exclude="AIRCRAFT"
+					Exclude="AIRCRAFT IGNORES_SELECT_ALL INFILTRATOR"
 					StatusBitFlagsExclude="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
 				</EnemyFilter>
 			</EnemyNearbyHeuristic>
@@ -368,53 +284,39 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyNonAerialCommandoHeuristic" 
-			Priority="6"/>
+			Priority="1"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyHighValueNonAerialVehicleHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMediumValueNonAerialVehicleHeuristic" 
-			Priority="5"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
-			Priority="3"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyLowValueNonAerialVehicleHeuristic" 
-			Priority="2"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyInfantryHeuristic" 
 			Priority="1"/>
 		<Tactic 
-			id="AlliedBomberAircraftStealthDefensiveBombardmentAttack" 
-			Tactic="SimpleAttack" 
-			EndBehavior="RETURN_HOME_AND_DISBAND"
-			EndIfStateTurnsOff="false"
-			Difficulty="MEDIUM HARD BRUTAL"
-			Distance="9999.0"
-			UpdateTime="1s"
+			id="AlliedBomberAircraftStealthDefensiveBombardmentAttacks" 
+			Tactic="SimpleAttack"
 			Targetless="false"
-			UseTransports="false">
+			Difficulty="MEDIUM HARD BRUTAL"
+			UpdateTime="1s"
+			Distance="9999.0"
+			UseTransports="false"
+			EndIfStateTurnsOff="false"
+			EndBehavior="RETURN_HOME_AND_DISBAND">
 			<TeamTemplate 
 				MinUnits="1" 
-				MaxUnits="2" 
+				MaxUnits="1" 
 				RegisteredObjectSet="AIRCRAFT"
 				IncludeKindOf="BOMBER_AIRCRAFT" 
+				ExcludeKindOf="COMMANDO IGNORES_SELECT_ALL INFILTRATOR"
+				AlwaysRecruit="false"
+				AllowRecruitUnitsInCombat="false"
+				RequireCanAttackTarget="true"
 				AllowedLocomotorTypes="AIR"
+				DistanceSortPoint="TARGET_POINT"
+				SortByDistance="true"
 				Priority="HIGH" 
 				ReleaseType="NEVER_RELEASE"
-				AlwaysRecruit="false"
-				AllowRecruitUnitsInCombat="true"
-				RequireCanAttackTarget="true"
-				SortByDistance="true"				
-				DistanceSortPoint="TARGET_POINT"
-				MicroManager="AlliedBomberAircraftStealthDefensiveMicroManager">
+				MicroManager="AlliedBomberAircraftStealthDefensiveAttackMicroManager">
 				<CreateUnits 
 					UnitName="AlliedBomberAircraftStealth" 
 					MinUnits="0" 
-					MaxUnits="2"/>
+					MaxUnits="1"/>
 				<ObjectFilter 
 					Rule="NONE"
 					Relationship="SAME_PLAYER"

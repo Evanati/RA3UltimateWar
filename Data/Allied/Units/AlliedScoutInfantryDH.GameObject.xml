@@ -61,8 +61,9 @@
 		KindOf="SELECTABLE CAN_ATTACK AMPHIBIOUS CAN_CAST_REFLECTIONS INFANTRY SCORE SKIRMISH_AI_DONT_GARRISON CANNOT_HIJACK NO_GARRISON"
 		ThreatLevel="10"
 		WeaponCategory="GUN"
+		CamouflageDetectorLevel="2"
 		VoicePriority="1"
-		Scale="0.65"
+		Scale="0.63"
 		EditorName="AlliedScoutInfantryDH"
 		Description="Desc:AlliedScoutInfantryDH"
 		TypeDescription="Type:AlliedScoutInfantry"
@@ -72,7 +73,7 @@
 		<DisplayName
 			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:AlliedScoutInfantryDH</DisplayName>
 		<ObjectResourceInfo>
-			<BuildCost Account="=$ACCOUNT_ORE" Amount="85"/>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="90"/>
 		</ObjectResourceInfo>
 		<ArmorSet
 			id="DefaultArmorSet"
@@ -596,7 +597,8 @@
 		<Behaviors>
 			<StealthDetectorUpdate
 				id="ModuleTag_StealthDetect"
-				DetectionRange="400" />
+				DetectionRange="400" 
+				ExtraForbiddenKindOf="AIRCRAFT" />
 			<WeaponSetUpdate
 				id="ModuleTag_WeaponSetUpdate">
 				<WeaponSlotHardpoint
@@ -743,6 +745,45 @@
 			<SuppressionUpdate
 				id="ModuleTag_SuppressionUpdate"
 				xai:joinAction="Remove"/>
+				
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Veteran"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_VETERAN</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Elite"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_ELITE</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Heroic"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
+			</LevelUpUpgrade>
 
 			<!-- Allied Parachute Behaviors -->
 			<ModelConditionUpgrade

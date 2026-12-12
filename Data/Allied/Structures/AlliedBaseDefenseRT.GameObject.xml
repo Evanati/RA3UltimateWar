@@ -3,6 +3,7 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<Includes>
 		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" />
+		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseRT/AlliedBaseDefenseRT_Art_Includes.xml" />
 		<Include type="all"	source="ART:ABBaseDefense.w3x" />				
 		<Include type="all"	source="ART:ABBaseDefense_BLD_SKN.w3x" />				
 		<Include type="all"	source="ART:ABBaseDefense_BLD_BLD.w3x" />
@@ -10,7 +11,6 @@
 		<Include type="all"	source="ART:ABBaseDefense_FX.w3x" />
 		<Include type="all"	source="ART:ABBaseDefense_Platform.w3x" />
 		<Include type="all"	source="ART:ABBaseDefense_Platform_BLD.w3x" />
-		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseRT/AlliedBaseDefenseRT_Includes.xml" />
 		
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseStructure.xml" />
@@ -241,9 +241,9 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER">
 					<Script>
+						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
-						CurDrawableHideSubObjectPermanently("Bib")
 					</Script>
 				</AnimationState>		
 			</ScriptedModelDraw>
@@ -295,8 +295,6 @@
 					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
 					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
 					AutoChooseWeapon="true">
-
-					<!-- AlliedEngineer, SovietEngineer & JapanEngineer (default) -->
 					<Weapon
 						Template="ABD_RepairWeapon"
 						Upgrade="Uprade_IFV_Repair"
@@ -378,6 +376,8 @@
 
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />
+			<xi:include
+				href="DATA:Includes/GenericEngineerContain.xml" />
 			<xi:include
 				href="DATA:Includes/GenericAlliedBuildingSuicideNoSpawn.xml" />			
 			<xi:include

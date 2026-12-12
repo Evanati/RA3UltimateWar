@@ -138,7 +138,7 @@
 		<!-- Tier 1 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_SatelliteSweep"
-			Weight="4%"/>
+			Weight="8%"/>
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_Military_Supplies"
 			Weight="1%"/>
@@ -148,43 +148,43 @@
 		<!-- Tier 2 -->	
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_PrecisionStrike"
-			Weight="16%"/>
+			Weight="32%"/>
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_Power_Money"
-			Weight="8%"/>
+			Weight="16%"/>
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_TimeBomb"
-			Weight="32%"/>
+			Weight="128%"/>
 		<!-- Tier 3 -->	
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_CryoSatellite_Rank3"
-			Weight="256%"/>
+			Weight="2048%"/>
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_Power_Shield"
-			Weight="64%"/>
+			Weight="256%"/>
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_Airborne_Force"
-			Weight="128%"/>
+			Weight="512%"/>
 		<!-- Tier 4 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_Stratospheric_Bombing"
-			Weight="1024%"/>
+			Weight="8192%"/>
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_ChronoRift_Rank3"
-			Weight="512%"/>
+			Weight="4096%"/>
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_FutureTechnology"
-			Weight="2048%"/>
+			Weight="32768%"/>
 		<!-- Tier 5 -->
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_Ion_Cannon"
-			Weight="16384%"/>
+			Weight="524288%"/>
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_T4Tower"
-			Weight="4096%"/>
+			Weight="65536%"/>
 		<PowerChoice
 			PlayerPower="PlayerTech_Allied_Zeus_Warship"
-			Weight="8192%"/>
+			Weight="131072%"/>
 			
 		<OpeningMove
 			Name="AlliedBalanced_MainLand_BRUTAL"
@@ -248,12 +248,12 @@
 			State="AlliedExpansion_BRUTALNEW"
 			Difficulty="MEDIUM HARD BRUTAL"/>
 		<StrategicState
-			id="AlliedHighValueAircraftFighterAircraftEscort"
-			State="AlliedHighValueAircraftFighterAircraftEscort"
+			id="AlliedFighterAircraftHighValueAircraftEscort"
+			State="AlliedFighterAircraftHighValueAircraftEscort"
 			Difficulty="MEDIUM HARD BRUTAL" />
 		<StrategicState
-			id="AlliedHighValueAircraftStealthFighterAircraftEscort"
-			State="AlliedHighValueAircraftStealthFighterAircraftEscort"
+			id="AlliedFighterAircraftStealthHighValueAircraftEscort"
+			State="AlliedFighterAircraftStealthHighValueAircraftEscort"
 			Difficulty="MEDIUM HARD BRUTAL" />
 		<StrategicState
 			id="AlliedInfantryAttack"

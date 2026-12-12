@@ -79,9 +79,13 @@
 			</DamageNugget>	
 		</Nuggets>
 	</WeaponTemplate>
-
+	
 	<WeaponTemplate
 		id="AlliedFighterAircraftStealthCannonWeapon_Veteran"
+		inheritFrom="AlliedFighterAircraftStealthCannonWeapon" />
+
+	<WeaponTemplate
+		id="AlliedFighterAircraftStealthCannonWeapon_AirPower"
 		inheritFrom="AlliedFighterAircraftStealthCannonWeapon"
 		Flags="+SYNC_AMMO_ON_ACTIVATE"
 		ClipSize="200">

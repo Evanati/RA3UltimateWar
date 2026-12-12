@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<AIMicroManagerData
+		id="SovietMassAirTransportOffensiveAttackMicroManager"
+		UpdateTime="0.5s"
+		MaxTeamIdleTime="15s"
+		MaxTeamIdleDistanceChange="50.0" 
+		MaxUnitIdleTime="10s"
+		MaxUnitIdleDistanceChange="30.0"
+		EngageHostileTargets="true"
+		EngagePassiveTargets="true"
+		EngageTacticalTarget="true"
+		EnemySearchDistanceVisionMultiplier="2.75"
+		MinTimeToKeepTempVisionRangeBonus="10s"
+		UseGatherState="false"
+		GatherTempVisionRangeBonus="1.5"
+		CanUseSiegeState="true"
+		SiegeWeaponBuffer="1.5"
+		RetreatPowerAdvantage="0.2"
+		RetreatMinDistanceFromBase="1000.0"
+		RetreatMinDistanceToFallback="500.0"
+		RetreatTempVisionRangeBonus="1.5"
+		Crush="true"
+		EnterGarrisons="true"
+		PullbackInjured="true"
+		PullbackInjuredHealthPct="0.60"
+		MaxSecondaryDamageFraction="1.3"
+		ReverseMove="true"
+		UseSpecialPowers="true"
+		DodgeThreats="true"
+		DodgeThreatsReactionTimeMin="0.5s"
+		DodgeThreatsReactionTimeMax="0.5s"
+		MinDistanceFromBaseToIgnoreTargets="700">
+		<RetreatBaseCriteria
+			PreferredNotBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE"
+			SortOrder="PREFER_CLOSEST" />
+		<IgnoreTargets 
+			Rule="ALL"
+			Relationship="ENEMIES"
+			StatusBitFlagsExclude="SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
+		</IgnoreTargets>
+	</AIMicroManagerData>
+	
+	<AIMicroManagerData
+		id="SovietMassAirTransportDefensiveAttackMicroManager"
+		UpdateTime="0.5s"
+		MaxTeamIdleTime="15s"
+		MaxTeamIdleDistanceChange="50.0" 
+		MaxUnitIdleTime="10s"
+		MaxUnitIdleDistanceChange="30.0"
+		EngageHostileTargets="true"
+		EngagePassiveTargets="true"
+		EngageTacticalTarget="true"
+		EnemySearchDistanceVisionMultiplier="2.75"
+		MinTimeToKeepTempVisionRangeBonus="10s"
+		UseGatherState="false"
+		GatherTempVisionRangeBonus="1.5"
+		CanUseSiegeState="true"
+		SiegeWeaponBuffer="1.5"
+		RetreatPowerAdvantage="0.1"
+		RetreatMinDistanceFromBase="1000.0"
+		RetreatMinDistanceToFallback="500.0"
+		RetreatTempVisionRangeBonus="1.5"
+		Crush="true"
+		EnterGarrisons="true"
+		PullbackInjured="true"
+		PullbackInjuredHealthPct="0.35"
+		MaxSecondaryDamageFraction="1.3"
+		ReverseMove="true"
+		UseSpecialPowers="true"
+		DodgeThreats="true"
+		DodgeThreatsReactionTimeMin="0.5s"
+		DodgeThreatsReactionTimeMax="0.5s"
+		MinDistanceFromBaseToIgnoreTargets="700">
+		<RetreatBaseCriteria
+			PreferredNotBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			PreferredBaseTypes="MAIN_BASE"
+			SortOrder="PREFER_CLOSEST" />
+		<IgnoreTargets 
+			Rule="ALL"
+			Relationship="ENEMIES"
+			StatusBitFlagsExclude="SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
+		</IgnoreTargets>
+	</AIMicroManagerData>
+</AssetDeclaration>

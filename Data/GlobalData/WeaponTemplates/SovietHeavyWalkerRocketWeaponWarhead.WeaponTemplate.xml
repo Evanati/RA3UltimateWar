@@ -41,6 +41,7 @@
 					<Filter
 						Rule="NONE"
 						Relationship="ALLIES ENEMIES NEUTRAL">
+						<IncludeThing>AlliedTransportHelicopter</IncludeThing>
 						<IncludeThing>AlliedAntiGroundAircraft</IncludeThing>
 						<IncludeThing>AlliedSupportAircraft</IncludeThing>
 						<IncludeThing>Paladin</IncludeThing>
@@ -48,7 +49,7 @@
 					</Filter>
 				</DamageScalarDetails>
 				<DamageScalarDetails
-					Scalar="125%">
+					Scalar="135%">
 					<Filter
 						Rule="NONE"
 						Relationship="ALLIES ENEMIES NEUTRAL">
@@ -59,7 +60,7 @@
 					</Filter>
 				</DamageScalarDetails>
 				<DamageScalarDetails
-					Scalar="150%">
+					Scalar="170%">
 					<Filter
 						Rule="NONE"
 						Relationship="ALLIES ENEMIES NEUTRAL">

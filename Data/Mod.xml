@@ -9,14 +9,15 @@
 		<Include type="reference" source="DATA:static.xml"/>
 			
 		<!-- Red Alert 3: Ultimate War includes -->
-		<Include type="all" source="DATA:Allied/Allied_Includes.xml"/>
-		<Include type="all" source="DATA:BaseObjects/BaseObjects_Includes.xml"/>
-		<Include type="all" source="DATA:Civilian/Civilian_Includes.xml"/>
-		<Include type="all" source="DATA:GlobalData/GlobalData_Includes.xml"/>
-		<Include type="all" source="DATA:Japan/Japan_Includes.xml"/>
-		<Include type="all" source="DATA:Neutral/Neutral_Includes.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/SkirmishAI_Includes.xml"/>
-		<Include type="all" source="DATA:Sounds/Sounds_Includes.xml"/>
-		<Include type="all" source="DATA:Soviet/Soviet_Includes.xml"/>
+		<Include type="all" source="DATA:Allied/Allied_Data_Includes.xml"/>
+		<Include type="all" source="DATA:BaseObjects/BaseObjects_Data_Includes.xml"/>
+		<Include type="all" source="DATA:Civilian/Civilian_Data_Includes.xml"/>
+		<Include type="all" source="DATA:GlobalData/GlobalData_Data_Includes.xml"/>
+		<Include type="all" source="DATA:Japan/Japan_Data_Includes.xml"/>
+		<Include type="all" source="DATA:Neutral/Neutral_Data_Includes.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/SkirmishAI_Data_Includes.xml"/>
+		<Include type="all" source="DATA:Sounds/Sounds_Data_Includes.xml"/>
+		<Include type="all" source="DATA:Soviet/Soviet_Data_Includes.xml"/>
+		<Include type="all" source="DATA:UI/UI_Data_Includes.xml"/>
     </Includes>
 </AssetDeclaration>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Includes>
+		<!-- Structures -->
+		<Include type="all" source="DATA:Soviet/Structures/SovietBaseDefenseAdvanced.GameObject.xml"/>
+		<Include type="all" source="DATA:Soviet/Structures/SovietBaseDefenseAir.GameObject.xml"/>
+		<Include type="all" source="DATA:Soviet/Structures/SovietBaseDefenseGround.GameObject.xml"/>
+		<Include type="all" source="DATA:Soviet/Structures/SovietOutpost.GameObject.xml"/>
+		
+		<!-- Units -->
+		<Include type="all" source="DATA:Soviet/Units/SovietTransportAircraft.GameObject.xml"/>
+    </Includes>
+</AssetDeclaration>

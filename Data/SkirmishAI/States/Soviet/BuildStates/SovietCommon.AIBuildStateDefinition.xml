@@ -9,8 +9,8 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 			<IntervalHeuristic
-				IntervalTime="20s"
-				ActiveTime="10s"
+				IntervalTime="73s"
+				ActiveTime="15s"
 				CountFrom="MAP_START" />
 			<IsBuildingHeuristic 
 				KindOf="MCV" 
@@ -43,7 +43,7 @@
 		<BuildEntry
 			Build="SovietMCV"
 			Heuristic="CONSTANT"
-			Score="10" />
+			Score="15" />
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition
@@ -53,8 +53,8 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 			<IntervalHeuristic
-				IntervalTime="20s"
-				ActiveTime="10s"
+				IntervalTime="73s"
+				ActiveTime="15s"
 				CountFrom="MAP_START" />
 			<IsBuildingHeuristic 
 				KindOf="MCV" 
@@ -87,7 +87,7 @@
 		<BuildEntry
 			Build="SovietMCV_Naval"
 			Heuristic="CONSTANT"
-			Score="7.5" />
+			Score="10" />
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition
@@ -293,6 +293,14 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 		</Heuristic>
+		
+		<BuildEntry
+			Build="SovietConstructionYard"
+			Heuristic="NEEDED_UNIT" />
+			
+		<BuildEntry
+			Build="SovietCrane"
+			Heuristic="NEEDED_UNIT" />
 			
 		<BuildEntry
 			Build="SovietPowerPlant"
@@ -300,10 +308,6 @@
 
 		<BuildEntry
 			Build="SovietRefinery"
-			Heuristic="NEEDED_UNIT" />
-			
-		<BuildEntry
-			Build="SovietCrane"
 			Heuristic="NEEDED_UNIT" />
 	</AIBuildStateDefinition>
 	
@@ -493,7 +497,7 @@
 				IncludeOwnDefenses="true"
 				IncludeEnemyDefenses="false" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="false" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -538,7 +542,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -558,12 +562,12 @@
 		<BuildEntry 
 			Build="SovietBaseDefenseAdvanced" 
 			Heuristic="FEWEST_UNIT"
-			CountModifier="3.75"/>
+			CountModifier="3.5"/>
 		
 		<BuildEntry 
 			Build="SovietNewTower" 
 			Heuristic="FEWEST_UNIT"
-			CountModifier="0.75"/>
+			CountModifier="1.0"/>
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition 
@@ -579,7 +583,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -619,7 +623,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -633,12 +637,17 @@
 		<BuildEntry 
 			Build="SovietBaseDefenseAir" 
 			Heuristic="FEWEST_UNIT"
-			CountModifier="8.75"/>
+			CountModifier="8.0"/>
+			
+		<BuildEntry 
+			Build="SovietBaseDefenseAdvanced" 
+			Heuristic="FEWEST_UNIT"
+			CountModifier="1.25"/>
 		
 		<BuildEntry 
 			Build="SovietNewTower" 
 			Heuristic="FEWEST_UNIT"
-			CountModifier="1.25"/>
+			CountModifier="0.75"/>
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition 
@@ -672,11 +681,11 @@
 		<BuildEntry
 			Build="SovietBaseDefenseGround"
 			Heuristic="FEWEST_UNIT"
-			CountModifier="2.75"/>
+			CountModifier="0.3"/>
 	
 		<BuildEntry
 			Build="SovietBaseDefenseAir"
 			Heuristic="FEWEST_UNIT"
-			CountModifier="7.25"/>
+			CountModifier="0.7"/>
 	</AIBuildStateDefinition>
 </AssetDeclaration>

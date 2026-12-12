@@ -9,8 +9,8 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 			<IntervalHeuristic
-				IntervalTime="20s"
-				ActiveTime="10s"
+				IntervalTime="73s"
+				ActiveTime="15s"
 				CountFrom="MAP_START" />
 			<IsBuildingHeuristic 
 				KindOf="MCV" 
@@ -43,7 +43,7 @@
 		<BuildEntry
 			Build="AlliedMCV"
 			Heuristic="CONSTANT"
-			Score="10" />
+			Score="15" />
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition
@@ -53,8 +53,8 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 			<IntervalHeuristic
-				IntervalTime="20s"
-				ActiveTime="10s"
+				IntervalTime="73s"
+				ActiveTime="15s"
 				CountFrom="MAP_START" />
 			<IsBuildingHeuristic 
 				KindOf="MCV" 
@@ -87,7 +87,7 @@
 		<BuildEntry
 			Build="AlliedMCV_Naval"
 			Heuristic="CONSTANT"
-			Score="7.5" />
+			Score="10" />
 	</AIBuildStateDefinition>
 	
 	<AIBuildStateDefinition
@@ -314,6 +314,14 @@
 			<OpeningMoveHeuristic
 				Complete="true" />
 		</Heuristic>
+		
+		<BuildEntry
+			Build="AlliedConstructionYard"
+			Heuristic="NEEDED_UNIT" />
+			
+		<BuildEntry
+			Build="AlliedCrane"
+			Heuristic="NEEDED_UNIT" />
 			
 		<BuildEntry
 			Build="AlliedPowerPlant"
@@ -321,10 +329,6 @@
 			
 		<BuildEntry
 			Build="AlliedRefinery"
-			Heuristic="NEEDED_UNIT" />
-			
-		<BuildEntry
-			Build="AlliedCrane"
 			Heuristic="NEEDED_UNIT" />
 	</AIBuildStateDefinition>
 	
@@ -538,7 +542,7 @@
 				IncludeOwnDefenses="true"
 				IncludeEnemyDefenses="false" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="false" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -588,7 +592,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -639,7 +643,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -689,7 +693,7 @@
 				Value="0.1"
 				Above="true" />
 			<EnemyNearbyHeuristic 
-				Distance="1000.0" 
+				Distance="1500.0" 
 				EnemyNearby="true" 
 				MinEnemyValue="5000">
 				<EnemyFilter
@@ -703,12 +707,17 @@
 		<BuildEntry
 			Build="AlliedBaseDefenseRT"
 			Heuristic="FEWEST_UNIT"
-			CountModifier="0.75"/>
+			CountModifier="0.25"/>
 	
 		<BuildEntry
 			Build="AlliedBaseDefense"
 			Heuristic="FEWEST_UNIT"
 			CountModifier="8.0"/>
+			
+		<BuildEntry
+			Build="AlliedBaseDefenseAdvanced"
+			Heuristic="FEWEST_UNIT"
+			CountModifier="0.5"/>
 	
 		<BuildEntry
 			Build="ABWeatherControl"
@@ -747,11 +756,11 @@
 		<BuildEntry
 			Build="AlliedBaseDefenseMGT"
 			Heuristic="FEWEST_UNIT"
-			CountModifier="2.5"/>
+			CountModifier="0.25"/>
 	
 		<BuildEntry
 			Build="AlliedBaseDefense"
 			Heuristic="FEWEST_UNIT"
-			CountModifier="7.5"/>
+			CountModifier="0.75"/>
 	</AIBuildStateDefinition>
 </AssetDeclaration>

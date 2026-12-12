@@ -3,8 +3,9 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<Includes>
 		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" /> 
+		<Include type="all"	source="ART:Allied/Structures/AlliedBarracks/AlliedBarracks_Art_Includes.xml" /> 
 		<Include type="all"	source="ART:GBDugOut.w3x" />
-		<Include type="all"	source="ART:Allied/Structures/AlliedBarracks/AlliedBarracks_Includes.xml" /> 
+		
 		<!-- Base Object -->
 		<Include type="instance"	source="DATA:BaseObjects/BaseStructure.xml" />
 	</Includes>

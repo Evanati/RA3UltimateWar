@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<WeaponTemplate
+		id="JapanAVV2MachineGun"
+		AttackRange="400"
+		MinimumAttackRange="0"
+		RangeBonusMinHeight="0"
+		RangeBonus="0"
+		RangeBonusPerFoot="0"
+		RequestAssistRange="0"
+		AcceptableAimDelta="0d"
+		AimDirection="0d"
+		ScatterRadius="20"
+		ScatterLength="0"
+		WeaponSpeed="1000"
+		MinWeaponSpeed="99999"
+		MaxWeaponSpeed="99999"
+		IdleAfterFiringDelaySeconds="-1s"
+		HoldAfterFiringDelaySeconds="0s"
+		WeaponRecoil="2d"
+		MinTargetPitch="-180d"
+		MaxTargetPitch="180d"
+		FiringLoopSound="JAVV2_MachineGunWhineLoop"
+		FireFX="FX_JAVV2_MachineGunFire"
+		FireVeteranFX="FX_JAVV2_MachineGunFire"
+		ClipSize="1000"
+		ContinuousFireOne="99999"
+		ContinuousFireTwo="99999"
+		ContinuousFireCoastSeconds="0s"
+		AutoReloadWhenIdleSeconds="1s"
+		ShotsPerBarrel="0"
+		ContinueAttackRange="0"
+		SuspendFXDelaySeconds="0s"
+		HitPercentage="100%"
+		HitPassengerPercentage="100%"
+		HealthProportionalResolution="0"
+		MaxAttackPassengers="0"
+		RestrictedHeightRange="0"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		PreAttackType="PER_CLIP"
+		ReAcquireDetailType="PRE_FIRE"
+		AutoReloadsClip="AUTO"
+		RadiusDamageAffects="ENEMIES"
+		FXTrigger="NONE"
+		ProjectileCollidesWith="STRUCTURES"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER ANTI_STRUCTURE"
+		VirtualDamage="NONE"
+		ScatterIndependently="false"
+		ScaleWeaponSpeed="false"
+		IgnoresContactPoints="false"
+		ScaleAttackRangeByAmmoRemaining="false"
+		CanBeDodged="false"
+		HoldDuringReload="false"
+		CanFireWhileMoving="false"
+		FiringLoopSoundContinuesDuringReload="false"
+		DamageDealtAtSelfPosition="false"
+		CheckStatusFlagsInRangeChecks="true"
+		ProjectileSelf="false"
+		MeleeWeapon="false"
+		ChaseWeapon="false"
+		LeechRangeWeapon="false"
+		HitStoredTarget="false"
+		CapableOfFollowingWaypoints="false"
+		ShowsAmmoPips="false"
+		AllowAttackGarrisonedBldgs="false"
+		PlayFXWhenStealthed="false"
+		IsAimingWeapon="false"
+		NoVictimNeeded="false"
+		PassengerProportionalAttack="false"
+		FinishAttackOnceStarted="false"
+		CannotTargetCastleVictims="false"
+		RequireFollowThru="false"
+		ShareTimers="false"
+		ShouldPlayUnderAttackEvaEvent="true"
+		InstantLoadClipOnActivate="false"
+		LockWhenUsing="false"
+		BombardType="false"
+		UseInnateAttributes="false"
+		StopFiringOnCanBeInvisible="false"
+		ContactWeapon="false"
+		UseCenterForRangeCheck="false"
+		RevealShroudOnFire="false"
+		ShouldPlayTargetDeadEvaEvent="true">
+		
+		<PreAttackDelay
+			MinSeconds="0.5s"
+			MaxSeconds="0.5s" />
+		<FiringDuration
+			MinSeconds="0.15s"
+			MaxSeconds="0.15s" />
+		<ClipReloadTime
+			MinSeconds="0.15s"
+			MaxSeconds="0.15s" />
+			
+		<Nuggets>
+			<ProjectileNugget
+				PartitionFilterTestType="EXTENTS_3D"
+				Radius="0"
+				WarheadTemplate="JapanAVV2MachineGunWarhead"
+				ProjectileTemplate="JapanAVV2MachineProjectile"
+				WeaponLaunchBoneSlotOverride="NO_WEAPON" />
+			<AttributeModifierNugget
+				PartitionFilterTestType="EXTENTS_3D"
+				Radius="0"
+				AttributeModifierName="AttributeModifier_JPAVV2_FireOn"
+				AttributeModifierOwnerName="AttributeModifier_JPAVV2_FireOn"
+				DamageFXType="GDI_CANNON"
+				DamageArc="360d" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<WeaponTemplate
+		id="Leech_JapanAVV2MachineGun"
+		AttackRange="350"
+		MinimumAttackRange="0"
+		RangeBonusMinHeight="0"
+		RangeBonus="0"
+		RangeBonusPerFoot="0"
+		RequestAssistRange="0"
+		AcceptableAimDelta="0d"
+		AimDirection="0d"
+		ScatterRadius="25"
+		ScatterLength="0"
+		WeaponSpeed="1000"
+		MinWeaponSpeed="99999"
+		MaxWeaponSpeed="99999"
+		IdleAfterFiringDelaySeconds="-1s"
+		HoldAfterFiringDelaySeconds="0s"
+		WeaponRecoil="2d"
+		MinTargetPitch="-180d"
+		MaxTargetPitch="180d"
+		FiringLoopSound="JAVV2_MachineGunWhineLoop"
+		FireFX="FX_JAVV2_MachineGunFire"
+		FireVeteranFX="FX_JAVV2_MachineGunFire"
+		ClipSize="100"
+		ContinuousFireOne="99999"
+		ContinuousFireTwo="99999"
+		ContinuousFireCoastSeconds="0s"
+		AutoReloadWhenIdleSeconds="0s"
+		ShotsPerBarrel="0"
+		ContinueAttackRange="0"
+		SuspendFXDelaySeconds="0s"
+		HitPercentage="100%"
+		HitPassengerPercentage="100%"
+		HealthProportionalResolution="0"
+		MaxAttackPassengers="0"
+		RestrictedHeightRange="0"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		PreAttackType="PER_SHOT"
+		ReAcquireDetailType="PRE_FIRE"
+		AutoReloadsClip="AUTO"
+		RadiusDamageAffects="ENEMIES"
+		FXTrigger="NONE"
+		ProjectileCollidesWith="STRUCTURES"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER ANTI_STRUCTURE"
+		VirtualDamage="NONE"
+		ScatterIndependently="false"
+		ScaleWeaponSpeed="false"
+		IgnoresContactPoints="false"
+		ScaleAttackRangeByAmmoRemaining="false"
+		CanBeDodged="false"
+		HoldDuringReload="false"
+		CanFireWhileMoving="true"
+		FiringLoopSoundContinuesDuringReload="false"
+		DamageDealtAtSelfPosition="false"
+		CheckStatusFlagsInRangeChecks="true"
+		ProjectileSelf="false"
+		MeleeWeapon="false"
+		ChaseWeapon="false"
+		LeechRangeWeapon="false"
+		HitStoredTarget="false"
+		CapableOfFollowingWaypoints="false"
+		ShowsAmmoPips="false"
+		AllowAttackGarrisonedBldgs="false"
+		PlayFXWhenStealthed="false"
+		IsAimingWeapon="false"
+		NoVictimNeeded="false"
+		PassengerProportionalAttack="false"
+		FinishAttackOnceStarted="false"
+		CannotTargetCastleVictims="false"
+		RequireFollowThru="false"
+		ShareTimers="false"
+		ShouldPlayUnderAttackEvaEvent="true"
+		InstantLoadClipOnActivate="false"
+		LockWhenUsing="false"
+		BombardType="false"
+		UseInnateAttributes="false"
+		StopFiringOnCanBeInvisible="false"
+		ContactWeapon="false"
+		UseCenterForRangeCheck="false"
+		RevealShroudOnFire="false"
+		ShouldPlayTargetDeadEvaEvent="true">
+		
+		<PreAttackDelay
+			MinSeconds="0s"
+			MaxSeconds="0s" />
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="2s"
+			MaxSeconds="2s" />
+			
+		<Nuggets>
+			<ProjectileNugget
+				PartitionFilterTestType="EXTENTS_3D"
+				Radius="0"
+				WarheadTemplate="JapanAVV2MachineGunWarhead"
+				ProjectileTemplate="JapanAVV2MachineProjectile"
+				WeaponLaunchBoneSlotOverride="NO_WEAPON" />
+			<AttributeModifierNugget
+				PartitionFilterTestType="EXTENTS_3D"
+				Radius="0"
+				AttributeModifierName="AttributeModifier_JPAVV2_FireOn"
+				AttributeModifierOwnerName="AttributeModifier_JPAVV2_FireOn"
+				DamageFXType="GDI_CANNON"
+				DamageArc="360d" />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<WeaponTemplate
+		id="JapanAVV2MachineGunWarhead"
+		Flags="NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER ANTI_STRUCTURE"
+		ProjectileCollidesWith="ENEMIES STRUCTURES WALLS"
+		RadiusDamageAffects="ENEMIES">
+		
+		<Nuggets>
+			<DamageNugget
+				PartitionFilterTestType="EXTENTS_3D"
+				Radius="17"
+				Damage="10"
+				DamageTaperOff="-1"
+				MinRadius="0"
+				DamageArc="360d"
+				DamageMaxHeight="-1"
+				DamageMaxHeightAboveTerrain="-1"
+				FlankingBonus="0"
+				FlankedScalar="1"
+				DelayTimeSeconds="0s"
+				DamageType="CANNON"
+				DeathType="EXPLODED"
+				DamageFXType="JAPAN_BEAM"
+				DamageSubType="NORMAL"
+				DrainLifeMultiplier="1"
+				DamageSpeed="0"
+				InvalidTargetStatus="INSIDE_GARRISON UNATTACKABLE UNDER_IRON_CURTAIN"
+				DamageArcInverted="false"
+				AcceptDamageAdd="true"
+				OnlyKillOwnerWhenTriggered="false"
+				DrainLife="false"
+				NotifyOwnerOnVictimDeath="false"
+				NotifyObserversOnPreDamageEffectPosition="false"
+				ForceFXPositionToVictim="false"
+				RadiusAffectsBridges="false">
+				<DamageScalarDetails
+					Scalar="80%">
+					<Filter
+						Rule="ANY"
+						Relationship="ALLIES ENEMIES NEUTRAL"
+						Include="STRUCTURE" />
+				</DamageScalarDetails>
+				
+				<DamageScalarDetails
+					Scalar="100%">
+					<Filter
+						Rule="ANY"
+						Relationship="ALLIES ENEMIES NEUTRAL"
+						Include="VEHICLE"
+						StatusBitFlagsExclude="AIRBORNE_TARGET">
+						<ExcludeThing>Titan</ExcludeThing>
+						<ExcludeThing>AlliedAntiVehicleVehicleTech3</ExcludeThing>
+						<ExcludeThing>AlliedAntiNavyShipTech1</ExcludeThing>
+						<ExcludeThing>Centurion</ExcludeThing>
+						<ExcludeThing>JapanSentinelVehicle</ExcludeThing>
+						<ExcludeThing>JapanNijiaMacha</ExcludeThing>
+						<ExcludeThing>SovietAntiVehicleVehicleTech2</ExcludeThing>
+						<ExcludeThing>SovietHeavyWalkerVehicle</ExcludeThing>
+						<ExcludeThing>SovietGrinderVehicle</ExcludeThing>
+						<ExcludeThing>AlliedFutureTank</ExcludeThing>
+						<ExcludeThing>JapanAntiVehicleInfantryTech3</ExcludeThing>
+						<ExcludeThing>SovietAntiVehicleVehicleTech3</ExcludeThing>
+						<ExcludeThing>SovietAntiVehicleVehicleTech3SP</ExcludeThing>
+						<ExcludeThing>SovietAntiVehicleVehicleTech3SPFlak</ExcludeThing>
+					</Filter>
+				</DamageScalarDetails>
+				
+				<DamageScalarDetails
+					Scalar="125%">
+					<Filter
+						Rule="NONE"
+						Relationship="ALLIES ENEMIES NEUTRAL">
+						<IncludeThing>Titan</IncludeThing>
+						<IncludeThing>AlliedAntiVehicleVehicleTech3</IncludeThing>
+						<IncludeThing>AlliedAntiNavyShipTech1</IncludeThing>
+						<IncludeThing>Centurion</IncludeThing>
+						<IncludeThing>JapanSentinelVehicle</IncludeThing>
+						<IncludeThing>JapanNijiaMacha</IncludeThing>
+						<IncludeThing>SovietAntiVehicleVehicleTech2</IncludeThing>
+						<IncludeThing>SovietHeavyWalkerVehicle</IncludeThing>
+						<IncludeThing>SovietGrinderVehicle</IncludeThing>
+					</Filter>
+				</DamageScalarDetails>
+				
+				<DamageScalarDetails
+					Scalar="150%">
+					<Filter
+						Rule="NONE"
+						Relationship="ALLIES ENEMIES NEUTRAL">
+						<IncludeThing>AlliedFutureTank</IncludeThing>
+						<IncludeThing>JapanAntiVehicleInfantryTech3</IncludeThing>
+						<IncludeThing>SovietAntiVehicleVehicleTech3</IncludeThing>
+						<IncludeThing>SovietAntiVehicleVehicleTech3SP</IncludeThing>
+						<IncludeThing>SovietAntiVehicleVehicleTech3SPFlak</IncludeThing>
+					</Filter>
+				</DamageScalarDetails>
+				
+				<DamageScalarDetails
+					Scalar="500%">
+					<Filter
+						Rule="NONE"
+						Relationship="ALLIES ENEMIES NEUTRAL">
+						<IncludeThing>AlliedLegionnaireInfantry</IncludeThing>
+						<IncludeThing>AlliedLegionnaireInfantryupg</IncludeThing>
+						<IncludeThing>SovietHeavyAntiVehicleInfantry</IncludeThing>
+						<IncludeThing>SovietDesolatorInfantry</IncludeThing>
+						<IncludeThing>SovietScoutVehicle</IncludeThing>
+					</Filter>
+				</DamageScalarDetails>
+				
+				<DamageScalarDetails
+					Scalar="1000%">
+					<Filter
+						Rule="ANY"
+						Relationship="ALLIES ENEMIES NEUTRAL"
+						Include="INFANTRY">
+						<ExcludeThing>AlliedLegionnaireInfantry</ExcludeThing>
+						<ExcludeThing>AlliedLegionnaireInfantryupg</ExcludeThing>
+						<ExcludeThing>SovietHeavyAntiVehicleInfantry</ExcludeThing>
+						<ExcludeThing>SovietDesolatorInfantry</ExcludeThing>
+						<ExcludeThing>SovietScoutVehicle</ExcludeThing>
+					</Filter>
+				</DamageScalarDetails>
+			</DamageNugget>
+			
+			<SuppressionNugget
+				PartitionFilterTestType="EXTENTS_3D"
+				Radius="30"
+				Suppression="10"
+				DurationSeconds="3s"
+				SuppressionTaperOff="-1"
+				SuppressionArc="360d"
+				SuppressionArcInverted="false" />
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

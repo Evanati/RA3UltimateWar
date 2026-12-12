@@ -204,7 +204,7 @@
 		<ObjectResourceInfo>
 			<BuildCost
 				Account="=$ACCOUNT_ORE" 
-				Amount="280" />
+				Amount="285" />
 		</ObjectResourceInfo>
 		
 		<ArmorSet
@@ -2058,16 +2058,23 @@
 			<WeaponSetUpdate
 				id="ModuleTag_WeaponSetUpdate">
 				<WeaponSlotHardpoint
-					ID="1">
+					ID="1"
+					AllowInterleavedFiring="false">
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
-						Template="AlliedSniperInfantryStand"
-						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE"/>
+						Template="AlliedSniperInfantryWeaponStanding"
+						ForbiddenObjectStatus="GENERIC_TOGGLE_STATE INSIDE_GARRISON" />
 						
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
-						Template="AlliedSniperInfantryCreep"
-						ObjectStatus="GENERIC_TOGGLE_STATE" />
+						Template="AlliedSniperInfantryWeaponProne"
+						ObjectStatus="GENERIC_TOGGLE_STATE" 
+						ForbiddenObjectStatus="INSIDE_GARRISON" />
+						
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="AlliedSniperInfantryWeaponProne"
+						ObjectStatus="INSIDE_GARRISON" />
 				</WeaponSlotHardpoint>			
 			</WeaponSetUpdate>
 			
@@ -2235,6 +2242,8 @@
 			<SpecialPower
 				id="ModuleTag_ToggleAUSniperGetDown_SpecialPower"
 				SpecialPowerTemplate="SpecialPower_ToggleAUSniperGetDown"
+				StartsPaused="true"
+				IdleWhenStartingPower="true"
 				UpdateModuleStartsAttack="true" />
 			
 			<ToggleStatusSpecialAbilityUpdate
@@ -2283,18 +2292,20 @@
 			
 			<InvisibilityBroadcastUpdate
 				id="ModuleTag_InvisibilityBroadcastUpdate"
-				BroadcastRange="10.0"
-				UpdatePeriod="1.0s"
+				UpdatePeriod="0.5s"
+				BroadcastRange="15.0"
 				AffectsSelf="true" 
 				InvisibilityTemplate="AlliedSniperInfantryProneCamouflage">
 				<BroadcastObjectFilter
 					Rule="NONE"
 					Relationship="SAME_PLAYER"
-					StatusBitFlags="GENERIC_TOGGLE_STATE">
+					StatusBitFlags="GENERIC_TOGGLE_STATE"
+					StatusBitFlagsExclude="IS_FIRING_WEAPON INSIDE_GARRISON LIFTED_INTO_AIR UNDER_FROZEN">
 					<IncludeThing>AlliedSniperInfantry</IncludeThing>
 				</BroadcastObjectFilter>
 				<ObjectStatusValidation
-					RequiredStatus="GENERIC_TOGGLE_STATE" />
+					RequiredStatus="GENERIC_TOGGLE_STATE"
+					ForbiddenStatus="IS_FIRING_WEAPON INSIDE_GARRISON LIFTED_INTO_AIR UNDER_FROZEN" />
 			</InvisibilityBroadcastUpdate>
 			
 			<RunOffMapBehavior

@@ -2,11 +2,12 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<Includes>
-		<Include type="all" source="ART:Neutral/Structures/DefensiveStructureTechStructure/DefensiveStructureTechStructure_Includes.xml" />	
-		<Include type="all" source="ART:ABBarracks_particles.w3x" />
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/DefensiveTechStructureRockets.WeaponTemplate.xml" />
 		<Include type="instance" source="DATA:Civilian/Yucatan_YU/Props/YU_HotelDebris.xml" />
 		<Include type="instance" source="DATA:Neutral/Props/NeutralDefensiveStructure_Collapse.xml" />
+		<Include type="all" source="ART:Neutral/Structures/DefensiveStructureTechStructure/DefensiveStructureTechStructure_Art_Includes.xml" />	
+		<Include type="all" source="ART:ABBarracks_particles.w3x" />
+		
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseTechStructure.xml" />
 	</Includes>
@@ -277,45 +278,6 @@
 					</TurretSettings>
 				</WeaponSlotTurret>
 			</WeaponSetUpdate>
-			
-			<LevelUpUpgrade
-				id="ModuleTag_LevelUpUpgrade_Veteran"
-				RequiresAllTriggers="false"
-				RequiresAllConflictingTriggers="false"
-				Permanent="false"
-				WaypointMode="false"
-				WaypointModeTerminal="true"
-				LevelsToGain="1"
-				LevelCap="4"
-				DoFlash="true">
-				<TriggeredBy>Upgrade_CreationVeterancy_VETERAN</TriggeredBy>
-			</LevelUpUpgrade>
-			
-			<LevelUpUpgrade
-				id="ModuleTag_LevelUpUpgrade_Elite"
-				RequiresAllTriggers="false"
-				RequiresAllConflictingTriggers="false"
-				Permanent="false"
-				WaypointMode="false"
-				WaypointModeTerminal="true"
-				LevelsToGain="1"
-				LevelCap="4"
-				DoFlash="true">
-				<TriggeredBy>Upgrade_CreationVeterancy_ELITE</TriggeredBy>
-			</LevelUpUpgrade>
-			
-			<LevelUpUpgrade
-				id="ModuleTag_LevelUpUpgrade_Heroic"
-				RequiresAllTriggers="false"
-				RequiresAllConflictingTriggers="false"
-				Permanent="false"
-				WaypointMode="false"
-				WaypointModeTerminal="true"
-				LevelsToGain="1"
-				LevelCap="4"
-				DoFlash="true">
-				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
-			</LevelUpUpgrade>
 			
 			<xi:include
 				href="DATA:Includes/GenericEngineerContain.xml" />

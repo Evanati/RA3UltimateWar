@@ -1,0 +1,1076 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
+	<Includes>
+		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" />
+		<Include type="all"	source="ART:Allied/Structures/AlliedBaseDefenseAdvanced/AlliedBaseDefenseAdvanced_Art_Includes.xml" /> 
+		<Include type="all"	source="ART:ABBaseDefenseAdvanced_SKN.w3x" />
+		<Include type="all"	source="ART:ABBaseDefenseAdvanced_PATK.w3x" />
+		<Include type="all"	source="ART:ABBaseDefenseAdvanced_ATK.w3x" />
+		<Include type="all"	source="ART:ABBaseDefenseAdvanced_BLD_SKN.w3x" />			
+		<Include type="all"	source="ART:ABBaseDefenseAdvanced_BLD_BLD.w3x" />
+		<Include type="all"	source="ART:ABBaseDefenseAdvanced_BLD_BLDW.w3x" />						
+		<Include type="all" source="ART:FXAlliedPrismBeam.xml" />
+		
+		<!-- Base Object -->
+		<Include type="instance" source="DATA:BaseObjects/BaseStructure.xml" />
+	</Includes>
+	
+	<GameObject
+		id="AlliedBaseDefenseAdvanced"
+		inheritFrom="BaseStructure"
+		SelectPortrait="Portrait_AlliedBaseDefenseAdvanced"
+		ButtonImage="Button_AlliedBaseDefenseAdvanced_on"
+		Side="Allies"
+		EditorSorting="STRUCTURE"
+		BuildTime="30"
+		EnergyProduction="-75"
+		CommandSet="AlliedBaseDefenseAdvancedCommandSet"
+		KindOf="+CAN_ATTACK +FS_BASE_DEFENSE +POWERED +CAN_SEE_THROUGH_STRUCTURE +LINE_OF_SIGHT_IGNORES_BUILDINGS -NOT_AUTOACQUIRABLE"
+		RadarPriority="STRUCTURE"
+		CamouflageDetectorLevel="2"
+		PlacementViewAngle="315d"
+		CampnessValue="=$CAMPNESS_DEFENSIVE_STRUCTURE"
+		ProductionQueueType="OTHER_STRUCTURE"
+		BuildPlacementTypeFlag="OTHER_STRUCTURE"
+		EditorName="AlliedBaseDefenseAdvanced"
+		WeaponCategory="CANNON"
+		TypeDescription="Type:AlliedBaseDefenseAdvanced"
+		Description="Desc:AlliedBaseDefenseAdvanced">
+		
+		<DisplayName
+			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:AlliedBaseDefenseAdvanced</DisplayName>
+			
+		<GameDependency>
+			<RequiredObject>AlliedTechStructure</RequiredObject>
+		</GameDependency>
+		
+		<ObjectResourceInfo>
+			<BuildCost 
+				Account="=$ACCOUNT_ORE" 
+				Amount="1200"/>
+		</ObjectResourceInfo>
+		
+		<ArmorSet
+			Armor="AlliedAdvancedBaseDefenseArmor"
+			DamageFX="FactionStructureDamageFX" />
+			
+		<SkirmishAIInformation
+			BaseBuildingLocation="DEFENSE" >
+			<ConstructionBaseSelectionCriteria
+				ExcludedBaseTypes="NO_BUILD_RADIUS"
+				PreferredBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+				SortOrder="PREFER_MOST_RECENTLY_ATTACKED" />
+		</SkirmishAIInformation>
+
+		<Draws>
+			<!-- DRAW BODY -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Body"
+				ExtraPublicBone="FX_WeaponA FX_bone01 FX_bone02 BONE_CONTACT_POINT_01 BONE_CONTACT_POINT_02 BONE_CONTACT_POINT_03 BONE_CONTACT_POINT_04 BONE_CONTACT_POINT_05 BONE_CONTACT_POINT_06 BONE_CONTACT_POINT_07 BONE_CONTACT_POINT_08"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="ABBaseDefenseAdvanced_SKN" />	
+					<WeaponFireFXBone
+						WeaponSlotID="1"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_WeaponA" />
+					<WeaponLaunchBone
+						WeaponSlotID="1"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_WeaponA" />
+                    <WeaponFireFXBone
+						WeaponSlotID="1"
+						WeaponSlotType="SECONDARY_WEAPON"
+						BoneName="FX_WeaponA" />
+                    <WeaponLaunchBone
+						WeaponSlotID="1"
+						WeaponSlotType="SECONDARY_WEAPON"
+						BoneName="FX_WeaponA" />
+				</ModelConditionState>
+
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Model
+						Name="ABBaseDefenseAdvanced_BLD_SKN" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD">
+					<Model
+						Name="ABBaseDefenseAdvanced_BLD_SKN" />
+				</ModelConditionState>				
+				
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					Flags="START_FRAME_FIRST">
+					<Animation
+						AnimationName="ABBaseDefenseAdvanced_PATK"
+						AnimationMode="ONCE_BACKWARDS"/>          
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER">
+					<Animation
+						AnimationName="ABBaseDefenseAdvanced_BLD_BLDW"
+						AnimationMode="ONCE"
+						AnimationAbsoluteTime="2s" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Animation
+						AnimationName="ABBaseDefenseAdvanced_BLD_BLD"
+						AnimationMode="ONCE"
+						AnimationAbsoluteTime="2s" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD"
+					Flags="START_FRAME_LAST">
+					<Animation
+						AnimationName="ABBaseDefenseAdvanced_BLD_BLD"
+						AnimationMode="ONCE_BACKWARDS"
+						AnimationAbsoluteTime="2s"/>
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PREATTACK_A">
+					<Animation
+						AnimationName="ABBaseDefenseAdvanced_PATK"
+						AnimationMode="ONCE"/>
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="AlliedPrismPreAttackLight" />
+				</AnimationState>
+				
+        		<AnimationState
+            		ParseCondStateType="PARSE_NORMAL"
+            		ConditionsYes="PREATTACK_B">
+                	<Animation
+						AnimationName="ABBaseDefenseAdvanced_PATK"
+						AnimationMode="ONCE"/>
+                	<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="AlliedPrismPreAttackLight" />
+         		</AnimationState>
+
+                <AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USING_WEAPON_A">
+					<Animation
+						AnimationName="ABBaseDefenseAdvanced_ATK"
+						AnimationMode="ONCE"/>
+				</AnimationState>
+                
+                <AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="USING_WEAPON_B">
+                    <Animation
+						AnimationName="ABBaseDefenseAdvanced_ATK"
+						AnimationMode="ONCE"/>
+               	</AnimationState>
+			</ScriptedModelDraw>
+
+			<!-- DRAW TORPEDO SYSTEM -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Torpedo_System"
+				InitialRecoilSpeed="10"
+				MaxRecoilDistance="5"
+				RecoilDamping="1"
+				RecoilSettleSpeed="0.3"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						Name="ABTORPEDO_SKN"
+						ExtraMesh="false" />
+					<WeaponFireFXBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_TORPEDOWEAPON_" />
+					<WeaponRecoilBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="BONE_TORPEDOREC_" />
+					<WeaponLaunchBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_TORPEDOWEAPON_" />
+					<Turret
+						TurretID="2"
+						TurretNameKey="BONE_TORPEDO_TURRET"
+						TurretArtAngle="0d"
+						TurretPitch="BONE_TORPEDO_TURRETPITCH"
+						TurretArtPitch="0d" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="BUILD_PLACEMENT_CURSOR"
+					RetainSubObjects="false">
+					<Model
+						Name="ABTORPEDO_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER"
+					RetainSubObjects="false">
+					<Model
+						Name="ABTORPEDO_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD OVER_WATER"
+					RetainSubObjects="false">
+					<Model
+						Name="ABTORPEDO_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Script> 
+						CurDrawableShowSubObjectPermanently("Bib")
+						CurDrawableHideSubObjectPermanently("Platform")
+						CurDrawableHideSubObjectPermanently("Platform_FX")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDO_01")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDO_03")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDO_02")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_PLANTFORMUNDER3")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_PLANTFORMUNDER2")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_PLANTFORM_AIX")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_PLANTFORMUNDER")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_PLANTFORMCENTER")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_PLANTFORM")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_ABTORPEDOTURRET")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX02")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX01")
+					</Script>
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="ABTORPEDO_BLD"
+						AnimationMode="ONCE_BACKWARDS"
+						Distance="0"
+						AnimationBlendTime="5"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("Bib")
+						CurDrawableShowSubObjectPermanently("Platform")
+						CurDrawableShowSubObjectPermanently("Platform_FX")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_01")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_03")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_02")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMUNDER3")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMUNDER2")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORM_AIX")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMUNDER")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMCENTER")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORM")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_ABTORPEDOTURRET")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX02")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX01")
+					</Script>
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="WaterBuildup_Froth_Tiny"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="WaterBuildup_Mist_Tiny"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="NONE"
+						FXParticleSystemTemplate="Con_LightsW"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="NONE"
+						FXParticleSystemTemplate="Con_FlashW"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<ParticleSysBone
+						BoneName="NONE"
+						FXParticleSystemTemplate="Con_LightsW"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="NONE"
+						FXParticleSystemTemplate="Con_FlashW"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="NONE"
+						FXParticleSystemTemplate="Con_Tiny"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD OVER_WATER"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="ABTORPEDO_BLD"
+						AnimationMode="ONCE"
+						Distance="0"
+						AnimationBlendTime="5"
+						AnimationSpeedFactorMin="1"
+						AnimationSpeedFactorMax="1"
+						AnimationAbsoluteTime="2s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+					<Script> 
+						CurDrawableHideSubObjectPermanently("Bib")
+						CurDrawableShowSubObjectPermanently("Platform")
+						CurDrawableShowSubObjectPermanently("Platform_FX")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_01")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_03")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_02")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMUNDER3")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMUNDER2")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORM_AIX")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMUNDER")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMCENTER")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORM")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_ABTORPEDOTURRET")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX02")
+						CurDrawableHideSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX01")
+					</Script>
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="OVER_WATER"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Script>
+						CurDrawableHideSubObjectPermanently("Bib")
+						CurDrawableShowSubObjectPermanently("Platform")
+						CurDrawableShowSubObjectPermanently("Platform_FX")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_01")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_03")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDO_02")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMUNDER3")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMUNDER2")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORM_AIX")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMUNDER")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORMCENTER")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_PLANTFORM")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_ABTORPEDOTURRET")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX02")
+						CurDrawableShowSubObjectPermanently("NEWSKIN_TORPEDOLIGHTFX01")
+					</Script>
+				</AnimationState>
+			</ScriptedModelDraw>
+
+			<!-- DRAW LASERS -->
+			<LaserDraw
+				id="ModuleTag_Draw_Laser"
+				Texture1_UTile="1"
+				Texture1_VTile="1"
+				Texture1_UScrollRate="0.2"
+				Texture1_VScrollRate=".3"
+				Texture1_NumFrames="1"
+				Texture1_FrameRate="0"
+				Texture2_UTile="1"
+				Texture2_VTile="1"
+				Texture2_UScrollRate="-.2"
+				Texture2_VScrollRate="-.3"
+				Texture2_NumFrames="1"
+				Texture2_FrameRate="0"
+				LaserWidth="25"
+				WeaponSlotID="1"
+				LaserStateID="1">
+				<FXShader
+					ShaderName="Laser.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>FXAlliedPrismBeam</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>FXAlliedPrismBeam</Value>
+						</Texture>
+						<Float 
+							Name="ColorEmissive">
+							<Value>4.000000</Value>
+							<Value>4.000000</Value>
+							<Value>4.000000</Value>
+						</Float>            
+					</Constants>
+				</FXShader>
+			</LaserDraw>
+
+			<LaserDraw
+				id="ModuleTag_Draw_LaserLink"
+				Texture1_UTile="1"
+				Texture1_VTile="1"
+				Texture1_UScrollRate="0.2"
+				Texture1_VScrollRate=".3"
+				Texture1_NumFrames="1"
+				Texture1_FrameRate="0"
+				Texture2_UTile="1"
+				Texture2_VTile="1"
+				Texture2_UScrollRate="-.2"
+				Texture2_VScrollRate="-.3"
+				Texture2_NumFrames="1"
+				Texture2_FrameRate="0"
+				LaserWidth="25"
+				WeaponSlotID="1"
+				LaserStateID="2">
+				<FXShader
+					ShaderName="Laser.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>FXAlliedPrismBeam</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>FXAlliedPrismBeam</Value>
+						</Texture>
+						<Float 
+							Name="ColorEmissive">
+							<Value>4.000000</Value>
+							<Value>4.000000</Value>
+							<Value>4.000000</Value>
+						</Float>
+					</Constants>
+				</FXShader>
+			</LaserDraw>
+						
+			<!-- DRAW STATUS EFFECTS -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Status_Effects"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="IRONCURTAIN"
+					RetainSubObjects="false">
+					<Model
+						Name="ABBDAFX"
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="FROZEN"
+					RetainSubObjects="false">
+					<Model
+						Name="ABBDAFX"
+						ExtraMesh="false" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="BuildingFrozenMistC60x10x30"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="false"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="PARALYZED"
+					RetainSubObjects="false">
+					<Model
+						Name="ABBDAFX"
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="REALLYDAMAGED"
+					RetainSubObjects="false">
+					<Model
+						Name="ABBDAFX"
+						ExtraMesh="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Smoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Fire"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DAMAGED"
+					RetainSubObjects="false">
+					<Model
+						Name="ABBDAFX"
+						ExtraMesh="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="VehicleDamaged_Small_Smoke"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+					<ParticleSysBone
+						BoneName="FX_BONE01"
+						FXParticleSystemTemplate="Damaged_Sparks_Large"
+						FXTrigger="NONE"
+						FXAction="NONE"
+						PersistID="0"
+						FollowBone="true"
+						OnlyIfOnWater="false"
+						OnlyIfOnLand="false" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+
+			<!-- DRAW STEALTH DETECTION EFFECTS -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Stealth_Detection"
+				ExtraPublicBone="BONE_ABDA_STEALTH_SCAN BONE_ABDA_STEALTH_BEACON"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						Name="ABDA_STEALTH_EFFECTS_CTR"
+						ExtraMesh="false" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+			
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Stealth_Scan"
+				AttachToBoneInAnotherModule="BONE_ABDA_STEALTH_SCAN"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="false">
+					<Model
+						Name="ALLIEDOUTPOSTSPOT_SKN"
+						ExtraMesh="false" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					RetainSubObjects="false">
+					<Model
+						Name=""
+						ExtraMesh="false" />
+				</ModelConditionState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Script>
+						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
+					</Script>
+				</AnimationState>
+				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Script>
+						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SELECTED UNDERPOWERED"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Script>
+						CurDrawableHideSubObjectPermanently("FXSPOTLIGHTNEW")
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SELECTED"
+					Flags="NONE"
+					FrameForPristineBonePositions="0"
+					ShareAnimation="false"
+					AllowRepeatInRandomPick="false"
+					SimilarRestart="false">
+					<Animation
+						AnimationName="ALLIEDOUTPOSTSPOT_SCAN"
+						AnimationMode="LOOP"
+						Distance="0"
+						AnimationBlendTime="5"
+						AnimationSpeedFactorMin="0.5"
+						AnimationSpeedFactorMax="0.5"
+						AnimationAbsoluteTime="0s"
+						WeaponTimingOrdering="PRIMARY_WEAPON"
+						WeaponTimingSlotID="1"
+						AnimationPriority="1"
+						AnimationMustCompleteBlend="false"
+						UseWeaponTiming="false" />
+					<Script>
+						CurDrawableShowSubObjectPermanently("FXSPOTLIGHTNEW")
+					</Script>
+				</AnimationState>
+			</ScriptedModelDraw>
+		</Draws>
+		
+		<Behaviors>
+			<WeaponSetUpdate
+				id="ModuleTag_WeaponSetUpdate">
+				<WeaponSlotHardpoint
+					ID="1">
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="AlliedBaseDefenseAdvancedPrismCannon" />
+						
+					<Weapon
+						Ordering="SECONDARY_WEAPON"
+						Template="AlliedBaseDefenseAdvancedPrismLink" />
+				</WeaponSlotHardpoint>
+				
+				<WeaponSlotTurret
+					ID="2">
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="AlliedBaseDefenseTorpedoLauncher"
+						ObjectStatus="OVER_WATER"/>
+					
+					<TurretSettings
+						InvalidIdleScanObjectStatus="UNPACKING SOLD"
+						TurretTurnRate="360"
+						MinimumPitch="-30d"
+						AllowsPitch="true" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="90.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+			</WeaponSetUpdate>
+			
+			<LaserState
+				id="ModuleTag_LaserState"
+				LaserId="1">
+				<LaserEndParticleSystem>AlliedPrismHitLight</LaserEndParticleSystem>
+				<LaserEndParticleSystem>AlliedPrismHitFlash</LaserEndParticleSystem>
+				<LaserEndParticleSystem>AlliedPrismHitCore</LaserEndParticleSystem>
+				<LaserEndParticleSystem>AlliedPrismHitSpark</LaserEndParticleSystem>
+			</LaserState>
+			
+			<LaserState
+				id="ModuleTag_LaserLinkState"
+				LaserId="2">
+			</LaserState>
+			
+			<NotifyWhenAttackingBehavior
+				id="ModuleTag_NotifyFriends"
+				NotifyRadius="=$SPECTRUM_TOWER_LINK_RANGE"
+				SleepTime="0.10s"
+				MaxFriendsToNotify="2"
+				AssistResponseModuleId="ModuleTag_AttackAssistResponse">
+				<AcceptableFriends
+					Rule="NONE"
+					Relationship="ALLIES">
+					<IncludeThing>AlliedBaseDefenseAdvanced</IncludeThing>
+				</AcceptableFriends>
+			</NotifyWhenAttackingBehavior>
+			
+			<AttackAssistResponseBehavior
+				id="ModuleTag_AttackAssistResponse"
+				WeaponSlotID="1"
+				WeaponSlotType="SECONDARY_WEAPON"/>	
+			
+			<StealthDetectorUpdate
+				id="ModuleTag_StealthDetectorUpdate"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				DetectionRate="0.4s"
+				DetectionRange="400"
+				IRBeaconParticleSys="OutPostBeacon_yellow"
+				IRParticleSys="OutPostBeaconCircle"
+				IRBrightParticleSys="OutPostBeacon_Red"
+				IRGridParticleSys="OutPostBeacon_Blue"
+				IRParticleSysBone="BONE_ABDA_STEALTH_BEACON"
+				RequiredUpgrade="Uprade_BuildingStealthDetect"
+				InitiallyDisabled="false"
+				CanDetectWhileGarrisoned="false"
+				CanDetectWhileContained="false" />
+				
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Veteran"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_VETERAN</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Elite"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_ELITE</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Heroic"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<FireWeaponWhenDead 
+				id="ModuleTag_CatalystDeathWeapon" xai:joinAction="Remove" xmlns:xai="uri:ea.com:eala:asset:instance" />
+			
+			<Physics
+				id="ModuleTag_Physics" />
+			
+			<StancesBehavior
+				id="ModuleTag_Stance"
+				StanceTemplate="OffensiveStructures" />		
+
+			<StructureUnpackUpdate
+				id="StructureUnpackUpdate"
+				UnpackTime="1.5s" />
+			
+			<BuildingDestructionBehavior
+				id="ModuleTag_BuildingDestruction"
+				MaxDebrisCloudsPerSecond="2">
+				<DieMuxData 
+					DeathTypes="ALL" />
+				<Item
+					BonePrefix="BONE_CONTACT_POINT_"
+					FX="SovietRefineryHit"
+					CreationObject="AlliedNewDebris"
+					FlingVelocity="50" />
+			</BuildingDestructionBehavior>
+			
+			<FXListBehavior
+				id="ModuleTag_AllDeathFx">
+				<DieMuxData 
+					ExemptStatus="UNDER_FROZEN" 
+					DeathTypes="ALL" 
+					DeathTypesForbidden="SUICIDED" />
+				<Event 
+					Index="onDeath" 
+					FX="FX_Civ_Explosion_TinyHighDie" 
+					OrientToObject="true" />
+			</FXListBehavior>
+
+			<FXListBehavior
+				id="ModuleTag_SoldDeathFX">
+				<DieMuxData 
+					ExemptStatus="UNDER_FROZEN" 
+					DeathTypes="SUICIDED" />
+				<Event 
+					Index="onDeath" 
+					FX="FX_Civ_Explosion_TinySold" 
+					OrientToObject="true" />
+			</FXListBehavior>
+
+			<FXListBehavior
+				id="ModuleTag_AllFrozenDeathFX">
+				<DieMuxData 
+					RequiredStatus="UNDER_FROZEN" 
+					DeathTypes="ALL" />
+				<Event 
+					Index="onDeath" 
+					FX="FX_BuildingFrozenSHigh" 
+					OrientToObject="true" />
+			</FXListBehavior>
+			
+			<FXListBehavior
+				id="ModuleTag_DieSound" xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">
+				<DieMuxData 
+					DeathTypes="ALL" 
+					DeathTypesForbidden="SUICIDED" />
+				<Event 
+					Index="onDeath" 
+					FX="FX_SmallBuildingDieExplosion" 
+					OrientToObject="true" />
+			</FXListBehavior>
+
+			<CreateObjectDie
+				id="ModuleTag_AllCreateDie"
+				CreationList="ABBaseDefenseAdvanced_Die_OCL">
+				<DieMuxData 
+					ExemptStatus="OVER_WATER UNDER_FROZEN" 
+					DeathTypes="ALL" 
+					DeathTypesForbidden="SUICIDED" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_AllFrozenCreateDie"
+				CreationList="ABBaseDefenseAdvanced_Die_OCL">
+				<DieMuxData 
+					ExemptStatus="OVER_WATER" 
+					RequiredStatus="UNDER_FROZEN" 
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_AllWaterCreateDie"
+				CreationList="ABBaseDefenseAdvancedPlatform_Die_OCL">
+				<DieMuxData 
+					ExemptStatus="UNDER_FROZEN" 
+					RequiredStatus="OVER_WATER" 
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_AllFrozenWaterCreateDie"
+				CreationList="ABBaseDefenseAdvancedPlatform_Die_OCL">
+				<DieMuxData 
+					RequiredStatus="OVER_WATER UNDER_FROZEN" 
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+
+			<CreateObjectDie
+				id="ModuleTag_SoldCreateDie"
+				CreationList="ABBaseDefenseAdvanced_DieCancel_OCL">
+				<DieMuxData 
+					DeathTypes="SUICIDED" />
+			</CreateObjectDie>
+
+			<DestroyDie
+				id="ModuleTag_AllDestroyDie">
+				<DieMuxData 
+					DeathTypes="ALL" 
+					DeathTypesForbidden="SUICIDED" />
+			</DestroyDie>
+
+			<DestroyDie 
+				id="ModuleTag_FrozenSoldDestroyDie">
+				<DieMuxData 
+					RequiredStatus="UNDER_FROZEN" 
+					DeathTypes="SUICIDED" />
+			</DestroyDie>		
+				
+			<xi:include
+				href="DATA:Includes/GenericBuildingRepair.xml" />
+			<xi:include
+				href="DATA:Includes/GenericAlliedBuildingSuicideNoSpawn.xml" />
+			<xi:include
+				href="DATA:Includes/RepairAlliesEngineerContain.xml" />
+				
+			<LUAEventList
+				id="ModuleTag_LUAEventList"
+				EventListName="AlliedBaseDefenseAdvancedFunctions" />
+		</Behaviors>
+		
+		<AI>
+			<AIUpdate
+				id="ModuleTag_AIUpdate"
+				AutoAcquireEnemiesWhenIdle="YES"
+				StateMachine="OffensiveStructureAIStateMachine">
+				<UnitAITargetChooserData />
+			</AIUpdate>
+		</AI>
+		
+		<Body>
+			<ActiveBody
+				id="ModuleTag_ActiveBody"
+				MaxHealth="1500.0" />
+		</Body>
+		
+		<ClientBehaviors>
+			<ModelConditionAudioLoopClientBehavior 
+				id="ModuleTag_ALL_SpectrumTower_Charge">
+				<ModelConditionSound Sound="ALL_SpectrumTower_Charge" RequiredFlags="PREATTACK_A" ExcludedFlags="DYING" />
+			</ModelConditionAudioLoopClientBehavior>
+		</ClientBehaviors>
+		
+		<Geometry
+			IsSmall="false">
+			<Shape 
+				Type="BOX"
+				MajorRadius="7.5"
+				MinorRadius="7.5"
+				Height="51.0"
+				ContactPointGeneration="STRUCTURE">
+				<Offset
+					x="0.0"
+					y="0.0"
+					z="0.0" />
+			</Shape>
+			<Shape
+				Type="BOX"
+				MajorRadius="15.0"
+				MinorRadius="15.0"
+				Height="5.0" >
+				<Offset
+					x="0.0"
+					y="0.0"
+					z="0.0" />
+			</Shape>
+		</Geometry>
+		
+		<AudioArrayVoice>
+			<AudioEntry Sound="ALL_SpectrumTower_Select" AudioType="voiceSelect" />
+		</AudioArrayVoice>
+
+		<VisionInfo
+			VisionRange="360"
+			ShroudClearingRange="500" />
+	</GameObject>
+</AssetDeclaration>

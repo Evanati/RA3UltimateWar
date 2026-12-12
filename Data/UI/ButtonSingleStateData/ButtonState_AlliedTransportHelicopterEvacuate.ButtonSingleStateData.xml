@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<ButtonSingleStateData
+		id="ButtonState_AlliedTransportHelicopterEvacuate">
+		<State
+			Image="SUA_Twinblade_Evacuate"
+			Title="NAME:AlliedTransportHelicopterEvacuate"
+			Description="DESC:AlliedTransportHelicopterEvacuate" />
+	</ButtonSingleStateData>
+</AssetDeclaration>

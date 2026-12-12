@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AttributeModifier
+		id="AttributeModifier_AUSniperTransformation"
+		Category="WEAPON"
+		Duration="2s"
+		ModelConditionsSet="USER_3"
+		StackingLimit="1"
+		ReplaceInCategoryIfLongest="false"
+		IgnoreIfAnticategoryActive="false">
+		
+		<Modifier
+			Type="SPEED"
+			Value="0%" />
+	</AttributeModifier>
+</AssetDeclaration>

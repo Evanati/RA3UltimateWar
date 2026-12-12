@@ -23,27 +23,45 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyCraneLandHeuristic" 
-			Priority="12"/>
+			Priority="18"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyOutpostLandHeuristic" 
-			Priority="11"/>
+			Priority="17"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlyUltimateDefenseLandHeuristic" 
+			Priority="16"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlyBaseDefenseLandHeuristic" 
+			Priority="15"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyTechnologyLandHeuristic" 
-			Priority="10"/>
+			Priority="14"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlySuperWeaponLandHeuristic" 
+			Priority="13"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyFactoryLandHeuristic" 
-			Priority="9"/>
+			Priority="12"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestExpansionPointLandHeuristic" 
-			Priority="8"/>
+			Priority="11"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyCraneWaterHeuristic" 
-			Priority="7"/>
+			Priority="10"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyOutpostWaterHeuristic" 
-			Priority="6"/>
+			Priority="9"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlyUltimateDefenseWaterHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlyBaseDefenseWaterHeuristic" 
+			Priority="7"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyTechnologyWaterHeuristic" 
+			Priority="6"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlySuperWeaponWaterHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyFactoryWaterHeuristic" 
@@ -71,7 +89,7 @@
 				RegisteredObjectSet="MCVS"
 				AllowedLocomotorTypes="LAND WATER AMPHIBIOUS AIR"
 				Priority="HIGH" 
-				ReleaseType="ALWAYS_RELEASE" 
+				ReleaseType="RELEASE_TO_PRIORITY"  
 				AlwaysRecruit="true"
 				AllowRecruitUnitsInCombat="false"
 				MicroManager="FearlessDefenseMicroManager"
@@ -109,27 +127,45 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyCraneWaterHeuristic" 
-			Priority="12"/>
+			Priority="18"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyOutpostWaterHeuristic" 
-			Priority="11"/>
+			Priority="17"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlyUltimateDefenseWaterHeuristic" 
+			Priority="16"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlyBaseDefenseWaterHeuristic" 
+			Priority="15"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyTechnologyWaterHeuristic" 
-			Priority="10"/>
+			Priority="14"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlySuperWeaponWaterHeuristic" 
+			Priority="13"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyFactoryWaterHeuristic" 
-			Priority="9"/>
+			Priority="12"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestExpansionPointWaterHeuristic" 
-			Priority="8"/>
+			Priority="11"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyCraneLandHeuristic" 
-			Priority="7"/>
+			Priority="10"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyOutpostLandHeuristic" 
-			Priority="6"/>
+			Priority="9"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlyUltimateDefenseLandHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlyBaseDefenseLandHeuristic" 
+			Priority="7"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyTechnologyLandHeuristic" 
+			Priority="6"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestFriendlySuperWeaponLandHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
 			TargetHeuristic="SafestFriendlyFactoryLandHeuristic" 
@@ -157,7 +193,7 @@
 				RegisteredObjectSet="MCVS"
 				AllowedLocomotorTypes="LAND WATER AMPHIBIOUS AIR"
 				Priority="HIGH" 
-				ReleaseType="ALWAYS_RELEASE" 
+				ReleaseType="RELEASE_TO_PRIORITY"
 				AlwaysRecruit="true"
 				AllowRecruitUnitsInCombat="false"
 				MicroManager="FearlessDefenseMicroManager"

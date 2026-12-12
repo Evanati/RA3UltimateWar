@@ -22,7 +22,7 @@
 		id="AlliedBomberAircraftStealth"
 		inheritFrom="BaseVehicle"
 		KindOf="SELECTABLE CAN_ATTACK VEHICLE AIRCRAFT BOMBER_AIRCRAFT T3_UNIT SCORE LIMITED_PRODUCTION_AIRCRAFT LINE_OF_SIGHT_IGNORES_BUILDINGS CAN_BE_FAVORITE_UNIT"
-		CommandSet="AlliedBomberAircraftStealthCommandSet"
+		CommandSet="AlliedBomberAircraftCommandSet"
 		SelectPortrait="Portrait_AlliedBomberAircraft"
 		ButtonImage="Button_AlliedBomberAircraft_on"
 		Side="Allies"
@@ -44,13 +44,12 @@
 		<DisplayName xai:joinAction="Replace">Name:AlliedBomberAircraftStealth</DisplayName>
 		
 		<GameDependency>
-			<RequiredObject>AlliedTechStructure</RequiredObject>
 			<NeededUpgrade>Upgrade_AlliedTech3</NeededUpgrade>
 			<NeededUpgrade>Upgrade_AlliedStratosphericBombing</NeededUpgrade>
 		</GameDependency>
 		
 		<ObjectResourceInfo>
-			<BuildCost Account="=$ACCOUNT_ORE" Amount="4000"/>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="3000"/>
 		</ObjectResourceInfo>
 		
 		<ArmorSet
@@ -69,13 +68,15 @@
 			id="AlliedBomberAircraftStealthLocomotor_Normal"
 			Locomotor="AlliedBomberAircraftStealthLocomotor"
 			Condition="NORMAL"
-			Speed="165" />
+			Speed="150" />
 		<!-- Need ConquerMetricsOverrideDefendingAntiMask or else the TAXIING locomotor will make the AI try to build anti-ground units against this -->
 		<LocomotorSet
 			id="AlliedBomberAircraftStealthLocomotor_Taxiing"
 			Locomotor="BasicHelicopterTaxiLocomotor"
 			Condition="TAXIING"
 			Speed="30" />
+			
+		<EquivalentTo>AlliedBomberAircraft</EquivalentTo>
 		
 		<SkirmishAIInformation
 			UnitBuilderStandardCombatUnit="true"
@@ -252,11 +253,12 @@
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedBomberAircraftStealthBombWeapon"
-						ForbiddenObjectStatus="WEAPON_UPGRADED_01"/>
+						ForbiddenObjectStatus="WEAPON_UPGRADED_01" />
+						
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedBomberAircraftStealthBombWeapon_AirPower"
-						ObjectStatus="WEAPON_UPGRADED_01"/>
+						ObjectStatus="WEAPON_UPGRADED_01" />
 				</WeaponSlotHardpoint>
 			</WeaponSetUpdate>	
 			
@@ -266,30 +268,108 @@
 			<DynamicsUpdate
 				id="ModuleTag_DefaultDynamicsUpdate"
 				xai:joinAction="Remove" />
+				
+			<TransportContain
+				id="ModuleTag_Contain"
+				ObjectStatusOfContained="UNSELECTABLE ENCLOSED"
+				ContainMax="5"
+				AllowEnemiesInside="false"
+				AllowAlliesInside="true"
+				AllowNeutralInside="false"
+				AllowOwnPlayerInsideOverride="true"
+				ShowPips="true"
+				EnterSound="VehicleEnter"
+				ExitSound="ParachutingOutOfAirplane"
+				KillPassengersOnDeath="true"
+				ConditionForEntry="INVALID"
+				ExtendedExitContainerChecks="true">
+				<PassengerFilter
+					Rule="ANY"
+					Include="INFANTRY" />
+				<DieMuxData
+					DeathTypes="ALL" />
+				<PassengerData
+					BonePrefix="BONEGARRISON">
+					<Filter
+						Rule="NONE"
+						Include="INFANTRY" />
+				</PassengerData>
+			</TransportContain>
 			
-			<ReturnToProducerSpecialPower
-				id="ModuleTag_ReturnToProducerSpecialPower"
-				SpecialPowerTemplate="SpecialPowerReturnToProducer"
-				AttributeModifier="AttributeModifier_ReturnToBase"
-				AttributeModifierAffectsSelf="true"
-				SetModelCondition="USER_1"
-				SetModelConditionTime="30s"/>
+			<SpecialPower
+				id="ModuleTag_EjectPassengers"
+				SpecialPowerTemplate="SpecialPower_EjectPassengersUntargeted"
+				UpdateModuleStartsAttack="true" />
+				
+			<EjectPassengersSpecialAbilityUpdate
+				id="ModuleTag_EjectPassengersUpdate"
+				SpecialPowerTemplate="SpecialPower_EjectPassengersUntargeted"
+				Height="300.0"
+				TimePerPassenger=".25s"
+				Radius="0"
+				Options="RECONSTITUTE_STORED_COMMAND DO_NOT_DO_AI_SPECIAL_POWER"/>
 				
 			<InvisibilityBroadcastUpdate
 				id="ModuleTag_InvisibilityBroadcastUpdate"
-				BroadcastRange="60.0"
-				UpdatePeriod="1.0s"
+				UpdatePeriod="0.5s"
+				BroadcastRange="30.0"
 				AffectsSelf="true" 
 				InvisibilityTemplate="AlliedBomberAircraftNonDamagedStealth">
 				<BroadcastObjectFilter
 					Rule="NONE"
 					Relationship="SAME_PLAYER"
-					StatusBitFlagsExclude="IS_FIRING_WEAPON HAS_SECONDARY_DAMAGE TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD">
+					StatusBitFlags="AIRBORNE_TARGET"
+					StatusBitFlagsExclude="REALLYDAMAGED AFLAME">
 					<IncludeThing>AlliedBomberAircraftStealth</IncludeThing>
 				</BroadcastObjectFilter>
 				<ObjectStatusValidation
-					ForbiddenStatus="IS_FIRING_WEAPON HAS_SECONDARY_DAMAGE TARGETED_FOR_REPAIR PARKED_AT_AIRFIELD" />
+					RequiredStatus="AIRBORNE_TARGET"
+					ForbiddenStatus="REALLYDAMAGED AFLAME" />
 			</InvisibilityBroadcastUpdate>
+			
+			<AttributeModifierUpgrade
+				id="ModuleTag_AlliedStratosphericBombing_AttributeModifier"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				AttributeModifier="AttributeModifer_BombingAircraftUpgrade">
+				<TriggeredBy>Upgrade_AlliedStratosphericBombing</TriggeredBy>
+			</AttributeModifierUpgrade>
+			
+			<SubObjectsUpgrade
+				id="ModuleTag_AlliedStratosphericBombing_SubObjectsUpgrade"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true">
+				<CustomAnimAndDuration
+					AnimState="USER_2"
+					Frames="0"
+					Trigger="0" />
+				<TriggeredBy>Upgrade_AlliedStratosphericBombing</TriggeredBy>
+				<Nugget
+					ShowSubObjects="Upgrade_01"
+					FadeTime="0.5s"
+					WaitBeforeFadeTime="0s"
+					Upgrade="Upgrade_AlliedStratosphericBombing"
+					SkipFadeOnCreate="false"
+					HideSubObjectsOnRemove="false"
+					UnHideSubObjectsOnRemove="false" />
+			</SubObjectsUpgrade>
+			
+			<StatusBitsUpgrade
+				id="ModuleTag_AlliedMilitarySupplies_StatusBitsUpgrade"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				StatusToSet="PLAYER_POWER_1">
+				<TriggeredBy>Upgrade_AlliedMilitarySupplies</TriggeredBy>
+			</StatusBitsUpgrade>	
 			
 			<AttributeModifierUpgrade
 				id="ModuleTag_AlliedMilitarySupplies_AttributeModifier"
@@ -302,32 +382,44 @@
 				<TriggeredBy>Upgrade_AlliedMilitarySupplies</TriggeredBy>
 			</AttributeModifierUpgrade>
 			
-			<StatusBitsUpgrade
-				id="ModuleTag_AlliedMilitarySupplies_StatusBitsUpgrade"
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Veteran"
 				RequiresAllTriggers="false"
 				RequiresAllConflictingTriggers="false"
 				Permanent="false"
 				WaypointMode="false"
 				WaypointModeTerminal="true"
-				StatusToSet="WEAPON_UPGRADED_01">
-				<TriggeredBy>Upgrade_AlliedMilitarySupplies</TriggeredBy>
-			</StatusBitsUpgrade>
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_VETERAN</TriggeredBy>
+			</LevelUpUpgrade>
 			
-			<SubObjectsUpgrade
-				id="ModuleTag_AlliedStratosphericBombing_SubObject"
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Elite"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
 				WaypointMode="false"
-				WaypointModeTerminal="true">
-				<TriggeredBy>Upgrade_AlliedStratosphericBombing</TriggeredBy>
-				<Nugget
-					ShowSubObjects="Upgrade_01"
-					FadeTime="0.5s"
-					Upgrade="Upgrade_AlliedStratosphericBombing"
-					HideSubObjectsOnRemove="false"
-					UnHideSubObjectsOnRemove="false">
-				</Nugget>
-				<CustomAnimAndDuration	
-					AnimState="USER_2"/>	
-			</SubObjectsUpgrade>	
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_ELITE</TriggeredBy>
+			</LevelUpUpgrade>
+			
+			<LevelUpUpgrade
+				id="ModuleTag_LevelUpUpgrade_Heroic"
+				RequiresAllTriggers="false"
+				RequiresAllConflictingTriggers="false"
+				Permanent="false"
+				WaypointMode="false"
+				WaypointModeTerminal="true"
+				LevelsToGain="1"
+				LevelCap="4"
+				DoFlash="true">
+				<TriggeredBy>Upgrade_CreationVeterancy_HEROIC</TriggeredBy>
+			</LevelUpUpgrade>
 			
 			<CreateObjectDie
 				id="ModuleTag_CreateObjectDie"
@@ -381,7 +473,7 @@
 		<Body>
 			<ActiveBody
 				id="ModuleTag_ActiveBody"
-				MaxHealth="1250" />
+				MaxHealth="1000" />
 		</Body>
 		
 		<Geometry

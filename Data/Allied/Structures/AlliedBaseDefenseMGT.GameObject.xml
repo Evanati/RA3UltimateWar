@@ -3,6 +3,7 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<Includes>
 		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" /> 
+		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseMGT/AlliedBaseDefenseMGT_Art_Includes.xml" />
 		<Include type="all"	source="ART:ABBaseDefense.w3x" />				
 		<Include type="all"	source="ART:ABBaseDefense_BLD_SKN.w3x" />				
 		<Include type="all"	source="ART:ABBaseDefense_BLD_BLD.w3x" />
@@ -10,8 +11,7 @@
 		<Include type="all"	source="ART:ABBaseDefense_FX.w3x" />
 		<Include type="all"	source="ART:ABBaseDefense_Platform.w3x" />
 		<Include type="all"	source="ART:ABBaseDefense_Platform_BLD.w3x" />	
-		<Include type="all" source="ART:FXTracer.xml" />		
-		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseMGT/AlliedBaseDefenseMGT_Includes.xml" />
+		<Include type="all" source="ART:FXTracer.xml" />
 		
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseStructure.xml" />
@@ -238,9 +238,9 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="OVER_WATER">
 					<Script>
+						CurDrawableHideSubObjectPermanently("Bib")
 						CurDrawableShowSubObjectPermanently("Platform")
 						CurDrawableShowSubObjectPermanently("Platform_FX")
-						CurDrawableHideSubObjectPermanently("Bib")
 					</Script>
 				</AnimationState>		
 			</ScriptedModelDraw>
@@ -319,8 +319,6 @@
 					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
 					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
 					AutoChooseWeapon="true">
-
-					<!-- SovietAntiInfantryInfantry (default) -->
 					<Weapon
 						Template="ABD_MachineGun"
 						Upgrade="Uprade_IFV_MachineGun"
@@ -398,6 +396,7 @@
 					FX="SovietRefineryHit"
 					FlingVelocity="100.0"/>
 			</BuildingDestructionBehavior>
+			
 			<FXListBehavior
 				xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_FXList">
 				<DieMuxData
@@ -407,12 +406,14 @@
 					Index="onDeath"
 					FX="FX_None" />
 			</FXListBehavior>
+			
 			<FXListBehavior xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_DieSound">
 				<DieMuxData 
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
 				<Event Index="onDeath" FX="FX_SmallBuildingDieExplosion" />
 			</FXListBehavior>
+			
 			<CreateObjectDie
 				id="ModuleTag_CreateObjectDie"
 				CreationList="ABBaseDefense_Die_OCL">
@@ -420,6 +421,7 @@
 					DeathTypes="ALL"
 					DeathTypesForbidden="SUICIDED" />
 			</CreateObjectDie>
+			
 			<DestroyDie
 				id="ModuleTag_Die">
 				<DieMuxData
@@ -434,6 +436,8 @@
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />
 			<xi:include
+				href="DATA:Includes/GenericEngineerContain.xml" />
+			<xi:include
 				href="DATA:Includes/GenericAlliedBuildingSuicideNoSpawn.xml" />			
 			<xi:include
 				href="DATA:Includes/InfantryFighting/IF_SecondaryObjectListener.xml" />
@@ -442,10 +446,10 @@
 			
 			<LUAEventList
 				id="ModuleTag_LUAEventList"
-				EventListName="AlliedBaseDefenseMGTFunctions"
-			/>
+				EventListName="AlliedBaseDefenseMGTFunctions" />
 						
 		</Behaviors>
+		
 		<AI>
 			<AIUpdate
 				id="ModuleTag_AI"
@@ -457,11 +461,13 @@
 				</UnitAITargetChooserData>	
 			</AIUpdate>
 		</AI>
+		
 		<Body>
 			<ActiveBody
 				id="ModuleTag_Body"
 				MaxHealth="750" />
 		</Body>
+		
 		<Geometry
 			IsSmall="false">
 			<PlacementShape
@@ -507,6 +513,7 @@
 					z = "0.0" />
 			</Shape>
 		</Geometry>
+		
 		<AudioArrayVoice>
 			<AudioEntry
 				Sound="AudioEvent:ALL_TurretSelect"

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Includes>
+		<!-- Containers -->
+		<Include type="all" source="ART:Soviet/Units/SovietTransportAircraft/Containers/STA_LIGHT_GREEN_CTR.w3x" />
+		<Include type="all" source="ART:Soviet/Units/SovietTransportAircraft/Containers/STA_LIGHT_RED_CTR.w3x" />
+		
+		<!-- Hierarchies -->
+		<Include type="all" source="ART:Soviet/Units/SovietTransportAircraft/Hierarchies/STA_LIGHT_HRC.w3x" />
+	
+		<!-- Meshes -->
+		<Include type="all" source="ART:Soviet/Units/SovietTransportAircraft/Meshes/STA_BLADE_B_SKN.NEWSKIN_BLADE_B.w3x" />
+		<Include type="all" source="ART:Soviet/Units/SovietTransportAircraft/Meshes/STA_BLADE_F_SKN.NEWSKIN_BLADE_F.w3x" />
+		<Include type="all" source="ART:Soviet/Units/SovietTransportAircraft/Meshes/STA_LIGHT_GREEN.NEWSKIN_LIGHT.w3x" />
+		<Include type="all" source="ART:Soviet/Units/SovietTransportAircraft/Meshes/STA_LIGHT_RED.NEWSKIN_LIGHT.w3x" />
+		<Include type="all" source="ART:Soviet/Units/SovietTransportAircraft/Meshes/STA_TOP_SKN.SPHERE.w3x" />
+    </Includes>
+</AssetDeclaration>
