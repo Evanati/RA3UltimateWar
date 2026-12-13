@@ -6,7 +6,7 @@
 		Options="UNTOGGLE_HIDDEN_WHEN_LEAVING_STEALTH DISCONTINUE_WHEN_REVEALED"
 		InvisibilityType="STEALTH"
 		RequiredStatus="AIRBORNE_TARGET"
-		ForbiddenStatus="REALLYDAMAGED AFLAME"
+		ForbiddenStatus="IS_FIRING_WEAPON REALLYDAMAGED AFLAME"
 		ForbiddenConditions="SMOLDERING"
 		HintDetectableStates="IS_ATTACKING TARGETED_FOR_REPAIR"
 		NoStealthForAttackWindow="10s"

@@ -428,12 +428,16 @@
 			State="SovietGrinderVehicleHarrassment"
 			Difficulty="EASY MEDIUM HARD BRUTAL" />
 		<StrategicState
-			id="SovietMassAirTransportDefensiveAttack"
-			State="SovietMassAirTransportDefensiveAttack"
+			id="SovietMassAirTransportHeavyAttack"
+			State="SovietMassAirTransportHeavyAttack"
+			Difficulty="BRUTAL" />
+		<StrategicState
+			id="SovietMassAirTransportLightAttack"
+			State="SovietMassAirTransportLightAttack"
 			Difficulty="MEDIUM HARD BRUTAL" />
 		<StrategicState
-			id="SovietMassAirTransportOffensiveAttack"
-			State="SovietMassAirTransportOffensiveAttack"
+			id="SovietMassAirTransportMediumAttack"
+			State="SovietMassAirTransportMediumAttack"
 			Difficulty="HARD BRUTAL" />
 		<StrategicState
 			id="SovietMortarcycleHarrassment"
@@ -856,7 +860,7 @@
 			Difficulty="EASY MEDIUM HARD BRUTAL"/>
 		<SpecificUnitCap
 			Unit="SovietTransportAircraft"
-			Cap="100"
+			Cap="2"
 			Difficulty="EASY MEDIUM HARD BRUTAL"/>
 		<SpecificUnitCap
 			Unit="SovietWarFactory"

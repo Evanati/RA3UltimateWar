@@ -8,7 +8,11 @@
 		
 		<AISpecialPowerInfo
 			Heuristic="PACK"
-			Manager="TACTIC"
-			Location="Land Water" />
+			Manager="MICRO_MANAGER"
+			UseInMicroManagerState="RETREAT"
+			Location="Land Water"
+			NeverUseWhileRetreating="false" 
+			NeverUseWhilePullingBack="false"
+			RequireKillTargets="false" />
 	</LogicCommand>
 </AssetDeclaration>

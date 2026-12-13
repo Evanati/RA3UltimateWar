@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<UnitAbilityButtonTemplate
+		id="Button_AlliedBaseDefenseUpgrade"
+		LogicCommand="Command_UpgradeAlliedBaseDefense">
+		<Data>
+			<ObjectUpgrade
+				StateData="ButtonState_AlliedBaseDefenseUpgrade" />
+		</Data>
+	</UnitAbilityButtonTemplate>
+</AssetDeclaration>

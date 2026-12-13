@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AttributeModifier
+		id="AttributeModifer_AlliedBaseDefenseTech2"
+		Category="LEVEL"
+		Duration="0s"
+		ModelConditionsSet="USER_1"
+		ObjectStatusToSet="WEAPON_UPGRADED_02"
+		StartFX="FX_PrecisionStrike_PassiveBuff"
+		StackingLimit="1">
+		
+		<Modifier
+			Type="HEALTH_MULT"
+			Value="130%" />
+	</AttributeModifier>
+</AssetDeclaration>

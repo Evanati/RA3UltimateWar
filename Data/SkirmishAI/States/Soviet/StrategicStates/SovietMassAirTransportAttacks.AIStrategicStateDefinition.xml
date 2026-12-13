@@ -2,9 +2,8 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<AIStrategicStateDefinition
-		id="SovietMassAirTransportOffensiveAttack"
-		MaxRunningCopies="2"
-		MaxInactiveCopies="1"
+		id="SovietMassAirTransportLightAttack"
+		MaxRunningCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>
@@ -16,111 +15,16 @@
 				<ObjectFilter
 					Rule="NONE"
 					Relationship="SAME_PLAYER">
-					<IncludeThing>SovietTransportAircraft</IncludeThing>
 					<IncludeThing>SovietAirfield</IncludeThing>
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
-			<EnemyNearbyHeuristic 
-				Distance="2000.0" 
-				EnemyNearby="false"
-				MinEnemyValue="7500">
-				<EnemyFilter
-					Rule="ANY"
-					Relationship="ENEMIES"
-					Include="CAN_ATTACK"
-					Exclude="IGNORES_SELECT_ALL INFILTRATOR"
-					StatusBitFlagsExclude="SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
-				</EnemyFilter>
-			</EnemyNearbyHeuristic>
 		</Heuristic>
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyTechStructureLandHeuristic" 
 			Priority="1"/>
 		<Tactic 
-			id="SovietOffensiveAttackByMassAirTransportOfUnits" 
-			Tactic="SimpleAttack" 
-			Targetless="false"
-			Difficulty="HARD BRUTAL"
-			UpdateTime="1s"
-			Distance="1000.0"
-			UseTransports="true"
-			EndIfStateTurnsOff="false"
-			EndBehavior="DISBAND">
-			<TeamTemplate 
-				MinUnits="4" 
-				MaxUnits="19"
-				RegisteredObjectSet="UNITS"
-				IncludeKindOf="INFANTRY VEHICLE"
-				ExcludeKindOf="AIRCRAFT SHIP IGNORES_SELECT_ALL INFILTRATOR"
-				AlwaysRecruit="false"
-				AllowRecruitUnitsInCombat="false"
-				RequireCanAttackTarget="true"
-				AllowedLocomotorTypes="LAND AIR"
-				DistanceSortPoint="HOME_BASE"
-				SortByDistance="true"
-				Priority="HIGH" 
-				ReleaseType="RELEASE_TO_PRIORITY"
-				MicroManager="SovietMassAirTransportOffensiveAttackMicroManager">
-				<CreateUnits 
-					UnitName="SovietTransportAircraft" 
-					MinUnits="1" 
-					MaxUnits="1" />
-				<ObjectFilter 
-					Rule="ANY"
-					Relationship="SAME_PLAYER"
-					Include="INFANTRY VEHICLE"
-					Exclude="AIRCRAFT SHIP IGNORES_SELECT_ALL INFILTRATOR"
-					StatusBitFlagsExclude="DAMAGED REALLYDAMAGED">
-				</ObjectFilter>
-			</TeamTemplate>
-		</Tactic>
-	</AIStrategicStateDefinition>
-	
-	<AIStrategicStateDefinition
-		id="SovietMassAirTransportDefensiveAttack"
-		MaxRunningCopies="1"
-		MaxInactiveCopies="1"
-		MaxTargets="1">
-		
-		<Heuristic>
-			<OpeningMoveHeuristic
-				Complete="true" />
-			<IncomeAdvantageHeuristic
-				Value="0.1"
-				Above="true" />
-			<ObjectOfTypeExistsHeuristic
-				Location="Land Water"
-				PassIfExists="true">
-				<ObjectFilter
-					Rule="NONE"
-					Relationship="SAME_PLAYER">
-					<IncludeThing>SovietTransportAircraft</IncludeThing>
-					<IncludeThing>SovietAirfield</IncludeThing>
-				</ObjectFilter>
-			</ObjectOfTypeExistsHeuristic>
-			<EnemyNearbyHeuristic 
-				Distance="2000.0" 
-				EnemyNearby="true"
-				MinEnemyValue="7500">
-				<EnemyFilter
-					Rule="ANY"
-					Relationship="ENEMIES"
-					Include="CAN_ATTACK"
-					Exclude="IGNORES_SELECT_ALL INFILTRATOR"
-					StatusBitFlagsExclude="SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
-				</EnemyFilter>
-			</EnemyNearbyHeuristic>
-		</Heuristic>
-		
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyNonAerialCommandoLandHeuristic" 
-			Priority="1"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyHighValueNonAerialVehicleLandHeuristic" 
-			Priority="1"/>
-		<Tactic 
-			id="SovietDefensiveAttackByMassAirTransportOfUnits" 
+			id="SovietLightAttackByMassAirTransportOfUnits" 
 			Tactic="SimpleAttack" 
 			Targetless="false"
 			Difficulty="MEDIUM HARD BRUTAL"
@@ -130,11 +34,11 @@
 			EndIfStateTurnsOff="false"
 			EndBehavior="DISBAND">
 			<TeamTemplate 
-				MinUnits="4" 
-				MaxUnits="19"
+				MinUnits="5" 
+				MaxUnits="15"
 				RegisteredObjectSet="UNITS"
-				IncludeKindOf="INFANTRY VEHICLE" 
-				ExcludeKindOf="AIRCRAFT SHIP IGNORES_SELECT_ALL INFILTRATOR"	
+				IncludeKindOf="CAN_ATTACK" 
+				ExcludeKindOf="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="true"
@@ -143,7 +47,31 @@
 				SortByDistance="true"
 				Priority="STANDARD" 
 				ReleaseType="RELEASE_TO_PRIORITY"
-				MicroManager="SovietMassAirTransportDefensiveAttackMicroManager">
+				MicroManager="StandardMicroManager">
+				<CreateUnits 
+					UnitName="SovietAntiInfantryInfantry" 
+					MinUnits="0" 
+					MaxUnits="5" />
+				<CreateUnits 
+					UnitName="SovietAntiVehicleInfantry" 
+					MinUnits="0" 
+					MaxUnits="8" />
+				<CreateUnits 
+					UnitName="SovietScoutVehicle" 
+					MinUnits="0" 
+					MaxUnits="2" />
+				<CreateUnits 
+					UnitName="SovietAntiInfantryVehicle" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietAntiVehicleVehicleTech1" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietAntiVehicleVehicleTech2" 
+					MinUnits="0" 
+					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietTransportAircraft" 
 					MinUnits="1" 
@@ -151,9 +79,184 @@
 				<ObjectFilter 
 					Rule="ANY"
 					Relationship="SAME_PLAYER"
-					Include="INFANTRY VEHICLE"
-					Exclude="AIRCRAFT SHIP IGNORES_SELECT_ALL INFILTRATOR"
+					Include="CAN_ATTACK" 
+					Exclude="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
 					StatusBitFlagsExclude="DAMAGED REALLYDAMAGED">
+					<IncludeThing>SovietScoutVehicle</IncludeThing>
+				</ObjectFilter>
+			</TeamTemplate>
+		</Tactic>
+	</AIStrategicStateDefinition>
+	
+	<AIStrategicStateDefinition
+		id="SovietMassAirTransportMediumAttack"
+		MaxRunningCopies="1"
+		MaxTargets="1">
+		
+		<Heuristic>
+			<OpeningMoveHeuristic
+				Complete="true" />
+			<ObjectOfTypeExistsHeuristic
+				Location="Land Water"
+				PassIfExists="true">
+				<ObjectFilter
+					Rule="NONE"
+					Relationship="SAME_PLAYER">
+					<IncludeThing>SovietAirfield</IncludeThing>
+				</ObjectFilter>
+			</ObjectOfTypeExistsHeuristic>
+		</Heuristic>
+		
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyTechStructureLandHeuristic" 
+			Priority="1"/>
+		<Tactic 
+			id="SovietMediumAttackByMassAirTransportOfUnits" 
+			Tactic="SimpleAttack" 
+			Targetless="false"
+			Difficulty="HARD BRUTAL"
+			UpdateTime="1s"
+			Distance="1000.0"
+			UseTransports="true"
+			EndIfStateTurnsOff="false"
+			EndBehavior="DISBAND">
+			<TeamTemplate 
+				MinUnits="5" 
+				MaxUnits="15"
+				RegisteredObjectSet="UNITS"
+				IncludeKindOf="CAN_ATTACK" 
+				ExcludeKindOf="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
+				AlwaysRecruit="false"
+				AllowRecruitUnitsInCombat="false"
+				RequireCanAttackTarget="true"
+				AllowedLocomotorTypes="LAND AIR"
+				DistanceSortPoint="HOME_BASE"
+				SortByDistance="true"
+				Priority="STANDARD" 
+				ReleaseType="RELEASE_TO_PRIORITY"
+				MicroManager="StandardMicroManager">
+				<CreateUnits 
+					UnitName="SovietAntiVehicleInfantry" 
+					MinUnits="0" 
+					MaxUnits="7" />
+				<CreateUnits 
+					UnitName="SovietScoutVehicle" 
+					MinUnits="0" 
+					MaxUnits="3" />
+				<CreateUnits 
+					UnitName="SovietAntiInfantryVehicle" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietGrinderVehicle" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietAntiVehicleVehicleTech1" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietAntiVehicleVehicleTech2" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietTransportAircraft" 
+					MinUnits="1" 
+					MaxUnits="1" />
+				<ObjectFilter 
+					Rule="ANY"
+					Relationship="SAME_PLAYER"
+					Include="CAN_ATTACK" 
+					Exclude="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
+					StatusBitFlagsExclude="DAMAGED REALLYDAMAGED">
+					<IncludeThing>SovietScoutVehicle</IncludeThing>
+				</ObjectFilter>
+			</TeamTemplate>
+		</Tactic>
+	</AIStrategicStateDefinition>
+	
+	<AIStrategicStateDefinition
+		id="SovietMassAirTransportHeavyAttack"
+		MaxRunningCopies="1"
+		MaxTargets="1">
+		
+		<Heuristic>
+			<OpeningMoveHeuristic
+				Complete="true" />
+			<ObjectOfTypeExistsHeuristic
+				Location="Land Water"
+				PassIfExists="true">
+				<ObjectFilter
+					Rule="NONE"
+					Relationship="SAME_PLAYER">
+					<IncludeThing>SovietAirfield</IncludeThing>
+				</ObjectFilter>
+			</ObjectOfTypeExistsHeuristic>
+		</Heuristic>
+		
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyTechStructureLandHeuristic" 
+			Priority="1"/>
+		<Tactic 
+			id="SovietHeavyAttackByMassAirTransportOfUnits" 
+			Tactic="SimpleAttack" 
+			Targetless="false"
+			Difficulty="BRUTAL"
+			UpdateTime="1s"
+			Distance="1000.0"
+			UseTransports="true"
+			EndIfStateTurnsOff="false"
+			EndBehavior="DISBAND">
+			<TeamTemplate 
+				MinUnits="5" 
+				MaxUnits="15"
+				RegisteredObjectSet="UNITS"
+				IncludeKindOf="CAN_ATTACK" 
+				ExcludeKindOf="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
+				AlwaysRecruit="false"
+				AllowRecruitUnitsInCombat="false"
+				RequireCanAttackTarget="true"
+				AllowedLocomotorTypes="LAND AIR"
+				DistanceSortPoint="HOME_BASE"
+				SortByDistance="true"
+				Priority="STANDARD" 
+				ReleaseType="RELEASE_TO_PRIORITY"
+				MicroManager="StandardMicroManager">
+				<CreateUnits 
+					UnitName="SovietAntiVehicleInfantry" 
+					MinUnits="0" 
+					MaxUnits="7" />
+				<CreateUnits 
+					UnitName="SovietAntiVehicleInfantryTech3" 
+					MinUnits="0" 
+					MaxUnits="3" />
+				<CreateUnits 
+					UnitName="SovietHeavyWalkerVehicle" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietAntiVehicleVehicleTech2" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietAntiVehicleVehicleTech3" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietStructureVehicle" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietTransportAircraft" 
+					MinUnits="1" 
+					MaxUnits="1" />
+				<ObjectFilter 
+					Rule="ANY"
+					Relationship="SAME_PLAYER"
+					Include="CAN_ATTACK" 
+					Exclude="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
+					StatusBitFlagsExclude="DAMAGED REALLYDAMAGED">
+					<IncludeThing>SovietScoutVehicle</IncludeThing>
 				</ObjectFilter>
 			</TeamTemplate>
 		</Tactic>

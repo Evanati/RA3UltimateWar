@@ -9,7 +9,7 @@ Current version of RAWUW is v0.8. There will be no release before v1.0 to ensure
 will be provided here in the README with v1.0.
 
 # Support KnightVVV (creator of Remix)
-Most credit goes to KnightVVV for the Remix base files.
+Most credit goes to KnightVVV for providing the Remix base files.
 
 Official Remix 0.3.7 page:
 https://www.nexusmods.com/commandandconquerredalert3/mods/2

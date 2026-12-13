@@ -173,6 +173,11 @@ function OnAlliedAntiVehicleInfantryGenericEvent(self, data)
 	end
 end
 
+function OnAlliedConstructionYardCreated(self)
+	ObjectHideSubObjectPermanently( self, "Upgrade_02", true )
+	ObjectHideSubObjectPermanently( self, "Upgrade_03", true )
+end
+
 function OnAlliedBarracksCreated(self)
 	ObjectHideSubObjectPermanently( self, "Upgrade_02", true )
 	ObjectHideSubObjectPermanently( self, "Upgrade_03", true )
@@ -1595,18 +1600,21 @@ end
 ----- Red Alert 3: Ultimate War lua functions -----
 ---------------------------------------------------
 
-function OnAlliedConstructionYardCreated(self)
+function OnAlliedBaseDefenseCreated(self)
 
-	ObjectHideSubObjectPermanently( self, "Upgrade_02", true )
-	ObjectHideSubObjectPermanently( self, "Upgrade_03", true )
+	ObjectHideSubObjectPermanently( self, "TURRET_Upg", true )
+	ObjectHideSubObjectPermanently( self, "upwarhead01", true )
+	ObjectHideSubObjectPermanently( self, "upwarhead02", true )
+	ObjectHideSubObjectPermanently( self, "upwarhead03", true )
+	ObjectHideSubObjectPermanently( self, "upwarhead04", true )
+	ObjectHideSubObjectPermanently( self, "upwarhead05", true )
+	ObjectHideSubObjectPermanently( self, "upwarhead06", true )
 	
 	local team = ObjectTeamName(self)
 	
 	if strfind(team, "Skirmish") ~= nil then
 	
-		local player = tostring(strsub(team, 1, 8))
-	
-		ExecuteAction("PLAYER_AI_CHANGEWALLBUILDER", player, "true") -- allow AI to build walls
+		ObjectGrantUpgrade( self, "Upgrade_AIStructureUpgrader" ) -- needed for AI to upgrade this structure
 		
 	end
 	
@@ -1663,29 +1671,5 @@ function OnAlliedBaseDefenseMGTCreated(self)
 	ObjectHideSubObjectPermanently( self, "Tanya", true )
 	
 	ObjectGrantUpgrade( self, "Uprade_IFV_MachineGun" )
-	
-end
-
-function OnAlliedBaseDefenseCreated(self)
-
-	ObjectHideSubObjectPermanently( self, "TURRET_Upg", true )
-	ObjectHideSubObjectPermanently( self, "upwarhead01", true )
-	ObjectHideSubObjectPermanently( self, "upwarhead02", true )
-	ObjectHideSubObjectPermanently( self, "upwarhead03", true )
-	ObjectHideSubObjectPermanently( self, "upwarhead04", true )
-	ObjectHideSubObjectPermanently( self, "upwarhead05", true )
-	ObjectHideSubObjectPermanently( self, "upwarhead06", true )
-	
-	local team = ObjectTeamName(self)
-	
-	if strfind(team, "Skirmish") ~= nil then
-	
-		local player = tostring(strsub(team, 1, 8))
-	
-		ExecuteAction("PLAYER_GIVE_MONEY", player, -400) -- credits spent on the upgrade
-	
-		ObjectGrantUpgrade( self, "Upgrade_AlliedBaseDefenseUpgraderAI" )
-		
-	end
 	
 end

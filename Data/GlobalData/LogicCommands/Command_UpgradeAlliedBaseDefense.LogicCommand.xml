@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<LogicCommand
+		id="Command_UpgradeAlliedBaseDefense"
+		Type="OBJECT_UPGRADE">
+		<Upgrade>Upgrade_AlliedBaseDefenseTech2</Upgrade>
+	</LogicCommand>
+	
+	<LogicCommand
+		id="Command_AIUpgradeAlliedBaseDefense"
+		Type="SPECIAL_POWER">
+		<SpecialPower>SpecialPower_AIUpgradeAlliedBaseDefense</SpecialPower>
+		
+		<AISpecialPowerInfo
+			Heuristic="UPGRADE"
+			Manager="SKIRMISH_AI" />
+	</LogicCommand>
+</AssetDeclaration>
