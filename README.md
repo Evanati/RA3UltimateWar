@@ -1,13 +1,15 @@
 # Red Alert 3: Ultimate War
 Red Alert 3: Ultimate War (RA3UW) is an RA3 mod based on Remix 0.3.7 by KnightVVV. 
 
-The mod primarily focuses on skirmish/online gameplay dynamics, balanced adjustments, structure/unit role-differentiations, AI improvements, 
-vanilla reversions, optimizations, and bug fixes. There is no consideration for the campaign, and thus no guarantee that it is functional.
+The mod primarily focuses on general skirmish/multiplayer gameplay dynamics, balance adjustments, unit role-differentiations, AI improvements, 
+additional content, vanilla reversions, optimizations, and bug fixes. There has been given no consideration for the campaign, and thus there is
+no guarantee that it is functional. If you want a functioning campaign, either play vanilla RA3 or play KnightVVV's Remix mod (use link below)
 
-Current version is v0.8. There will be no release before v1.0 to ensure quality. Documentation about changes will be given here with v1.0.
+Current version of RAWUW is v0.8. There will be no release before v1.0 to ensure quality. Documentation about important changes from Remix 0.3.7 
+will be provided here in the README with v1.0.
 
-# Support KnightVVV
-Most credit goes to KnightVVV for the Remix base files.
+# Support KnightVVV (creator of Remix)
+Most credit goes to KnightVVV for providing the Remix base files.
 
 Official Remix 0.3.7 page:
 https://www.nexusmods.com/commandandconquerredalert3/mods/2

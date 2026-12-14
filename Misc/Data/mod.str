@@ -3661,7 +3661,7 @@
 	End
 	
 	Desc:AlliedScoutInfantryDH
-		"Extra tough, fast, and alert, well-trained German Shepherds. Have lethal bites and can sniff out enemy spies from far away."
+		"Extra tough, fast, and alert, well-trained German Shepherds. Have lethal bites and can sniff out enemy spies from afar."
 	End
 	
 // AlliedSniperInfantry		
@@ -3785,7 +3785,7 @@
 	End
 	
 	Desc:SovietTransportAircraft
-		"Enormous troop/vehicle transport aircraft. This flying monstrosity is able to carry upwards of 30 troops or 6 vehicles, and can provide emergency repair to nearby vehicles. Has no offensive capabilities."
+		"Enormous unit transport aircraft. This flying monstrosity is able to carry upwards of 30 troops or 6 vehicles, and can provide emergency repair to nearby vehicles."
 	End	
 	
 	Type:SovietTransportAircraft

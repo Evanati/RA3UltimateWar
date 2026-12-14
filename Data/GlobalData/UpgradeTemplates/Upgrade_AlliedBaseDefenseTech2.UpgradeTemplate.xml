@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<UpgradeTemplate
+		id="Upgrade_AlliedBaseDefenseTech2"
+		DisplayName="UpgradeName:AlliedBaseDefenseTech2"
+		Description="UpgradeDesc:AlliedBaseDefenseTech2"
+		TypeDescription="UpgradeType:AlliedBaseDefenseTech2"
+		AcquireHint="UpgradePrereq:AlliedBaseDefenseTech2"
+		Type="OBJECT"
+		BuildTime="10s"
+		BuildCost="400"
+		ResearchCompleteEvaEvent="UpgradeComplete"
+		UpgradeFX="FX_ABDUpgradeSound"
+		LocalPlayerBuildOnHoldEvaEvent="BuildOnHold"
+		LocalPlayerBuildCancelledEvaEvent="BuildCancelled"
+		GroupOrder="0"
+		SkirmishAIHeuristic="FACTORY_UNITUNLOCK"
+		Options="OBJECT_UPGRADE_PROJECTED"
+		IconImage="Button_UpgradeMortar"
+		WaypointQueueable="false">
+		
+		<GameDependency
+			ForbiddenModelConditions="STRUCTURE_UNPACKING UNDERPOWERED" />
+	</UpgradeTemplate>
+</AssetDeclaration>

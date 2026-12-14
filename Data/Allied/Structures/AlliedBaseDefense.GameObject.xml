@@ -56,7 +56,7 @@
 			A="0" />
 			
 		<SkirmishAIInformation
-			BaseBuildingLocation="DEFENSE" >
+			BaseBuildingLocation="DEFENSE">
 			<ConstructionBaseSelectionCriteria
 				ExcludedBaseTypes="NO_BUILD_RADIUS"
 				PreferredBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
@@ -656,6 +656,7 @@
 						MaxIdleScanAngle="90.0"
 						ComeToHaltJiggle="3d">
 						<TurretAITargetChooserData
+							ActiveWhenPerformingSpecialAbility="true"
 							CanAcquireDynamicIfAssignedOutOfRange="true">
 						</TurretAITargetChooserData>
 					</TurretSettings>
@@ -684,11 +685,33 @@
 						MaxIdleScanAngle="90.0"
 						ComeToHaltJiggle="3d">
 						<TurretAITargetChooserData
+							ActiveWhenPerformingSpecialAbility="true"
 							CanAcquireDynamicIfAssignedOutOfRange="true">
 						</TurretAITargetChooserData>
 					</TurretSettings>
 				</WeaponSlotTurret>
 			</WeaponSetUpdate>
+				
+			<!-- Needed for AI to upgrade structure without the FS_FACTORY KindOf -->
+			<SpecialPower
+				id="ModuleTag_AIUpgradeAlliedBaseDefense"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedBaseDefense"
+				AvailableAtStart="false"
+				UpdateModuleStartsAttack="true" />
+			
+			<StatusBitsUpgrade
+				id="ModuleTag_EnableAIStructureUpgrade"
+				StatusToSet="PLAYER_POWER_5">
+				<TriggeredBy>Upgrade_AIStructureUpgrader</TriggeredBy>
+			</StatusBitsUpgrade>
+
+			<GiveOrRestoreUpgradeSpecialPower
+				id="ModuleTag_ExecuteAIStructureUpgrade"
+				Options="CHECK_PREVENT_CONDITIONS CHECK_SPECIALPOWER_REQUIREMENTS_DURING_UPDATE CHECK_CHAINED_COMMAND"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedBaseDefense"
+				ChainedButton="Command_UpgradeAlliedBaseDefense"
+				UpgradeToGive="Upgrade_AIStructureUpgraderDummy" />
+			<!-- Needed for AI to upgrade structure without the FS_FACTORY KindOf -->
 
 			<LevelUpUpgrade
 				id="ModuleTag_LevelUpUpgrade_Veteran"
@@ -771,14 +794,6 @@
 			<StructureUnpackUpdate
 				id="ModuleTag_StructureUnpack"
 				UnpackTime="2.0s" />
-
-			<ObjectCreationUpgrade
-				id="ModuleTag_ObjectCreationUpgrade_AI"
-				Delay="1440"
-				GrantUpgrade="Upgrade_AlliedBaseDefenseTech2"
-				UseBuildingProduction="true">
-				<TriggeredBy>Upgrade_AlliedBaseDefenseUpgraderAI</TriggeredBy>
-			</ObjectCreationUpgrade>
 			
 			<SubObjectsUpgrade
 				id="ModuleTag_SubObjectsUpgrade"

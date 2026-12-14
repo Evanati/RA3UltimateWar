@@ -108,6 +108,7 @@
 						CurDrawableHideSubObjectPermanently("Upgrade_Engineer")
 						CurDrawableHideSubObjectPermanently("Upgrade_Flak")
 						CurDrawableHideSubObjectPermanently("Upgrade_GoldenGun")
+						CurDrawableShowSubObjectPermanently("Upgrade_MachineGun")
 						CurDrawableHideSubObjectPermanently("Upgrade_MissileLauncher")
 						CurDrawableHideSubObjectPermanently("Upgrade_Natasha_Sniper")
 						CurDrawableHideSubObjectPermanently("Upgrade_Ninja_Star")
@@ -129,7 +130,7 @@
 						AnimationName="ABBaseDefense_BLD_BLDW"
 						AnimationBlendTime="0"
 						AnimationMode="ONCE"
-						AnimationAbsoluteTime="0.2s"/>
+						AnimationAbsoluteTime="2s"/>
 				</AnimationState>									
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
@@ -138,7 +139,7 @@
 						AnimationName="ABBaseDefense_BLD_BLD"
 						AnimationBlendTime="0"
 						AnimationMode="ONCE"
-						AnimationAbsoluteTime="0.2s" />
+						AnimationAbsoluteTime="2s" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
@@ -431,7 +432,7 @@
 			
 			<StructureUnpackUpdate
 				id="ModuleTag_StructureUnpack"
-				UnpackTime="0.15s" />
+				UnpackTime="2.0s" />
 
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />

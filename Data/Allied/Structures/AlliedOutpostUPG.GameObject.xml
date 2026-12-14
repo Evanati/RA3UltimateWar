@@ -18,10 +18,11 @@
 			value="30s" />
 	</Defines>
 
+	<!-- KindOf FS_FACTORY needed for AI to upgrade tech -->
 	<GameObject
 		id="AlliedOutPostUPG"
 		inheritFrom="BaseStructure"
-		KindOf="+CAN_ATTACK +OUTPOST +FS_FACTORY +FS_AIR_FIELD +AIRFIELD +ACTIVATE_AFTER_UNPACK +IGNORE_FOR_VICTORY"
+		KindOf="+CAN_ATTACK +OUTPOST +FS_AIR_FIELD +AIRFIELD +ACTIVATE_AFTER_UNPACK +IGNORE_FOR_VICTORY"
 		SelectPortrait="AlliedOutPostNewPortrait"
 		ButtonImage="AlliedOutPostNewButton"
 		Side="Allies"

@@ -852,7 +852,7 @@
 			Difficulty="EASY MEDIUM HARD BRUTAL"/>
 		<SpecificUnitCap
 			Unit="SovietTransportAircraft"
-			Cap="100"
+			Cap="2"
 			Difficulty="EASY MEDIUM HARD BRUTAL"/>
 		<SpecificUnitCap
 			Unit="SovietWarFactory"

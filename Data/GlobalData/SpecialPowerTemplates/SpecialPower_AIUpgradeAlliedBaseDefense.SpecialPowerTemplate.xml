@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<SpecialPowerTemplate
+		id="SpecialPower_AIUpgradeAlliedBaseDefense"
+		Flags="NEEDS_OBJECT_FILTER IGNORE_SELF_IN_NEEDED_OBJECT_FILTER CAN_NOT_BE_SCRAMBLED"
+		RequiredConditions="PLAYER_POWER_5"
+		PreventConditions="WEAPON_UPGRADED_02"
+		TargetType="NONE"
+		Money="0"
+		ReloadTime="50s"
+		WaypointModeTerminal="false">
+		
+		<GameDependency
+			ForbiddenModelConditions="DAMAGED REALLYDAMAGED">
+			<ObjectFilter
+				Rule="ANY"
+				Relationship="SAME_PLAYER"
+				Include="STRUCTURE"
+				Exclude="NEUTRAL_TECH CIVILIAN_BUILDING"
+				StatusBitFlags="DAMAGED REALLYDAMAGED">
+				<ExcludeThing>AlliedWall</ExcludeThing>
+			</ObjectFilter>
+		</GameDependency>
+	</SpecialPowerTemplate>
+</AssetDeclaration>

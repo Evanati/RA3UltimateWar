@@ -107,6 +107,7 @@
 					<Script>
 						CurDrawableHideSubObjectPermanently("Upgrade_Default_Missile")
 						CurDrawableHideSubObjectPermanently("Upgrade_Blaster_Rifles")
+						CurDrawableShowSubObjectPermanently("Upgrade_Engineer")
 						CurDrawableHideSubObjectPermanently("Upgrade_Flak")
 						CurDrawableHideSubObjectPermanently("Upgrade_GoldenGun")
 						CurDrawableHideSubObjectPermanently("Upgrade_MachineGun")
@@ -131,7 +132,7 @@
 						AnimationName="ABBaseDefense_BLD_BLDW"
 						AnimationBlendTime="0"
 						AnimationMode="ONCE"
-						AnimationAbsoluteTime="0.15s"/>
+						AnimationAbsoluteTime="2s"/>
 				</AnimationState>									
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
@@ -140,7 +141,7 @@
 						AnimationName="ABBaseDefense_BLD_BLD"
 						AnimationBlendTime="0"
 						AnimationMode="ONCE"
-						AnimationAbsoluteTime="0.15s" />
+						AnimationAbsoluteTime="2s" />
 				</AnimationState>
 				<AnimationState
 					ParseCondStateType="PARSE_NORMAL"
@@ -149,7 +150,7 @@
 					<Animation
 						AnimationName="ABBaseDefense_BLD_BLD"
 						AnimationMode="ONCE_BACKWARDS"
-						AnimationAbsoluteTime="0.15s"/>
+						AnimationAbsoluteTime="2s"/>
 				</AnimationState>										
 			</ScriptedModelDraw>
 
@@ -227,7 +228,7 @@
 					<Animation
 						AnimationName="ABBaseDefense_Platform_BLD"
 						AnimationMode="ONCE_BACKWARDS"
-						AnimationAbsoluteTime="0.15s"/>
+						AnimationAbsoluteTime="2s"/>
 					<ParticleSysBone
 						BoneName="None"
 						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupFroth"
@@ -372,7 +373,7 @@
 			
 			<StructureUnpackUpdate
 				id="ModuleTag_StructureUnpack"
-				UnpackTime="0.15s" />
+				UnpackTime="2.0s" />
 
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />

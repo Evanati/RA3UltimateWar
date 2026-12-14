@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<UpgradeTemplate
+		id="Upgrade_AIStructureUpgrader"
+		Options="OBJECT_UPGRADE_PROJECTED"
+		Type="OBJECT"
+		BuildTime="0s"
+		BuildCost="0" />
+		
+	<UpgradeTemplate
+		id="Upgrade_AIStructureUpgraderDummy"
+		Options="OBJECT_UPGRADE_PROJECTED"
+		Type="OBJECT"
+		BuildTime="0s"
+		BuildCost="0" />
+</AssetDeclaration>

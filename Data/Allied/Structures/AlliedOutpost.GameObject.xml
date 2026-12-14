@@ -17,6 +17,7 @@
 		<Define name="ALLIED_OUTPOST_LOCAL_UNPACK_TIME" value="30s" />
 	</Defines>	
 	
+	<!-- KindOf FS_FACTORY needed for AI to upgrade tech -->
 	<GameObject
 		id="AlliedOutpost"
 		inheritFrom="BaseStructure"
@@ -26,7 +27,7 @@
 		EditorSorting="STRUCTURE"
 		BuildTime="30"
 		CommandSet="AlliedOutpostCommandSet"
-		KindOf="+ACTIVATE_AFTER_UNPACK +OUTPOST +FS_FACTORY +IGNORE_FOR_VICTORY"
+		KindOf="+OUTPOST +FS_FACTORY +ACTIVATE_AFTER_UNPACK +IGNORE_FOR_VICTORY"
 		RadarPriority="STRUCTURE"
 		PlacementViewAngle="225d"
 		BuildPlacementTypeFlag="OTHER_STRUCTURE"

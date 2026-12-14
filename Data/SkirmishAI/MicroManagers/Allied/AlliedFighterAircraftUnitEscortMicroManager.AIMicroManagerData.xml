@@ -35,7 +35,8 @@
 		MinTimeToKeepTempVisionRangeBonus="10s"
 		MaxSecondaryDamageFraction="1.3">
 		<RetreatBaseCriteria
-			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS UNDER_ATTACK"
 			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST" />
 	</AIMicroManagerData>
@@ -74,7 +75,8 @@
 		MinTimeToKeepTempVisionRangeBonus="10s"
 		MaxSecondaryDamageFraction="1.3">
 		<RetreatBaseCriteria
-			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="CAPTURED NO_BUILD_RADIUS UNDER_ATTACK"
 			PreferredBaseTypes="MAIN_BASE EXPANSION"
 			SortOrder="PREFER_CLOSEST" />
 	</AIMicroManagerData>

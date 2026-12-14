@@ -218,35 +218,6 @@
 			<StructureUnpackUpdate
 				id="StructureUnpackUpdate"
 				UnpackTime="=$SOVIET_OUTPOST_LOCAL_PACK_TIME" />
-			
-			<SpecialPower
-				id="ModuleTag_SpecialPower"
-				SpecialPowerTemplate="SpecialPower_SurveyorPackReplaceSelf"
-				DisabledTypesToIgnore="HELD" />
-
-			<ToggleStatusSpecialAbilityUpdate
-				id="ModuleTag_ToggleStatusSpecialAbilityUpdate"
-				SpecialPowerTemplate="SpecialPower_SurveyorPackReplaceSelf"
-				UnpackTime="0s" 
-				PackTime="0s" 
-				DisabledTypesToProcess="HELD">
-				
-				<ToggleState>
-					<SkirmishAiInfo
-						ToggleHint="TOGGLE_DEFAULT"
-						Location="Land Water"
-						NeverUseInState="RETREAT"
-						NeverUseDuringTask="DODGING ACTIVATING_SPECIAL_POWER CONTROLLED_BY_SPECIAL_POWER DEPLOYING"	/>
-				</ToggleState>
-				
-				<ToggleState
-					ModelConditions="TOPPLED"
-					DisabledType="HELD">
-					<SkirmishAiInfo
-						ToggleHint="TOGGLE_DEFENSE_PROTECT_OTHERS"
-						Location="Land Water" />
-				</ToggleState>
-			</ToggleStatusSpecialAbilityUpdate>
 
 			<ReplaceSelfSpecialAbility
 				id="ModuleTag_ReplaceSelfSpecialAbility"
@@ -255,7 +226,7 @@
 				ActiveModelCondition="TOPPLED"
 				PackTime="=$SOVIET_OUTPOST_LOCAL_PACK_TIME"
 				NewObjectUnpackTime="=$SOVIET_OUTPOST_LOCAL_PACK_TIME"
-				ReplaceOptions="DISABLE_DURING_REPLACE DISABLE_NEW_OBJECT_DURING_UNPACK">
+				ReplaceOptions="COPY_UPGRADES DISABLE_DURING_REPLACE">
 				<ReplacementTemplate>SovietSurveyor</ReplacementTemplate>
 			</ReplaceSelfSpecialAbility>
 			
