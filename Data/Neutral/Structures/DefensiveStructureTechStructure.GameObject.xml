@@ -3,9 +3,9 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<Includes>
 		<Include type="all" source="DATA:GlobalData/WeaponTemplates/DefensiveTechStructureRockets.WeaponTemplate.xml" />
-		<Include type="instance" source="DATA:Civilian/Yucatan_YU/Props/YU_HotelDebris.xml" />
 		<Include type="instance" source="DATA:Neutral/Props/NeutralDefensiveStructure_Collapse.xml" />
-		<Include type="all" source="ART:Neutral/Structures/DefensiveStructureTechStructure/DefensiveStructureTechStructure_Art_Includes.xml" />	
+		<Include type="instance" source="DATA:Civilian/Yucatan_YU/Props/YU_HotelDebris.xml" />
+		<Include type="all" source="ART:Neutral/Structures/DefensiveStructureTechStructure/DefensiveStructureTechStructure_Art_Includes.xml" />
 		<Include type="all" source="ART:ABBarracks_particles.w3x" />
 		
 		<!-- Base Object -->

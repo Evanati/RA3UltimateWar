@@ -2059,7 +2059,9 @@
 				id="ModuleTag_WeaponSetUpdate">
 				<WeaponSlotHardpoint
 					ID="1"
-					AllowInterleavedFiring="false">
+					WeaponChoiceCriteria="PREFER_LONGEST_RANGE"
+					AllowInterleavedFiring="false"
+					AutoChooseWeapon="true">
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
 						Template="AlliedSniperInfantryWeaponStanding"
@@ -2073,7 +2075,7 @@
 						
 					<Weapon
 						Ordering="PRIMARY_WEAPON"
-						Template="AlliedSniperInfantryWeaponProne"
+						Template="AlliedSniperInfantryWeaponGarrisoned"
 						ObjectStatus="INSIDE_GARRISON" />
 				</WeaponSlotHardpoint>			
 			</WeaponSetUpdate>
@@ -2242,8 +2244,6 @@
 			<SpecialPower
 				id="ModuleTag_ToggleAUSniperGetDown_SpecialPower"
 				SpecialPowerTemplate="SpecialPower_ToggleAUSniperGetDown"
-				StartsPaused="true"
-				IdleWhenStartingPower="true"
 				UpdateModuleStartsAttack="true" />
 			
 			<ToggleStatusSpecialAbilityUpdate

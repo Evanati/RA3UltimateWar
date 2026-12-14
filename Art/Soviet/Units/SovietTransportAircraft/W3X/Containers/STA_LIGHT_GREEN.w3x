@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DContainer 
+		id="STA_LIGHT_GREEN" 
+		Hierarchy="STA_LIGHT">
+		<SubObject 
+			SubObjectID="NEWSKIN_LIGHT_GREEN" 
+			BoneIndex="1">
+			<RenderObject>
+				<Mesh>STA_LIGHT_GREEN.NEWSKIN_LIGHT</Mesh>
+			</RenderObject>
+		</SubObject>
+	</W3DContainer>
+</AssetDeclaration>

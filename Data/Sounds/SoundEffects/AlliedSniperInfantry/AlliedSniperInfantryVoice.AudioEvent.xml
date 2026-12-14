@@ -2,8 +2,6 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <Includes>	
-		<Include type="all" source="AUDIO:Allied/Units/AlliedSniperInfantry/AlliedSniperInfantry_Audio_Includes.xml"/>
-		
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/AudioEvents/BaseUnitResponse.AudioEvent.xml"/>
     </Includes>

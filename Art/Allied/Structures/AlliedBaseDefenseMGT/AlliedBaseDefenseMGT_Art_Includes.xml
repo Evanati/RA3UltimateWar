@@ -2,7 +2,7 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <Includes>
-		<!-- Textures -->
-		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseMGT/Images/Portrait_AlliedBaseDefenseMGT.PackedTextureImage.xml" />		
+		<!-- TGA -->
+		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseMGT/TGA/Portrait_AlliedBaseDefenseMGT.PackedTextureImage.xml" />		
     </Includes>
 </AssetDeclaration>

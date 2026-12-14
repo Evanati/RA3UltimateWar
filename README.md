@@ -5,8 +5,8 @@ The mod primarily focuses on general skirmish/multiplayer gameplay dynamics, bal
 additional content, vanilla reversions, optimizations, and bug fixes. There has been given no consideration for the campaign, and thus there is
 no guarantee that it is functional. If you want a functioning campaign, either play vanilla RA3 or play KnightVVV's Remix mod (use the link below).
 
-Current version of RAWUW is v0.8. There will be no release before v1.0 to ensure quality. Documentation about important changes from Remix 0.3.7 
-will be provided here in the README with v1.0.
+Current version of RA3UW is v0.8. There will be no release before v1.0 to ensure quality. Documentation about important changes from vanilla RA3 
+and Remix 0.3.7 will be provided here in the README with v1.0.
 
 # Support KnightVVV (creator of Remix)
 Most credit goes to KnightVVV for providing the Remix base files.

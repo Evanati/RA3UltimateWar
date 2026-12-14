@@ -1644,7 +1644,7 @@
 					ParseCondStateType="PARSE_DEFAULT"
 					RetainSubObjects="false">
 					<Model
-						Name="JBDA_STEALTH_EFFECTS_CTR"
+						Name="JBDA_STEALTH_EFFECTS"
 						ExtraMesh="false" />
 				</ModelConditionState>
 			</ScriptedModelDraw>

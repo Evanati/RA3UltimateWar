@@ -12,7 +12,7 @@
 	<GameObject
 		id="SovietTransportAircraft"
 		inheritFrom="BaseVehicle"
-		KindOf="SELECTABLE VEHICLE AIRCRAFT TRANSPORT SCORE LINE_OF_SIGHT_IGNORES_BUILDINGS LEAVE_PARKING_ON_BUILD_COMPLETE CAN_BE_FAVORITE_UNIT CAN_CAST_REFLECTIONS"
+		KindOf="SELECTABLE CAN_ATTACK VEHICLE AIRCRAFT TRANSPORT SCORE LINE_OF_SIGHT_IGNORES_BUILDINGS LEAVE_PARKING_ON_BUILD_COMPLETE CAN_BE_FAVORITE_UNIT CAN_CAST_REFLECTIONS"
 		SelectPortrait="SovietTransportAircraftPortrait"
 		ButtonImage="SovietTransportAircraftButton"
 		Side="Soviet"
@@ -1216,7 +1216,7 @@
 					ConditionsYes="LOADED USER_9"
 					RetainSubObjects="false">
 					<Model 
-						Name="STA_LIGHT_RED_CTR"
+						Name="STA_LIGHT_RED"
 						ExtraMesh="false" />
 				</ModelConditionState>
 				
@@ -1225,7 +1225,7 @@
 					ConditionsYes="USER_9"
 					RetainSubObjects="false">
 					<Model 
-						Name="STA_LIGHT_GREEN_CTR"
+						Name="STA_LIGHT_GREEN"
 						ExtraMesh="false" />
 				</ModelConditionState>
 			</ScriptedModelDraw>
@@ -1307,7 +1307,7 @@
 				id="ModuleTag_TransportContain"
 				ObjectStatusOfContained="UNSELECTABLE NO_ATTACK"
 				ObjectStatusWhileContaining="CONTAINER_OCCUPIED CANNOT_LAND_AT_AIRFIELD"
-				ContainMax="15"
+				ContainMax="30"
 				AllowEnemiesInside="false"
 				AllowAlliesInside="true"
 				AllowNeutralInside="false"

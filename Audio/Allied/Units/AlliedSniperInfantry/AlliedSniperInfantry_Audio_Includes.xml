@@ -1,73 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-	<AudioFile 
-		id="Lynx_AMR_Firing" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\Lynx_AMR_Firing.wav" 
-		GUIPreset="Default" />
-	
-	<AudioFile 
-		id="AUSniper_VoiAtka" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiAtka.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiAtkb" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiAtkb.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiAtkc" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiAtkc.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiCrea" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiCrea.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiMova" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiMova.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiMovb" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiMovb.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiMovAtka" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiMovAtka.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiRetreaa" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiRetreaa.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiSela" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiSela.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiSelb" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiSelb.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiSelBata" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiSelBata.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiSelUndFira" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiSelUndFira.wav" 
-		GUIPreset="Default" />
-		
-	<AudioFile 
-		id="AUSniper_VoiSpea" 
-		File="AUDIO:Allied\Units\AlliedSniperInfantry\Sounds\AUSniper_VoiSpea.wav" 
-		GUIPreset="Default" />
+    <Includes>	
+		<!-- WAV -->
+		<Include type="all" source="AUDIO:Allied\Units\AlliedSniperInfantry\WAV\Lynx_AMR_Firing.AudioFile.xml" />
+    </Includes>
 </AssetDeclaration>

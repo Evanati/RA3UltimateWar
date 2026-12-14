@@ -8,7 +8,7 @@
 		
 		<AISpecialPowerInfo
 			Heuristic="TOGGLE"
-			Manager="MICRO_MANAGER"
+			Manager="MIRCO_MANAGER"
 			Location="Land"
 			Distance="50.0"
 			SearchRadius="100.0">
@@ -16,7 +16,6 @@
 			<ObjectFilter
 				Rule="ANY"
 				Relationship="ALLIES"
-				Alignment="NONE"
 				Include="INFANTRY"
 				StatusBitFlags="DAMAGED REALLYDAMAGED">
 				<ExcludeThing>SovietScoutVehicle</ExcludeThing>

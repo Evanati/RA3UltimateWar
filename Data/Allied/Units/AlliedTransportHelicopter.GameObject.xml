@@ -3,8 +3,9 @@
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xmlns:xai="uri:ea.com:eala:asset:instance"  xmlns:xi="http://www.w3.org/2001/XInclude">
 	<Includes>
 		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" />
-		<Include type="all" source="ART:Allied/Units/AlliedTransportHelicopter/AlliedTransportHelicopter_Art_Includes.xml" />		
 		<Include type="instance" source="DATA:Allied/Props/AlliedTransportHelicopter_Collapse.GameObject.xml" />
+		<Include type="all" source="ART:Allied/Units/AlliedTransportHelicopter/AlliedTransportHelicopter_Art_Includes.xml" />
+		
 		<!-- Base Object -->
 		<Include type="instance" source="DATA:BaseObjects/BaseVehicle.xml" />
 	</Includes>
@@ -64,7 +65,7 @@
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Model
-						Name="AUALLIEDTRANSPORTHELICOPTER_CTR" />
+						Name="AUALLIEDTRANSPORTHELICOPTER" />
 					<Turret
 						TurretNameKey="Bone_Turret"
 						TurretPitch="Bone_turret_pitch"
@@ -74,7 +75,7 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="REALLYDAMAGED">
 					<Model
-						Name="AUALLIEDTRANSPORTHELICOPTER_CTR" />
+						Name="AUALLIEDTRANSPORTHELICOPTER" />
 					<Texture
 						Original="AUAlliedTransportHelicopter"
 						New="AUAlliedTransportHelicopter_D" />
@@ -91,13 +92,13 @@
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="DYING">
 					<Model
-						Name="AUALLIEDTRANSPORTHELICOPTER_CTR" />
+						Name="AUALLIEDTRANSPORTHELICOPTER" />
 				</ModelConditionState>
 				<ModelConditionState
 					ParseCondStateType="PARSE_NORMAL"
 					ConditionsYes="FORMATION_PREVIEW">
 					<Model
-						Name="AUALLIEDTRANSPORTHELICOPTER_CTR" />
+						Name="AUALLIEDTRANSPORTHELICOPTER" />
 				</ModelConditionState>
 			</ScriptedModelDraw>
 			
