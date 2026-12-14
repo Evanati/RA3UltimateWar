@@ -18,7 +18,6 @@
 			value="30s" />
 	</Defines>
 
-	<!-- KindOf FS_FACTORY needed for AI to upgrade tech -->
 	<GameObject
 		id="AlliedOutPostUPG"
 		inheritFrom="BaseStructure"
@@ -622,6 +621,40 @@
 			
 			<FireWeaponWhenDead
 				id="ModuleTag_CatalystDeathWeapon" xai:joinAction="Remove" xmlns:xai="uri:ea.com:eala:asset:instance" />
+				
+			<!-- Needed for AI to upgrade structure without the FS_FACTORY KindOf -->
+			<SpecialPower
+				id="ModuleTag_AIUpgradeAlliedOutpostTech2"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech2"
+				AvailableAtStart="false"
+				UpdateModuleStartsAttack="false" />
+				
+			<SpecialPower
+				id="ModuleTag_AIUpgradeAlliedOutpostTech3"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech3"
+				AvailableAtStart="false"
+				UpdateModuleStartsAttack="false" />
+			
+			<StatusBitsUpgrade
+				id="ModuleTag_EnableAIStructureUpgrade"
+				StatusToSet="PLAYER_POWER_5">
+				<TriggeredBy>Upgrade_AIStructureUpgrader</TriggeredBy>
+			</StatusBitsUpgrade>
+
+			<GiveOrRestoreUpgradeSpecialPower
+				id="ModuleTag_ExecuteAIStructureUpgradeTech2"
+				Options="CHECK_PREVENT_CONDITIONS CHECK_CHAINED_COMMAND"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech2"
+				ChainedButton="Command_UpgradeAlliedOutpostTech2"
+				UpgradeToGive="Upgrade_AIStructureUpgraderDummy1" />
+				
+			<GiveOrRestoreUpgradeSpecialPower
+				id="ModuleTag_ExecuteAIStructureUpgradeTech3"
+				Options="CHECK_PREVENT_CONDITIONS CHECK_CHAINED_COMMAND"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech3"
+				ChainedButton="Command_UpgradeAlliedOutpostTech3"
+				UpgradeToGive="Upgrade_AIStructureUpgraderDummy2" />
+			<!-- Needed for AI to upgrade structure without the FS_FACTORY KindOf -->
 			
 			<CommandSetUpgrade
 				id="ModuleTag_CommandSetUpgrade"
@@ -820,7 +853,7 @@
 				
 			<LUAEventList
 				id="ModuleTag_LUAEventList"
-				EventListName="AlliedBarracksFunctions" />
+				EventListName="AlliedOutpostFunctions" />
 		</Behaviors>
 
 		<AI>

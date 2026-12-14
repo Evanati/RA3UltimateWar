@@ -13,12 +13,17 @@
 		
 		<GameDependency
 			ForbiddenModelConditions="DAMAGED REALLYDAMAGED">
+			<RequiredObject>AlliedRefinery</RequiredObject>
 			<ObjectFilter
 				Rule="ANY"
 				Relationship="SAME_PLAYER"
 				Include="STRUCTURE"
 				Exclude="NEUTRAL_TECH CIVILIAN_BUILDING"
 				StatusBitFlags="DAMAGED REALLYDAMAGED">
+				<IncludeThing>ArtilleryDome</IncludeThing>
+				<IncludeThing>BB_EuropeCoastalGun</IncludeThing>
+				<IncludeThing>DefensiveStructureTechStructure</IncludeThing>
+				<IncludeThing>FI_FloatingFortressMainGun</IncludeThing>
 				<ExcludeThing>AlliedWall</ExcludeThing>
 			</ObjectFilter>
 		</GameDependency>

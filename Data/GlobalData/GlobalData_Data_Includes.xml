@@ -39,6 +39,7 @@
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ToggleAlliedEngineerHeal.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_ToggleAUSniperGetDownSpecialPower.LogicCommand.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_UpgradeAlliedBaseDefense.LogicCommand.xml"/>
+		<Include type="all" source="DATA:GlobalData/LogicCommands/Command_UpgradeAlliedOutpost.LogicCommand.xml"/>
 	
 		<!-- Logic command sets -->
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedAirfieldCommandSet.LogicCommandSet.xml"/>
@@ -47,6 +48,7 @@
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedConstructionYardCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedNewCraneCommandSet.LogicCommandSet.xml"/>	
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedTransportHelicopterCommandSet.LogicCommandSet.xml"/>
+		<Include type="all" source="DATA:GlobalData/LogicCommandSets/AlliedOutpostCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/JapanConstructionYardCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/JapanNavalYardCommandSet.LogicCommandSet.xml"/>
 		<Include type="all" source="DATA:GlobalData/LogicCommandSets/JapanWarFactoryCommandSet.LogicCommandSet.xml"/>
@@ -57,6 +59,7 @@
 		
 		<!-- Special power templates -->
 		<Include type="all" source="DATA:GlobalData/SpecialPowerTemplates/SpecialPower_AIUpgradeAlliedBaseDefense.SpecialPowerTemplate.xml"/>
+		<Include type="all" source="DATA:GlobalData/SpecialPowerTemplates/SpecialPower_AIUpgradeAlliedOutpost.SpecialPowerTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/SpecialPowerTemplates/SpecialPower_SurveyorPackReplaceSelf.SpecialPowerTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/SpecialPowerTemplates/SpecialPower_ToggleAlliedEngineerHeal.SpecialPowerTemplate.xml"/>
 		<Include type="all" source="DATA:GlobalData/SpecialPowerTemplates/SpecialPower_ToggleAUSniperGetDown.SpecialPowerTemplate.xml"/>
