@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<SpecialPowerTemplate
+		id="SpecialPower_AIUpgradeAlliedOutpostTech2"
+		Flags="NEEDS_OBJECT_FILTER CAN_NOT_BE_SCRAMBLED"
+		RequiredConditions="PLAYER_POWER_5"
+		PreventConditions="WEAPON_UPGRADED_01 WEAPON_UPGRADED_02"
+		TargetType="NONE"
+		Money="0"
+		ReloadTime="120s"
+		WaypointModeTerminal="false">
+		
+		<GameDependency
+			ForbiddenModelConditions="DAMAGED REALLYDAMAGED">
+			<RequiredObject>AlliedPowerPlant</RequiredObject>
+			<RequiredObject>AlliedRefinery</RequiredObject>
+			<RequiredObject>AlliedAirfield</RequiredObject>
+			<RequiredObject>AlliedTechStructure</RequiredObject>
+			<ObjectFilter
+				Rule="NONE"
+				Relationship="SAME_PLAYER"
+				StatusBitFlagsExclude="DAMAGED REALLYDAMAGED">
+				<IncludeThing>AlliedConstructionYard</IncludeThing>
+				<IncludeThing>AlliedCrane</IncludeThing>
+			</ObjectFilter>
+		</GameDependency>
+	</SpecialPowerTemplate>
+	
+	<SpecialPowerTemplate
+		id="SpecialPower_AIUpgradeAlliedOutpostTech3"
+		Flags="NEEDS_OBJECT_FILTER CAN_NOT_BE_SCRAMBLED"
+		RequiredConditions="PLAYER_POWER_5 WEAPON_UPGRADED_01"
+		PreventConditions="WEAPON_UPGRADED_02"
+		TargetType="NONE"
+		Money="0"
+		ReloadTime="300s"
+		WaypointModeTerminal="false">
+		
+		<GameDependency
+			ForbiddenModelConditions="DAMAGED REALLYDAMAGED">
+			<RequiredObject>AlliedPowerPlant</RequiredObject>
+			<RequiredObject>AlliedRefinery</RequiredObject>
+			<RequiredObject>AlliedAirfield</RequiredObject>
+			<RequiredObject>AlliedTechStructure</RequiredObject>
+			<ObjectFilter
+				Rule="NONE"
+				Relationship="SAME_PLAYER"
+				StatusBitFlagsExclude="DAMAGED REALLYDAMAGED">
+				<IncludeThing>AlliedConstructionYard</IncludeThing>
+				<IncludeThing>AlliedCrane</IncludeThing>
+			</ObjectFilter>
+		</GameDependency>
+	</SpecialPowerTemplate>
+</AssetDeclaration>

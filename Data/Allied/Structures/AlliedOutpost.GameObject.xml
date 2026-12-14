@@ -17,7 +17,6 @@
 		<Define name="ALLIED_OUTPOST_LOCAL_UNPACK_TIME" value="30s" />
 	</Defines>	
 	
-	<!-- KindOf FS_FACTORY needed for AI to upgrade tech -->
 	<GameObject
 		id="AlliedOutpost"
 		inheritFrom="BaseStructure"
@@ -27,7 +26,7 @@
 		EditorSorting="STRUCTURE"
 		BuildTime="30"
 		CommandSet="AlliedOutpostCommandSet"
-		KindOf="+OUTPOST +FS_FACTORY +ACTIVATE_AFTER_UNPACK +IGNORE_FOR_VICTORY"
+		KindOf="+OUTPOST +ACTIVATE_AFTER_UNPACK +IGNORE_FOR_VICTORY"
 		RadarPriority="STRUCTURE"
 		PlacementViewAngle="225d"
 		BuildPlacementTypeFlag="OTHER_STRUCTURE"
@@ -291,7 +290,47 @@
 				id="ModuleTag_Die">
 				<DieMuxData
 					DeathTypes="ALL" />
-			</DestroyDie>	
+			</DestroyDie>
+			
+			<!-- Needed for AI to upgrade structure without the FS_FACTORY KindOf -->
+			<SpecialPower
+				id="ModuleTag_AIUpgradeAlliedOutpostTech2"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech2"
+				AvailableAtStart="false"
+				UpdateModuleStartsAttack="false" />
+				
+			<SpecialPower
+				id="ModuleTag_AIUpgradeAlliedOutpostTech3"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech3"
+				AvailableAtStart="false"
+				UpdateModuleStartsAttack="false" />
+			
+			<StatusBitsUpgrade
+				id="ModuleTag_EnableAIStructureUpgrade"
+				StatusToSet="PLAYER_POWER_5">
+				<TriggeredBy>Upgrade_AIStructureUpgrader</TriggeredBy>
+			</StatusBitsUpgrade>
+
+			<GiveOrRestoreUpgradeSpecialPower
+				id="ModuleTag_ExecuteAIStructureUpgradeTech2"
+				Options="CHECK_PREVENT_CONDITIONS CHECK_CHAINED_COMMAND"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech2"
+				ChainedButton="Command_UpgradeAlliedOutpostTech2"
+				UpgradeToGive="Upgrade_AIStructureUpgraderDummy1" />
+				
+			<GiveOrRestoreUpgradeSpecialPower
+				id="ModuleTag_ExecuteAIStructureUpgradeTech3"
+				Options="CHECK_PREVENT_CONDITIONS CHECK_CHAINED_COMMAND"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech3"
+				ChainedButton="Command_UpgradeAlliedOutpostTech3"
+				UpgradeToGive="Upgrade_AIStructureUpgraderDummy2" />
+			<!-- Needed for AI to upgrade structure without the FS_FACTORY KindOf -->
+			
+			<CommandSetUpgrade
+				id="ModuleTag_CommandSetUpgrade"
+				CommandSet="AlliedOutpostCommandSetTech2">
+				<TriggeredBy>Upgrade_AlliedTech2</TriggeredBy>
+			</CommandSetUpgrade>
 			
 			<TechUpgrade
 				id="ModuleTag_TechUpgrade_Tech3"
@@ -361,14 +400,7 @@
 				id="ModuleTag_UpgradeProductionUpdate"
 				Type="UPGRADE"
 				MaxQueueEntries="1" />
-			<CommandSetUpgrade
-				id="ModuleTag_CommandSetUpgrade"
-				CommandSet="AlliedOutpostCommandSetTech2">
-				<TriggeredBy>Upgrade_AlliedTech2</TriggeredBy>
-			</CommandSetUpgrade>
-			<LUAEventList
-				id="ModuleTag_LUAEventList"
-				EventListName="AlliedBarracksFunctions" />			
+			
 			<xi:include
 				href="DATA:Includes/GenericBuildingRepair.xml" />
 			<xi:include
@@ -380,7 +412,11 @@
 			<xi:include
 				href="DATA:Includes/InfiltratorContainVision.xml" />				
 			<xi:include
-				href="DATA:Includes/InfiltratorContainRadarFreeze.xml" />				
+				href="DATA:Includes/InfiltratorContainRadarFreeze.xml" />	
+
+			<LUAEventList
+				id="ModuleTag_LUAEventList"
+				EventListName="AlliedOutpostFunctions" />				
 		</Behaviors>
 		<AI>
 			<AIUpdate

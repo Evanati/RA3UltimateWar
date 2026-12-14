@@ -4,11 +4,13 @@
     <Includes>
 		<!-- Button single state data -->
 		<Include type="all" source="DATA:UI/ButtonSingleStateData/ButtonState_AlliedBaseDefenseUpgrade.ButtonSingleStateData.xml"/>
+		<Include type="all" source="DATA:UI/ButtonSingleStateData/ButtonState_AlliedOutpostUpgrade.ButtonSingleStateData.xml"/>
 		<Include type="all" source="DATA:UI/ButtonSingleStateData/ButtonState_AlliedTransportHelicopterEvacuate.ButtonSingleStateData.xml"/>
 		<Include type="all" source="DATA:UI/ButtonSingleStateData/ButtonState_SovietTransportAircraftEvacuate.ButtonSingleStateData.xml"/>
 	
 		<!-- Unit ability button templates -->
 		<Include type="all" source="DATA:UI/UnitAbilityButtonTemplates/Button_AlliedBaseDefenseUpgrade.UnitAbilityButtonTemplate.xml"/>
+		<Include type="all" source="DATA:UI/UnitAbilityButtonTemplates/Button_AlliedOutpostUpgrade.UnitAbilityButtonTemplate.xml"/>
 		<Include type="all" source="DATA:UI/UnitAbilityButtonTemplates/Button_AlliedTransportHelicopterEvacuate.UnitAbilityButtonTemplate.xml"/>
 		<Include type="all" source="DATA:UI/UnitAbilityButtonTemplates/Button_SovietTransportAircraftEvacuate.UnitAbilityButtonTemplate.xml"/>
     </Includes>

@@ -1673,3 +1673,18 @@ function OnAlliedBaseDefenseMGTCreated(self)
 	ObjectGrantUpgrade( self, "Uprade_IFV_MachineGun" )
 	
 end
+
+function OnAlliedOutpostBuildingDone(self)
+
+	ObjectHideSubObjectPermanently( self, "Upgrade_02", true )
+	ObjectHideSubObjectPermanently( self, "Upgrade_03", true )
+	
+	local team = ObjectTeamName(self)
+	
+	if strfind(team, "Skirmish") ~= nil then
+	
+		ObjectGrantUpgrade( self, "Upgrade_AIStructureUpgrader" ) -- needed for AI to upgrade this structure
+		
+	end
+	
+end

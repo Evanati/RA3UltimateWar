@@ -707,10 +707,10 @@
 
 			<GiveOrRestoreUpgradeSpecialPower
 				id="ModuleTag_ExecuteAIStructureUpgrade"
-				Options="CHECK_PREVENT_CONDITIONS CHECK_SPECIALPOWER_REQUIREMENTS_DURING_UPDATE CHECK_CHAINED_COMMAND"
+				Options="CHECK_PREVENT_CONDITIONS CHECK_CHAINED_COMMAND"
 				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedBaseDefense"
 				ChainedButton="Command_UpgradeAlliedBaseDefense"
-				UpgradeToGive="Upgrade_AIStructureUpgraderDummy" />
+				UpgradeToGive="Upgrade_AIStructureUpgraderDummy1" />
 			<!-- Needed for AI to upgrade structure without the FS_FACTORY KindOf -->
 
 			<LevelUpUpgrade

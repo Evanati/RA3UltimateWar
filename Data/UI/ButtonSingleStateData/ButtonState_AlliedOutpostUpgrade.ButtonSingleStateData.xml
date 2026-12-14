@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<ButtonSingleStateData
+		id="ButtonState_AlliedOutpostUpgradeTech2">
+		<State
+			Image="AUA_Clearance_Upgrade1"
+			Title="NAME:UpgradeAlliedTech2"
+			Description="DESCRIPTION:UpgradeAlliedTech2" />
+	</ButtonSingleStateData>
+	
+	<ButtonSingleStateData
+		id="ButtonState_AlliedOutpostUpgradeTech3">
+		<State
+			Image="AUA_Clearance_Upgrade2"
+			Title="NAME:UpgradeAlliedTech3"
+			Description="DESCRIPTION:UpgradeAlliedTech3" />
+	</ButtonSingleStateData>
+</AssetDeclaration>

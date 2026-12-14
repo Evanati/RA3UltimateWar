@@ -9,7 +9,14 @@
 		BuildCost="0" />
 		
 	<UpgradeTemplate
-		id="Upgrade_AIStructureUpgraderDummy"
+		id="Upgrade_AIStructureUpgraderDummy1"
+		Options="OBJECT_UPGRADE_PROJECTED"
+		Type="OBJECT"
+		BuildTime="0s"
+		BuildCost="0" />
+		
+	<UpgradeTemplate
+		id="Upgrade_AIStructureUpgraderDummy2"
 		Options="OBJECT_UPGRADE_PROJECTED"
 		Type="OBJECT"
 		BuildTime="0s"

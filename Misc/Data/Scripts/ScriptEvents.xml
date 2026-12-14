@@ -1168,6 +1168,10 @@
 		<EventHandler EventName="OnCreated"	ScriptFunctionName="OnAlliedBaseDefenseMGTCreated" DebugSingleStep="false"/>		
 	</EventList>
 	
+	<EventList Name="AlliedOutpostFunctions" Inherit="BaseScriptFunctions">		
+		<EventHandler EventName="BuildingDone"	ScriptFunctionName="OnAlliedOutpostBuildingDone" DebugSingleStep="false"/>		
+	</EventList>
+	
 	<EventList Name="JapanBaseDefenseAdvancedFunctions" Inherit="BaseScriptFunctions">		
 		<EventHandler EventName="BuildingDone"	ScriptFunctionName="OnBCStealthDetect" DebugSingleStep="false"/>		
 	</EventList>
