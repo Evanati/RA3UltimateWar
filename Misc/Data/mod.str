@@ -3785,7 +3785,7 @@
 	End
 	
 	Desc:SovietTransportAircraft
-		"Enormous unit transport aircraft. This flying monstrosity is able to carry upwards of 30 troops or 6 vehicles, and can provide emergency repair to nearby vehicles."
+		"Enormous unit transport aircraft. This flying monstrosity is able to carry 10 troops and 3 vehicles at the same time, and can provide emergency repair to nearby vehicles."
 	End	
 	
 	Type:SovietTransportAircraft
