@@ -2,7 +2,9 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<AIStrategicStateDefinition
-		id="AlliedNavalOutpostExpansionBase">
+		id="AlliedNavalOutpostExpansionBase"
+		MaxRunningCopies="1"
+		MaxTargets="1">
 		
 		<Heuristic>
 			<OpeningMoveHeuristic 

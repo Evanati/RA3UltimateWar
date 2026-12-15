@@ -16,7 +16,6 @@
 			<ObjectFilter
 				Rule="ANY"
 				Relationship="ALLIES"
-				Alignment="NONE"
 				Include="INFANTRY"
 				StatusBitFlags="DAMAGED REALLYDAMAGED">
 				<ExcludeThing>SovietScoutVehicle</ExcludeThing>

@@ -14,7 +14,6 @@
 		<Cmd>Command_ConstructSovietAirFieldTechStructure</Cmd>
 		<Cmd>Command_ConstructSovietCrane</Cmd>
 		<Cmd>Command_ConstructSovietWall</Cmd>
-		<Cmd>Command_PackSovietMCV</Cmd>
 		<Cmd>Command_ConstructSovietBunker</Cmd>
 		<Cmd>Command_ConstructSovietBaseDefenseGround</Cmd>
 		<Cmd>Command_ConstructSovietBaseDefenseAir</Cmd>
@@ -23,5 +22,6 @@
 		<Cmd>Command_ConstructSovietSuperWeapon</Cmd>
 		<Cmd>Command_ConstructSovietSuperWeaponAdvanced</Cmd>
 		<Cmd>Command_ConstructSAVV4Building</Cmd>
+		<Cmd>Command_PackSovietMCV</Cmd>
 	</LogicCommandSet>
 </AssetDeclaration>

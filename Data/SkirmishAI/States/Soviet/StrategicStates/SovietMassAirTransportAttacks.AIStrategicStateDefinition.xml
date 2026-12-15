@@ -9,6 +9,9 @@
 		<Heuristic>
 			<OpeningMoveHeuristic
 				Complete="true" />
+			<IncomeAdvantageHeuristic
+				Value="0.1"
+				Above="false" />
 			<ObjectOfTypeExistsHeuristic
 				Location="Land Water"
 				PassIfExists="true">
@@ -18,14 +21,92 @@
 					<IncludeThing>SovietAirfield</IncludeThing>
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
+			<EnemyNearbyHeuristic 
+				Distance="2000.0" 
+				EnemyNearby="false"
+				MinEnemyValue="7500">
+				<EnemyFilter
+					Rule="ANY"
+					Relationship="ENEMIES"
+					Include="CAN_ATTACK"
+					Exclude="IGNORES_SELECT_ALL INFILTRATOR"
+					StatusBitFlagsExclude="SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
+				</EnemyFilter>
+			</EnemyNearbyHeuristic>
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechStructureLandHeuristic" 
+			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyVeterancyTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyAircraftHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyVehicleHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyShipHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyInfantryHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyRadarTechStructureHeuristic" 
+			Priority="7"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyPowerTechStructureHeuristic" 
+			Priority="7"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyControlTechStructureHeuristic" 
+			Priority="7"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyResidualTechStructureHeuristic" 
+			Priority="6"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			Priority="4"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
+			Priority="3"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
+			Priority="2"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="SovietLightAttackByMassAirTransportOfUnits" 
-			Tactic="SimpleAttack" 
+			Tactic="FlankAttack" 
 			Targetless="false"
 			Difficulty="MEDIUM HARD BRUTAL"
 			UpdateTime="1s"
@@ -34,42 +115,42 @@
 			EndIfStateTurnsOff="false"
 			EndBehavior="DISBAND">
 			<TeamTemplate 
-				MinUnits="5" 
-				MaxUnits="15"
+				MinUnits="4" 
+				MaxUnits="14"
 				RegisteredObjectSet="UNITS"
 				IncludeKindOf="CAN_ATTACK" 
 				ExcludeKindOf="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
-				RequireCanAttackTarget="true"
+				RequireCanAttackTarget="false"
 				AllowedLocomotorTypes="LAND AIR"
 				DistanceSortPoint="HOME_BASE"
 				SortByDistance="true"
-				Priority="STANDARD" 
-				ReleaseType="RELEASE_TO_PRIORITY"
+				Priority="HIGH" 
+				ReleaseType="NEVER_RELEASE"
 				MicroManager="StandardMicroManager">
 				<CreateUnits 
 					UnitName="SovietAntiInfantryInfantry" 
 					MinUnits="0" 
-					MaxUnits="5" />
+					MaxUnits="3" />
 				<CreateUnits 
 					UnitName="SovietAntiVehicleInfantry" 
 					MinUnits="0" 
-					MaxUnits="8" />
+					MaxUnits="6" />
 				<CreateUnits 
 					UnitName="SovietScoutVehicle" 
 					MinUnits="0" 
-					MaxUnits="2" />
+					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietAntiInfantryVehicle" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
-					UnitName="SovietAntiVehicleVehicleTech1" 
+					UnitName="SovietHeavyWalkerVehicle" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
-					UnitName="SovietAntiVehicleVehicleTech2" 
+					UnitName="SovietAntiVehicleVehicleTech1" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
@@ -96,6 +177,12 @@
 		<Heuristic>
 			<OpeningMoveHeuristic
 				Complete="true" />
+			<IncomeAdvantageHeuristic
+				Value="0.1"
+				Above="true" />
+			<IncomeAdvantageHeuristic
+				Value="0.3"
+				Above="false" />
 			<ObjectOfTypeExistsHeuristic
 				Location="Land Water"
 				PassIfExists="true">
@@ -105,14 +192,92 @@
 					<IncludeThing>SovietAirfield</IncludeThing>
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
+			<EnemyNearbyHeuristic 
+				Distance="2000.0" 
+				EnemyNearby="false"
+				MinEnemyValue="7500">
+				<EnemyFilter
+					Rule="ANY"
+					Relationship="ENEMIES"
+					Include="CAN_ATTACK"
+					Exclude="IGNORES_SELECT_ALL INFILTRATOR"
+					StatusBitFlagsExclude="SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
+				</EnemyFilter>
+			</EnemyNearbyHeuristic>
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechStructureLandHeuristic" 
+			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyVeterancyTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyAircraftHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyVehicleHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyShipHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyInfantryHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyRadarTechStructureHeuristic" 
+			Priority="7"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyPowerTechStructureHeuristic" 
+			Priority="7"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyControlTechStructureHeuristic" 
+			Priority="7"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyResidualTechStructureHeuristic" 
+			Priority="6"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			Priority="4"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
+			Priority="3"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
+			Priority="2"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="SovietMediumAttackByMassAirTransportOfUnits" 
-			Tactic="SimpleAttack" 
+			Tactic="FlankAttack" 
 			Targetless="false"
 			Difficulty="HARD BRUTAL"
 			UpdateTime="1s"
@@ -121,42 +286,42 @@
 			EndIfStateTurnsOff="false"
 			EndBehavior="DISBAND">
 			<TeamTemplate 
-				MinUnits="5" 
-				MaxUnits="15"
+				MinUnits="4" 
+				MaxUnits="14"
 				RegisteredObjectSet="UNITS"
 				IncludeKindOf="CAN_ATTACK" 
 				ExcludeKindOf="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
-				RequireCanAttackTarget="true"
+				RequireCanAttackTarget="false"
 				AllowedLocomotorTypes="LAND AIR"
 				DistanceSortPoint="HOME_BASE"
 				SortByDistance="true"
-				Priority="STANDARD" 
-				ReleaseType="RELEASE_TO_PRIORITY"
+				Priority="HIGH" 
+				ReleaseType="NEVER_RELEASE"
 				MicroManager="StandardMicroManager">
 				<CreateUnits 
 					UnitName="SovietAntiVehicleInfantry" 
 					MinUnits="0" 
-					MaxUnits="7" />
+					MaxUnits="5" />
 				<CreateUnits 
-					UnitName="SovietScoutVehicle" 
+					UnitName="SovietDesolatorInfantry" 
+					MinUnits="0" 
+					MaxUnits="2" />
+				<CreateUnits 
+					UnitName="SovietAntiVehicleInfantryTech3" 
 					MinUnits="0" 
 					MaxUnits="3" />
-				<CreateUnits 
-					UnitName="SovietAntiInfantryVehicle" 
-					MinUnits="0" 
-					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietGrinderVehicle" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
-					UnitName="SovietAntiVehicleVehicleTech1" 
+					UnitName="SovietAntiVehicleVehicleTech2" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
-					UnitName="SovietAntiVehicleVehicleTech2" 
+					UnitName="SovietAntiVehicleVehicleTech3" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
@@ -183,6 +348,9 @@
 		<Heuristic>
 			<OpeningMoveHeuristic
 				Complete="true" />
+			<IncomeAdvantageHeuristic
+				Value="0.3"
+				Above="true" />
 			<ObjectOfTypeExistsHeuristic
 				Location="Land Water"
 				PassIfExists="true">
@@ -192,14 +360,92 @@
 					<IncludeThing>SovietAirfield</IncludeThing>
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
+			<EnemyNearbyHeuristic 
+				Distance="2000.0" 
+				EnemyNearby="false"
+				MinEnemyValue="7500">
+				<EnemyFilter
+					Rule="ANY"
+					Relationship="ENEMIES"
+					Include="CAN_ATTACK"
+					Exclude="IGNORES_SELECT_ALL INFILTRATOR"
+					StatusBitFlagsExclude="SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN">
+				</EnemyFilter>
+			</EnemyNearbyHeuristic>
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechStructureLandHeuristic" 
+			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyVeterancyTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyAircraftHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyVehicleHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyShipHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyInfantryHealTechStructureHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyRadarTechStructureHeuristic" 
+			Priority="7"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyPowerTechStructureHeuristic" 
+			Priority="7"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyControlTechStructureHeuristic" 
+			Priority="7"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyResidualTechStructureHeuristic" 
+			Priority="6"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			Priority="4"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
+			Priority="3"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
+			Priority="2"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="SovietHeavyAttackByMassAirTransportOfUnits" 
-			Tactic="SimpleAttack" 
+			Tactic="FlankAttack" 
 			Targetless="false"
 			Difficulty="BRUTAL"
 			UpdateTime="1s"
@@ -208,30 +454,34 @@
 			EndIfStateTurnsOff="false"
 			EndBehavior="DISBAND">
 			<TeamTemplate 
-				MinUnits="5" 
-				MaxUnits="15"
+				MinUnits="4" 
+				MaxUnits="14"
 				RegisteredObjectSet="UNITS"
 				IncludeKindOf="CAN_ATTACK" 
 				ExcludeKindOf="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
 				AlwaysRecruit="false"
 				AllowRecruitUnitsInCombat="false"
-				RequireCanAttackTarget="true"
+				RequireCanAttackTarget="false"
 				AllowedLocomotorTypes="LAND AIR"
 				DistanceSortPoint="HOME_BASE"
 				SortByDistance="true"
-				Priority="STANDARD" 
-				ReleaseType="RELEASE_TO_PRIORITY"
+				Priority="HIGH" 
+				ReleaseType="NEVER_RELEASE"
 				MicroManager="StandardMicroManager">
 				<CreateUnits 
 					UnitName="SovietAntiVehicleInfantry" 
 					MinUnits="0" 
-					MaxUnits="7" />
+					MaxUnits="5" />
 				<CreateUnits 
 					UnitName="SovietAntiVehicleInfantryTech3" 
 					MinUnits="0" 
-					MaxUnits="3" />
+					MaxUnits="4" />
 				<CreateUnits 
-					UnitName="SovietHeavyWalkerVehicle" 
+					UnitName="SovietCommandoTech1" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietAntiStructureVehicle" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
@@ -239,11 +489,7 @@
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
-					UnitName="SovietAntiVehicleVehicleTech3" 
-					MinUnits="0" 
-					MaxUnits="1" />
-				<CreateUnits 
-					UnitName="SovietStructureVehicle" 
+					UnitName="SAAV4" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 

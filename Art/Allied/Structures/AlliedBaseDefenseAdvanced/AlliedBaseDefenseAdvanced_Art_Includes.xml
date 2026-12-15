@@ -2,10 +2,8 @@
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <Includes>
-		<!-- Containers -->
-		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseAdvanced/Containers/ABDA_STEALTH_EFFECTS_CTR.w3x" />
-		
-		<!-- Hierarchies -->
-		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseAdvanced/Hierarchies/ABDA_STEALTH_EFFECTS_HRC.w3x" />
+		<!-- W3X -->
+		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseAdvanced/W3X/Containers/ABDA_STEALTH_EFFECTS.w3x" />
+		<Include type="all" source="ART:Allied/Structures/AlliedBaseDefenseAdvanced/W3X/Hierarchies/ABDA_STEALTH_EFFECTS.w3x" />
     </Includes>
 </AssetDeclaration>

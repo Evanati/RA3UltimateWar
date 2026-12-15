@@ -23,7 +23,7 @@
 				<ModelConditionState
 					ParseCondStateType="PARSE_DEFAULT">
 					<Model
-						Name="AUALLIEDTRANSPORTHELICOPTER_COL_CTR"/>
+						Name="AUALLIEDTRANSPORTHELICOPTER_COL"/>
 					<Texture
 						Original="AUAlliedTransportHelicopter"
 						New="AUAlliedTransportHelicopter_D" />

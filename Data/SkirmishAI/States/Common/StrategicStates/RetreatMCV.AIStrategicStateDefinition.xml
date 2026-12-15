@@ -4,7 +4,6 @@
 	<AIStrategicStateDefinition
 		id="RetreatMCVOnLand"
 		MaxRunningCopies="1"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>
@@ -108,7 +107,6 @@
 	<AIStrategicStateDefinition
 		id="RetreatMCVOnWater"
 		MaxRunningCopies="1"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>

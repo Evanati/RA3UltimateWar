@@ -9,7 +9,6 @@
 		<AISpecialPowerInfo
 			Heuristic="TOGGLE"
 			Manager="MICRO_MANAGER"
-			Location="Land"
-			UseToCounterGarrison="true" />
+			Location="Land" />
 	</LogicCommand>
 </AssetDeclaration>

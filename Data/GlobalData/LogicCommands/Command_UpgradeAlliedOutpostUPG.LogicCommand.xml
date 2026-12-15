@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<LogicCommand
+		id="Command_UpgradeAlliedOutpostUPGTech2"
+		Type="OBJECT_UPGRADE">
+		<Upgrade>Upgrade_AlliedTech2</Upgrade>
+	</LogicCommand>
+	
+	<LogicCommand
+		id="Command_UpgradeAlliedOutpostUPGTech3"
+		Type="OBJECT_UPGRADE">
+		<Upgrade>Upgrade_AlliedTech3</Upgrade>
+	</LogicCommand>
+	
+	<LogicCommand
+		id="Command_AIUpgradeAlliedOutpostUPGTech2"
+		Type="SPECIAL_POWER">
+		<SpecialPower>SpecialPower_AIUpgradeAlliedOutpostUPGTech2</SpecialPower>
+		
+		<AISpecialPowerInfo
+			Heuristic="UPGRADE"
+			Manager="SKIRMISH_AI" />
+	</LogicCommand>
+	
+	<LogicCommand
+		id="Command_AIUpgradeAlliedOutpostUPGTech3"
+		Type="SPECIAL_POWER">
+		<SpecialPower>SpecialPower_AIUpgradeAlliedOutpostUPGTech3</SpecialPower>
+		
+		<AISpecialPowerInfo
+			Heuristic="UPGRADE"
+			Manager="SKIRMISH_AI" />
+	</LogicCommand>
+</AssetDeclaration>

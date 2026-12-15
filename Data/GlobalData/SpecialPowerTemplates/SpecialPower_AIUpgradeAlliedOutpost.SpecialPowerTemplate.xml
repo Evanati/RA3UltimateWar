@@ -8,7 +8,7 @@
 		PreventConditions="WEAPON_UPGRADED_01 WEAPON_UPGRADED_02"
 		TargetType="NONE"
 		Money="0"
-		ReloadTime="120s"
+		ReloadTime="180s"
 		WaypointModeTerminal="false">
 		
 		<GameDependency
@@ -34,7 +34,7 @@
 		PreventConditions="WEAPON_UPGRADED_02"
 		TargetType="NONE"
 		Money="0"
-		ReloadTime="300s"
+		ReloadTime="360s"
 		WaypointModeTerminal="false">
 		
 		<GameDependency

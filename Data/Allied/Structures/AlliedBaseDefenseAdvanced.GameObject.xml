@@ -657,7 +657,7 @@
 					ParseCondStateType="PARSE_DEFAULT"
 					RetainSubObjects="false">
 					<Model
-						Name="ABDA_STEALTH_EFFECTS_CTR"
+						Name="ABDA_STEALTH_EFFECTS"
 						ExtraMesh="false" />
 				</ModelConditionState>
 			</ScriptedModelDraw>

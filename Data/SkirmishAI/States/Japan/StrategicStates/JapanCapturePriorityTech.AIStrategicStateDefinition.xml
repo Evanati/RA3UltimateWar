@@ -4,7 +4,6 @@
 	<AIStrategicStateDefinition
 		id="JapanCaptureHighPriorityTech"
 		MaxRunningCopies="2"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>
@@ -73,7 +72,6 @@
 	<AIStrategicStateDefinition
 		id="JapanCaptureMediumPriorityTech"
 		MaxRunningCopies="2"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>
@@ -151,7 +149,6 @@
 	<AIStrategicStateDefinition
 		id="JapanCaptureLowPriorityTech"
 		MaxRunningCopies="2"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>

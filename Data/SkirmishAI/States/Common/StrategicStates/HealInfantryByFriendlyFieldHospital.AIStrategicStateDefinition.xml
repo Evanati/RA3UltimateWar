@@ -4,7 +4,6 @@
 	<AIStrategicStateDefinition
 		id="HealInfantryByFriendlyFieldHospital"
 		MaxRunningCopies="10"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>
@@ -58,7 +57,7 @@
 				RegisteredObjectSet="SKIRMISH_AI_NORMAL_COMBAT_UNITS"
 				IncludeKindOf="INFANTRY" 
 				Priority="STANDARD" 
-				ReleaseType="ALWAYS_RELEASE" 
+				ReleaseType="RELEASE_TO_PRIORITY" 
 				AlwaysRecruit="true"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"

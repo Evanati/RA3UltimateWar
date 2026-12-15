@@ -30,7 +30,7 @@
 		EditorSorting="STRUCTURE"
 		UnitCategory="STRUCTURE"
 		BuildTime="30"
-		CommandSet="AlliedOutpostCommandSet"
+		CommandSet="AlliedOutpostUPGCommandSet"
 		RadarPriority="STRUCTURE"
 		PathPriority="25"
 		SubGroupPriority="500"
@@ -624,14 +624,14 @@
 				
 			<!-- Needed for AI to upgrade structure without the FS_FACTORY KindOf -->
 			<SpecialPower
-				id="ModuleTag_AIUpgradeAlliedOutpostTech2"
-				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech2"
+				id="ModuleTag_AIUpgradeAlliedOutpostUPGTech2"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostUPGTech2"
 				AvailableAtStart="false"
 				UpdateModuleStartsAttack="false" />
 				
 			<SpecialPower
-				id="ModuleTag_AIUpgradeAlliedOutpostTech3"
-				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech3"
+				id="ModuleTag_AIUpgradeAlliedOutpostUPGTech3"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostUPGTech3"
 				AvailableAtStart="false"
 				UpdateModuleStartsAttack="false" />
 			
@@ -644,21 +644,21 @@
 			<GiveOrRestoreUpgradeSpecialPower
 				id="ModuleTag_ExecuteAIStructureUpgradeTech2"
 				Options="CHECK_PREVENT_CONDITIONS CHECK_CHAINED_COMMAND"
-				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech2"
-				ChainedButton="Command_UpgradeAlliedOutpostTech2"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostUPGTech2"
+				ChainedButton="Command_UpgradeAlliedOutpostUPGTech2"
 				UpgradeToGive="Upgrade_AIStructureUpgraderDummy1" />
 				
 			<GiveOrRestoreUpgradeSpecialPower
 				id="ModuleTag_ExecuteAIStructureUpgradeTech3"
 				Options="CHECK_PREVENT_CONDITIONS CHECK_CHAINED_COMMAND"
-				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostTech3"
-				ChainedButton="Command_UpgradeAlliedOutpostTech3"
+				SpecialPowerTemplate="SpecialPower_AIUpgradeAlliedOutpostUPGTech3"
+				ChainedButton="Command_UpgradeAlliedOutpostUPGTech3"
 				UpgradeToGive="Upgrade_AIStructureUpgraderDummy2" />
 			<!-- Needed for AI to upgrade structure without the FS_FACTORY KindOf -->
 			
 			<CommandSetUpgrade
 				id="ModuleTag_CommandSetUpgrade"
-				CommandSet="AlliedOutpostCommandSetTech2">
+				CommandSet="AlliedOutpostUPGCommandSetTech2">
 				<TriggeredBy>Upgrade_AlliedTech2</TriggeredBy>
 			</CommandSetUpgrade>
 			

@@ -332,22 +332,26 @@
 		<Sound>SUIronWing_VoiUnloadd</Sound>
 	</AudioEvent>
 	
-	<Multisound id="SOV_TransportAircraft_VoiceSelectBattleMS">
+	<Multisound 
+		id="SOV_TransportAircraft_VoiceSelectBattleMS">
 		<Subsound>SOV_Hind_Select</Subsound>
 		<Subsound>SOV_TransportAircraft_VoiceSelectBattle</Subsound>
 	</Multisound>
 	
-	<Multisound id="SOV_TransportAircraft_VoiceSelectMS">
+	<Multisound 
+		id="SOV_TransportAircraft_VoiceSelectMS">
 		<Subsound>SOV_Hind_Select</Subsound>
 		<Subsound>SOV_TransportAircraft_VoiceSelect</Subsound>
 	</Multisound>
 	
-	<Multisound id="SOV_TransportAircraft_VoiceSelectUnderFireMS">
+	<Multisound 
+		id="SOV_TransportAircraft_VoiceSelectUnderFireMS">
 		<Subsound>SOV_Hind_Select</Subsound>
 		<Subsound>SOV_TransportAircraft_VoiceSelectUnderFire</Subsound>
 	</Multisound>
 	
-	<Multisound id="SOV_TransportAircraft_VoiceSpMS">
+	<Multisound 
+		id="SOV_TransportAircraft_VoiceSpMS">
 		<Subsound>SOV_Hind_Select</Subsound>
 		<Subsound>SOV_TransportAircraft_VoiceSp</Subsound>
 	</Multisound>
