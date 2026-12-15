@@ -4,7 +4,6 @@
 	<AIStrategicStateDefinition
 		id="RepairVehicleByFriendlyRepairTurretLand"
 		MaxRunningCopies="10"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>
@@ -59,7 +58,7 @@
 				IncludeKindOf="VEHICLE" 
 				ExcludeKindOf="AIRCRAFT SHIP"
 				Priority="STANDARD" 
-				ReleaseType="ALWAYS_RELEASE" 
+				ReleaseType="RELEASE_TO_PRIORITY" 
 				AlwaysRecruit="true"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"
@@ -84,7 +83,6 @@
 	<AIStrategicStateDefinition
 		id="RepairVehicleByFriendlyRepairTurretWater"
 		MaxRunningCopies="10"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>
@@ -139,7 +137,7 @@
 				IncludeKindOf="AMPHIBIOUS SHIP" 
 				ExcludeKindOf="AIRCRAFT INFANTRY"
 				Priority="STANDARD" 
-				ReleaseType="ALWAYS_RELEASE" 
+				ReleaseType="RELEASE_TO_PRIORITY" 
 				AlwaysRecruit="true"
 				AllowRecruitUnitsInCombat="false"
 				RequireCanAttackTarget="false"

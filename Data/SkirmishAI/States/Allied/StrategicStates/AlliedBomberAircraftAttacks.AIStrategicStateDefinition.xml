@@ -4,7 +4,6 @@
 	<AIStrategicStateDefinition
 		id="AlliedBomberAircraftOffensiveAttack"
 		MaxRunningCopies="4"
-		MaxInactiveCopies="1"
 		MaxTargets="2">
 		
 		<Heuristic>
@@ -44,19 +43,19 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
-			Priority="10"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
-			Priority="10"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyVeterancyTechStructureHeuristic" 
-			Priority="10"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyAircraftHealTechStructureHeuristic" 
-			Priority="9"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyVehicleHealTechStructureHeuristic" 
-			Priority="9"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyShipHealTechStructureHeuristic" 
 			Priority="8"/>
@@ -153,7 +152,6 @@
 	<AIStrategicStateDefinition
 		id="AlliedBomberAircraftDefensiveAttack"
 		MaxRunningCopies="2"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>
@@ -251,7 +249,6 @@
 	<AIStrategicStateDefinition
 		id="AlliedBomberAircraftStealthOffensiveAttack"
 		MaxRunningCopies="4"
-		MaxInactiveCopies="1"
 		MaxTargets="2">
 		
 		<Heuristic>
@@ -282,19 +279,19 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
-			Priority="10"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
-			Priority="10"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyVeterancyTechStructureHeuristic" 
-			Priority="10"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyAircraftHealTechStructureHeuristic" 
-			Priority="9"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyVehicleHealTechStructureHeuristic" 
-			Priority="9"/>
+			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyShipHealTechStructureHeuristic" 
 			Priority="8"/>
@@ -391,7 +388,6 @@
 	<AIStrategicStateDefinition
 		id="AlliedBomberAircraftStealthDefensiveAttack"
 		MaxRunningCopies="2"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>

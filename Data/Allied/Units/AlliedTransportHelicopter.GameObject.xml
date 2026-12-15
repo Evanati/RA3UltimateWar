@@ -37,7 +37,7 @@
 			xai:joinAction="Replace">Name:AlliedTransportHelicopter</DisplayName>
 			
 		<ObjectResourceInfo>
-			<BuildCost Account="=$ACCOUNT_ORE" Amount="1100"/>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="900"/>
 		</ObjectResourceInfo>
 		
 		<ArmorSet

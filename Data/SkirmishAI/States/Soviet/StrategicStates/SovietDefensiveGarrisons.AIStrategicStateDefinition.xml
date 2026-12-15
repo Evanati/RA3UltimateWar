@@ -4,7 +4,6 @@
 	<AIStrategicStateDefinition
 		id="SovietDefensiveGarrisons"
 		MaxRunningCopies="50"
-		MaxInactiveCopies="1"
 		MaxTargets="3">
 		
 		<Heuristic>

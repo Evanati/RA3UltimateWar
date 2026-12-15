@@ -4,7 +4,6 @@
 	<AIStrategicStateDefinition
 		id="FighterAircraftHighValueAircraftEscort"
 		MaxRunningCopies="2"
-		MaxInactiveCopies="1"
 		MaxTargets="1">
 		
 		<Heuristic>
