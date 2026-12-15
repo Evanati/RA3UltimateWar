@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<LogicCommandSet
+		id="AlliedOutpostUPGCommandSet">
+		<Cmd>Command_UpgradeAlliedOutpostUPGTech2</Cmd>
+		<Cmd>Command_AIUpgradeAlliedOutpostUPGTech2</Cmd>
+	</LogicCommandSet>
+
+	<LogicCommandSet
+		id="AlliedOutpostUPGCommandSetTech2">
+		<Cmd>Command_UpgradeAlliedOutpostUPGTech3</Cmd>
+		<Cmd>Command_AIUpgradeAlliedOutpostUPGTech3</Cmd>
+	</LogicCommandSet>
+</AssetDeclaration>

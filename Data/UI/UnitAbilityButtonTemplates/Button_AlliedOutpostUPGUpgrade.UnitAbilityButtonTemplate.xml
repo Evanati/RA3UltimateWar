@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<UnitAbilityButtonTemplate
+		id="Button_AlliedOutpostUPGUpgradeTech2"
+		LogicCommand="Command_UpgradeAlliedOutpostUPGTech2">
+		<Data>
+			<ObjectUpgrade
+				StateData="ButtonState_AlliedOutpostUPGUpgradeTech2" />
+		</Data>
+	</UnitAbilityButtonTemplate>
+	
+	<UnitAbilityButtonTemplate
+		id="Button_AlliedOutpostUPGUpgradeTech3"
+		LogicCommand="Command_UpgradeAlliedOutpostUPGTech3">
+		<Data>
+			<ObjectUpgrade
+				StateData="ButtonState_AlliedOutpostUPGUpgradeTech3" />
+		</Data>
+	</UnitAbilityButtonTemplate>
+</AssetDeclaration>

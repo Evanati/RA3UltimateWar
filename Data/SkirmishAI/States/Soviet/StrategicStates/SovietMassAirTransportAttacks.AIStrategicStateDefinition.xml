@@ -34,8 +34,8 @@
 			EndIfStateTurnsOff="false"
 			EndBehavior="DISBAND">
 			<TeamTemplate 
-				MinUnits="5" 
-				MaxUnits="15"
+				MinUnits="4" 
+				MaxUnits="14"
 				RegisteredObjectSet="UNITS"
 				IncludeKindOf="CAN_ATTACK" 
 				ExcludeKindOf="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
@@ -45,31 +45,31 @@
 				AllowedLocomotorTypes="LAND AIR"
 				DistanceSortPoint="HOME_BASE"
 				SortByDistance="true"
-				Priority="STANDARD" 
+				Priority="LOW" 
 				ReleaseType="RELEASE_TO_PRIORITY"
 				MicroManager="StandardMicroManager">
 				<CreateUnits 
 					UnitName="SovietAntiInfantryInfantry" 
 					MinUnits="0" 
-					MaxUnits="5" />
+					MaxUnits="3" />
 				<CreateUnits 
 					UnitName="SovietAntiVehicleInfantry" 
 					MinUnits="0" 
-					MaxUnits="8" />
+					MaxUnits="6" />
 				<CreateUnits 
 					UnitName="SovietScoutVehicle" 
 					MinUnits="0" 
-					MaxUnits="2" />
+					MaxUnits="1" />
 				<CreateUnits 
 					UnitName="SovietAntiInfantryVehicle" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
-					UnitName="SovietAntiVehicleVehicleTech1" 
+					UnitName="SovietHeavyWalkerVehicle" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
-					UnitName="SovietAntiVehicleVehicleTech2" 
+					UnitName="SovietAntiVehicleVehicleTech1" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
@@ -121,8 +121,8 @@
 			EndIfStateTurnsOff="false"
 			EndBehavior="DISBAND">
 			<TeamTemplate 
-				MinUnits="5" 
-				MaxUnits="15"
+				MinUnits="4" 
+				MaxUnits="14"
 				RegisteredObjectSet="UNITS"
 				IncludeKindOf="CAN_ATTACK" 
 				ExcludeKindOf="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
@@ -138,25 +138,25 @@
 				<CreateUnits 
 					UnitName="SovietAntiVehicleInfantry" 
 					MinUnits="0" 
-					MaxUnits="7" />
+					MaxUnits="6" />
+				<CreateUnits 
+					UnitName="SovietAntiVehicleInfantryTech3" 
+					MinUnits="0" 
+					MaxUnits="2" />
 				<CreateUnits 
 					UnitName="SovietScoutVehicle" 
 					MinUnits="0" 
-					MaxUnits="3" />
-				<CreateUnits 
-					UnitName="SovietAntiInfantryVehicle" 
-					MinUnits="0" 
-					MaxUnits="1" />
+					MaxUnits="2" />
 				<CreateUnits 
 					UnitName="SovietGrinderVehicle" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
-					UnitName="SovietAntiVehicleVehicleTech1" 
+					UnitName="SovietAntiVehicleVehicleTech2" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
-					UnitName="SovietAntiVehicleVehicleTech2" 
+					UnitName="SovietAntiVehicleVehicleTech3" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
@@ -208,8 +208,8 @@
 			EndIfStateTurnsOff="false"
 			EndBehavior="DISBAND">
 			<TeamTemplate 
-				MinUnits="5" 
-				MaxUnits="15"
+				MinUnits="4" 
+				MaxUnits="14"
 				RegisteredObjectSet="UNITS"
 				IncludeKindOf="CAN_ATTACK" 
 				ExcludeKindOf="AIRCRAFT SHIP VEHICLE IGNORES_SELECT_ALL INFILTRATOR"	
@@ -219,19 +219,23 @@
 				AllowedLocomotorTypes="LAND AIR"
 				DistanceSortPoint="HOME_BASE"
 				SortByDistance="true"
-				Priority="STANDARD" 
+				Priority="HIGH" 
 				ReleaseType="RELEASE_TO_PRIORITY"
 				MicroManager="StandardMicroManager">
 				<CreateUnits 
 					UnitName="SovietAntiVehicleInfantry" 
 					MinUnits="0" 
-					MaxUnits="7" />
+					MaxUnits="6" />
 				<CreateUnits 
 					UnitName="SovietAntiVehicleInfantryTech3" 
 					MinUnits="0" 
 					MaxUnits="3" />
 				<CreateUnits 
-					UnitName="SovietHeavyWalkerVehicle" 
+					UnitName="SovietCommandoTech1" 
+					MinUnits="0" 
+					MaxUnits="1" />
+				<CreateUnits 
+					UnitName="SovietAntiStructureVehicle" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
@@ -239,11 +243,7 @@
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
-					UnitName="SovietAntiVehicleVehicleTech3" 
-					MinUnits="0" 
-					MaxUnits="1" />
-				<CreateUnits 
-					UnitName="SovietStructureVehicle" 
+					UnitName="SAAV4" 
 					MinUnits="0" 
 					MaxUnits="1" />
 				<CreateUnits 
