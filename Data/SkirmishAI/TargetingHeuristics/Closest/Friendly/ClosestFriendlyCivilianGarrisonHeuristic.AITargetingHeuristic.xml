@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<AITargetingHeuristic
+		id="ClosestFriendlyCivilianGarrisonHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="GARRISON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestToEnemyFriendlyCivilianGarrisonHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="GARRISON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="ClosestToEnemy" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCivilianGarrisonUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="GARRISON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestToEnemyFriendlyCivilianGarrisonUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="GARRISON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="ClosestToEnemy" />
+</AssetDeclaration>

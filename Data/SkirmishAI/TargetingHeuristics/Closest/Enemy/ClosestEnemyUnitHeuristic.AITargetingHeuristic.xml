@@ -1,9 +1,299 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-	<!-- AMPHIBIOUS HEURISTICS -->
+	<AITargetingHeuristic
+		id="ClosestEnemyCommandoVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyHighValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyMediumValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyLowValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyMCVExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyNonMCVExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyCommandoInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyStandardInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="ENGINEER COMMANDO"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyEngineerInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="ENGINEER"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
 	
-	<!-- LAND HEURISTICS -->
-	
-	<!-- WATER HEURISTICS -->
+	<AITargetingHeuristic
+		id="ClosestEnemyNonAerialCommandoVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY AIRCRAFT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyNonAerialHighValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="AIRCRAFT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyNonAerialMediumValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="AIRCRAFT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyNonAerialLowValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT AIRCRAFT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyNonAerialMCVExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyNonAerialNonMCVExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyNonAerialCommandoInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyNonAerialStandardInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="ENGINEER COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyNonAerialEngineerInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="ENGINEER"
+		ForbiddenObjectStatus="AIRBORNE_TARGET UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyAerialCommandoVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyAerialHighValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyAerialMediumValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyAerialLowValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyAerialMCVExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyAerialNonMCVExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyAerialCommandoInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyAerialStandardInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="ENGINEER COMMANDO"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyAerialEngineerInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="ENGINEER"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
 </AssetDeclaration>
