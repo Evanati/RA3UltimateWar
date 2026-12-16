@@ -1,0 +1,804 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <AITargetingHeuristic
+		id="SafestToGroundExpansionPointHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+	
+    <AITargetingHeuristic
+		id="SafestToWaterExpansionPointHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+	
+    <AITargetingHeuristic
+		id="SafestToAirExpansionPointHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointClosestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointClosestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointClosestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointClosestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointClosestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointClosestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointClosestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointClosestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointClosestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointNewestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointNewestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointNewestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointNewestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointNewestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointNewestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointNewestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointNewestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointNewestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointOldestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointOldestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointOldestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointOldestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointOldestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointOldestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointOldestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointOldestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointOldestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointSmallestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointSmallestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointSmallestBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointSmallestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointSmallestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointSmallestBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointSmallestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointSmallestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointSmallestBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointLeastAttackedBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointLeastAttackedBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointLeastAttackedBaseHeuristic"
+		HeuristicType="Expansion"
+		Location="Land Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointLeastAttackedBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointLeastAttackedBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointLeastAttackedBaseLandHeuristic"
+		HeuristicType="Expansion"
+		Location="Land"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToGroundExpansionPointLeastAttackedBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterExpansionPointLeastAttackedBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirExpansionPointLeastAttackedBaseWaterHeuristic"
+		HeuristicType="Expansion"
+		Location="Water"
+		MinDistanceFromEnemy="700.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
+			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+</AssetDeclaration>

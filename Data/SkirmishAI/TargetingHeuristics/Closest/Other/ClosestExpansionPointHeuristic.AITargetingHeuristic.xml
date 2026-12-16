@@ -31,13 +31,13 @@
 		Location="Land Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_CLOSEST"/>
+			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -46,13 +46,13 @@
 		Location="Land"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_CLOSEST"/>
+			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -61,13 +61,13 @@
 		Location="Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_CLOSEST"/>
+			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -76,13 +76,13 @@
 		Location="Land Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_NEWEST"/>
+			SortOrder="PREFER_NEWEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -91,13 +91,13 @@
 		Location="Land"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_NEWEST"/>
+			SortOrder="PREFER_NEWEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -106,13 +106,13 @@
 		Location="Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_NEWEST"/>
+			SortOrder="PREFER_NEWEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -121,13 +121,13 @@
 		Location="Land Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_OLDEST"/>
+			SortOrder="PREFER_OLDEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -136,13 +136,13 @@
 		Location="Land"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_OLDEST"/>
+			SortOrder="PREFER_OLDEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -151,13 +151,13 @@
 		Location="Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_OLDEST"/>
+			SortOrder="PREFER_OLDEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -166,13 +166,13 @@
 		Location="Land Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_SMALLEST"/>
+			SortOrder="PREFER_SMALLEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -181,13 +181,13 @@
 		Location="Land"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_SMALLEST"/>
+			SortOrder="PREFER_SMALLEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -196,13 +196,13 @@
 		Location="Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_SMALLEST"/>
+			SortOrder="PREFER_SMALLEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -211,13 +211,13 @@
 		Location="Land Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -226,13 +226,13 @@
 		Location="Land"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -241,13 +241,13 @@
 		Location="Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="Distance" />
+		SortType="Distance">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -280,13 +280,13 @@
 		Location="Land Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_CLOSEST"/>
+			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -295,13 +295,13 @@
 		Location="Land"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_CLOSEST"/>
+			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -310,13 +310,13 @@
 		Location="Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_CLOSEST"/>
+			SortOrder="PREFER_CLOSEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -325,13 +325,13 @@
 		Location="Land Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_NEWEST"/>
+			SortOrder="PREFER_NEWEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -340,13 +340,13 @@
 		Location="Land"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_NEWEST"/>
+			SortOrder="PREFER_NEWEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -355,13 +355,13 @@
 		Location="Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_NEWEST"/>
+			SortOrder="PREFER_NEWEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -370,13 +370,13 @@
 		Location="Land Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_OLDEST"/>
+			SortOrder="PREFER_OLDEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -385,13 +385,13 @@
 		Location="Land"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_OLDEST"/>
+			SortOrder="PREFER_OLDEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -400,13 +400,13 @@
 		Location="Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_OLDEST"/>
+			SortOrder="PREFER_OLDEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -415,13 +415,13 @@
 		Location="Land Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_SMALLEST"/>
+			SortOrder="PREFER_SMALLEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -430,13 +430,13 @@
 		Location="Land"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_SMALLEST"/>
+			SortOrder="PREFER_SMALLEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -445,13 +445,13 @@
 		Location="Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_SMALLEST"/>
+			SortOrder="PREFER_SMALLEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -460,13 +460,13 @@
 		Location="Land Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -475,13 +475,13 @@
 		Location="Land"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -490,12 +490,12 @@
 		Location="Water"
 		MinDistanceFromEnemy="700.0"
 		SearchRange="9999.9"
-		SortType="ClosestToEnemy" />
+		SortType="ClosestToEnemy">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
 			PreferredNotBaseTypes="MAIN_BASE EXPANSION"
 			PreferredBaseTypes="CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED"/>
+			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
 	</AITargetingHeuristic>
 </AssetDeclaration>

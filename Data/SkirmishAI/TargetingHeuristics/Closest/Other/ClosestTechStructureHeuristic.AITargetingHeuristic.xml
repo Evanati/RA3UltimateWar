@@ -7,9 +7,9 @@
 		VitalKindOf="SUPPLY_SOURCE"
 		Relationship="NEUTRAL ENEMIES"
 		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
 		SearchRange="9999.9"
-		SortType="Distance"
-		MinDistanceFromEnemy="500.0" />
+		SortType="Distance" />
 		
 	<AITargetingHeuristic
 		id="ClosestDefenseTechStructureHeuristic"
@@ -18,9 +18,9 @@
 		ForbiddenKindOf="COVER"
 		Relationship="NEUTRAL ENEMIES"
 		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
 		SearchRange="9999.9"
-		SortType="Distance"
-		MinDistanceFromEnemy="500.0" />
+		SortType="Distance" />
 		
 	<AITargetingHeuristic
 		id="ClosestVeterancyTechStructureHeuristic"
@@ -28,9 +28,9 @@
 		VitalKindOf="GRANTS_VETERANCY"
 		Relationship="NEUTRAL ENEMIES"
 		Location="Land Water"
+		MinDistanceFromEnemy="550.0"
 		SearchRange="9999.9"
-		SortType="Distance"
-		MinDistanceFromEnemy="550.0" />
+		SortType="Distance" />
 		
 	<AITargetingHeuristic
 		id="ClosestAircraftHealTechStructureHeuristic"
@@ -38,9 +38,9 @@
 		VitalKindOf="SIEGE_TOWER"
 		Relationship="NEUTRAL ENEMIES"
 		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
 		SearchRange="9999.9"
-		SortType="Distance"
-		MinDistanceFromEnemy="600.0" />
+		SortType="Distance" />
 		
 	<AITargetingHeuristic
 		id="ClosestVehicleHealTechStructureHeuristic"
@@ -48,9 +48,9 @@
 		VitalKindOf="CAVALRY"
 		Relationship="NEUTRAL ENEMIES"
 		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
 		SearchRange="9999.9"
-		SortType="Distance"
-		MinDistanceFromEnemy="600.0" />
+		SortType="Distance" />
 		
 	<AITargetingHeuristic
 		id="ClosestShipHealTechStructureHeuristic"
@@ -58,9 +58,9 @@
 		VitalKindOf="MONSTER"
 		Relationship="NEUTRAL ENEMIES"
 		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
 		SearchRange="9999.9"
-		SortType="Distance"
-		MinDistanceFromEnemy="600.0" />
+		SortType="Distance" />
 		
 	<AITargetingHeuristic
 		id="ClosestInfantryHealTechStructureHeuristic"
@@ -68,9 +68,9 @@
 		VitalKindOf="CASTLE_KEEP"
 		Relationship="NEUTRAL ENEMIES"
 		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
 		SearchRange="9999.9"
-		SortType="Distance"
-		MinDistanceFromEnemy="600.0" />
+		SortType="Distance" />
 		
 	<AITargetingHeuristic
 		id="ClosestRadarTechStructureHeuristic"
@@ -78,9 +78,9 @@
 		VitalKindOf="FS_RADAR"
 		Relationship="NEUTRAL ENEMIES"
 		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
 		SearchRange="9999.9"
-		SortType="Distance"
-		MinDistanceFromEnemy="650.0" />
+		SortType="Distance" />
 		
 	<AITargetingHeuristic
 		id="ClosestPowerTechStructureHeuristic"
@@ -89,9 +89,9 @@
 		ForbiddenKindOf="COVER"
 		Relationship="NEUTRAL ENEMIES"
 		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
 		SearchRange="9999.9"
-		SortType="Distance"
-		MinDistanceFromEnemy="650.0" />
+		SortType="Distance" />
 		
 	<AITargetingHeuristic
 		id="ClosestControlTechStructureHeuristic"
@@ -99,7 +99,7 @@
 		VitalKindOf="CASTLE_CENTER"
 		Relationship="NEUTRAL ENEMIES"
 		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
 		SearchRange="9999.9"
-		SortType="Distance"
-		MinDistanceFromEnemy="650.0" />
+		SortType="Distance" />
 </AssetDeclaration>
