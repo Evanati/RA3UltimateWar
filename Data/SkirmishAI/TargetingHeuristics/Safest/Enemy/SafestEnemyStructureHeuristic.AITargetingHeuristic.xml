@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyConstructionStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyConstructionStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirEnemyConstructionStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyOutpostStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="OUTPOST"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyOutpostStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="OUTPOST"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirEnemyOutpostStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="OUTPOST"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemySuperWeaponStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterEnemySuperWeaponStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirEnemySuperWeaponStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyUltimateDefenseStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyUltimateDefenseStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirEnemyUltimateDefenseStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyTechnologyStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyTechnologyStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirEnemyTechnologyStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyFactoryStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyFactoryStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirEnemyFactoryStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir" />
+	
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyRefineryStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="REFINERY"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyRefineryStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="REFINERY"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirEnemyRefineryStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="REFINERY"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyPowerStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyPowerStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirEnemyPowerStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyBaseDefenseStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyBaseDefenseStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirEnemyBaseDefenseStructureHeuristic"
+		HeuristicType="EnemyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="0"
+		SortType="ThreatToAir" />
+</AssetDeclaration>

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<AITargetingHeuristic
+		id="ClosestFriendlyResourceTechStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyDefenseTechStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyVeterancyTechStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyAircraftHealTechStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyVehicleHealTechStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAVALRY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyShipHealTechStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="MONSTER"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyInfantryHealTechStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyRadarTechStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_RADAR"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyPowerTechStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyControlTechStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyResourceTechStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyDefenseTechStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyVeterancyTechStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyAircraftHealTechStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyVehicleHealTechStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAVALRY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyShipHealTechStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="MONSTER"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyInfantryHealTechStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyRadarTechStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_RADAR"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyPowerTechStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyControlTechStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+</AssetDeclaration>
