@@ -21,58 +21,31 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyCraneLandHeuristic" 
-			Priority="18"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyOutpostLandHeuristic" 
-			Priority="17"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyUltimateDefenseLandHeuristic" 
-			Priority="16"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyBaseDefenseLandHeuristic" 
-			Priority="15"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyTechnologyLandHeuristic" 
-			Priority="14"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlySuperWeaponLandHeuristic" 
-			Priority="13"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyFactoryLandHeuristic" 
-			Priority="12"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestExpansionPointLandHeuristic" 
-			Priority="11"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyCraneWaterHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyOutpostWaterHeuristic" 
+			TargetHeuristic="SafestToGroundFriendlyConstructionStructureHeuristic" 
 			Priority="9"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyUltimateDefenseWaterHeuristic" 
+			TargetHeuristic="SafestToGroundFriendlyOutpostStructureHeuristic" 
 			Priority="8"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyBaseDefenseWaterHeuristic" 
+			TargetHeuristic="SafestToGroundFriendlyUltimateDefenseStructureHeuristic" 
 			Priority="7"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyTechnologyWaterHeuristic" 
+			TargetHeuristic="SafestToGroundFriendlyBaseDefenseStructureHeuristic" 
 			Priority="6"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlySuperWeaponWaterHeuristic" 
+			TargetHeuristic="SafestToGroundFriendlyTechnologyStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyFactoryWaterHeuristic" 
+			TargetHeuristic="SafestToGroundFriendlySuperWeaponStructureHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestExpansionPointWaterHeuristic" 
+			TargetHeuristic="SafestToGroundFriendlyFactoryStructureHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyStructureFallbackHeuristic" 
+			TargetHeuristic="SafestToGroundExpansionPointHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestExpansionPointFallbackHeuristic" 
+			TargetHeuristic="SafestToGroundPointHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="MoveMCVInDangerToAnotherLocationOnLand" 
@@ -124,58 +97,31 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyCraneWaterHeuristic" 
-			Priority="18"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyOutpostWaterHeuristic" 
-			Priority="17"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyUltimateDefenseWaterHeuristic" 
-			Priority="16"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyBaseDefenseWaterHeuristic" 
-			Priority="15"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyTechnologyWaterHeuristic" 
-			Priority="14"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlySuperWeaponWaterHeuristic" 
-			Priority="13"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyFactoryWaterHeuristic" 
-			Priority="12"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestExpansionPointWaterHeuristic" 
-			Priority="11"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyCraneLandHeuristic" 
-			Priority="10"/>
-		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyOutpostLandHeuristic" 
+			TargetHeuristic="SafestToWaterFriendlyConstructionStructureHeuristic" 
 			Priority="9"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyUltimateDefenseLandHeuristic" 
+			TargetHeuristic="SafestToWaterFriendlyOutpostStructureHeuristic" 
 			Priority="8"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyBaseDefenseLandHeuristic" 
+			TargetHeuristic="SafestToWaterFriendlyUltimateDefenseStructureHeuristic" 
 			Priority="7"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyTechnologyLandHeuristic" 
+			TargetHeuristic="SafestToWaterFriendlyBaseDefenseStructureHeuristic" 
 			Priority="6"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlySuperWeaponLandHeuristic" 
+			TargetHeuristic="SafestToWaterFriendlyTechnologyStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyFactoryLandHeuristic" 
+			TargetHeuristic="SafestToWaterFriendlySuperWeaponStructureHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestExpansionPointLandHeuristic" 
+			TargetHeuristic="SafestToWaterFriendlyFactoryStructureHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestFriendlyStructureFallbackHeuristic" 
+			TargetHeuristic="SafestToWaterExpansionPointHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestExpansionPointFallbackHeuristic" 
+			TargetHeuristic="SafestToWaterPointHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="MoveMCVInDangerToAnotherLocationOnWater" 

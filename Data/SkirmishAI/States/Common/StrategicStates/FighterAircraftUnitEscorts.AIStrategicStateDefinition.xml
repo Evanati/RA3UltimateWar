@@ -53,10 +53,10 @@
 		</Heuristic>
 		
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyCommandoBomberAircraftHeuristic"
+			TargetHeuristic="ClosestFriendlyAerialCommandoVehicleHeuristic"
 			Priority="3" />
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyNonCommandoBomberAircraftHeuristic"
+			TargetHeuristic="ClosestFriendlyAerialHighValueVehicleHeuristic"
 			Priority="2" />
 		<TargetHeuristic
 			TargetHeuristic="ClosestFriendlyOccupiedTransportAircraftHeuristic"

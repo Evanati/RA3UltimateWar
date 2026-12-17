@@ -1,0 +1,1560 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- GENERAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundResourceTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundDefenseTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundVeterancyTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundAircraftHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundVehicleHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundShipHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundInfantryHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundRadarTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundPowerTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundControlTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundResourceTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundDefenseTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundVeterancyTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundAircraftHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundVehicleHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundShipHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundInfantryHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundRadarTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundPowerTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundControlTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterResourceTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterDefenseTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterVeterancyTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterAircraftHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterVehicleHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterShipHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterInfantryHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterRadarTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterPowerTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterControlTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterResourceTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterDefenseTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterVeterancyTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterAircraftHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterVehicleHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterShipHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterInfantryHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterRadarTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterPowerTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterControlTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirResourceTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirDefenseTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirVeterancyTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirAircraftHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirVehicleHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirShipHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirInfantryHealTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirRadarTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirPowerTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirControlTechStructureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirResourceTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirDefenseTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirVeterancyTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirAircraftHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirVehicleHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirShipHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirInfantryHealTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirRadarTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirPowerTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirControlTechStructureEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<!-- LAND HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundResourceTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundDefenseTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundVeterancyTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundAircraftHealTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundVehicleHealTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundInfantryHealTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundRadarTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundPowerTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundControlTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundResourceTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundDefenseTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundVeterancyTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundAircraftHealTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundVehicleHealTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundInfantryHealTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundRadarTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundPowerTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundControlTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterResourceTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterDefenseTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterVeterancyTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterAircraftHealTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterVehicleHealTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterInfantryHealTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterRadarTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterPowerTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterControlTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterResourceTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterDefenseTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterVeterancyTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterAircraftHealTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterVehicleHealTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterInfantryHealTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterRadarTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterPowerTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterControlTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirResourceTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirDefenseTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirVeterancyTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirAircraftHealTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirVehicleHealTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirInfantryHealTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirRadarTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirPowerTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirControlTechStructureLandHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="NEUTRAL"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirResourceTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirDefenseTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirVeterancyTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="GRANTS_VETERANCY"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="550.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirAircraftHealTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SIEGE_TOWER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirVehicleHealTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CAVALRY"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirInfantryHealTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_KEEP"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirRadarTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_RADAR"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirPowerTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirControlTechStructureLandEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="CASTLE_CENTER"
+		Relationship="ENEMIES"
+		Location="Land"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<!-- WATER HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundResourceTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundDefenseTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundShipHealTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundPowerTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundResourceTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundDefenseTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundShipHealTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundPowerTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterResourceTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterDefenseTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterShipHealTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterPowerTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterResourceTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterDefenseTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterShipHealTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterPowerTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirResourceTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirDefenseTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirShipHealTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirPowerTechStructureWaterHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="NEUTRAL"
+		Location="Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirResourceTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="SUPPLY_SOURCE"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirDefenseTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="500.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirShipHealTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="MONSTER"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="600.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirPowerTechStructureWaterEnemyCaptureHeuristic"
+		HeuristicType="TechBuilding"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="COVER"
+		Relationship="ENEMIES"
+		Location="Water"
+		MinDistanceFromEnemy="650.0"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+</AssetDeclaration>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- GENERAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="ClosestFriendlyMCVExpansionVehicleHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="MCV"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyOutpostExpansionVehicleHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+	
 	<AITargetingHeuristic
 		id="ClosestFriendlyCommandoVehicleHeuristic"
 		HeuristicType="FriendlyUnit"
@@ -16,6 +38,7 @@
 		id="ClosestFriendlyHighValueVehicleHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
 		Relationship="ALLIES"
 		UnderAttack="false"
 		Location="Land Water"
@@ -26,6 +49,7 @@
 		id="ClosestFriendlyMediumValueVehicleHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
 		Relationship="ALLIES"
 		UnderAttack="false"
 		Location="Land Water"
@@ -36,28 +60,7 @@
 		id="ClosestFriendlyLowValueVehicleHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="VEHICLE"
-		ForbiddenKindOf="T2_UNIT T3_UNIT"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyMCVExpansionVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="MCV"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonMCVExpansionVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="EXPANSION_UNIT"
-		ForbiddenKindOf="MCV"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
 		Relationship="ALLIES"
 		UnderAttack="false"
 		Location="Land Water"
@@ -76,20 +79,10 @@
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyStandardInfantryHeuristic"
+		id="ClosestFriendlyNonCommandoInfantryHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="INFANTRY"
-		ForbiddenKindOf="ENGINEER COMMANDO"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyEngineerInfantryHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="ENGINEER"
+		ForbiddenKindOf="COMMANDO"
 		Relationship="ALLIES"
 		UnderAttack="false"
 		Location="Land Water"
@@ -97,215 +90,26 @@
 		SortType="Distance" />
 	
 	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialCommandoVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="COMMANDO"
-		ForbiddenKindOf="INFANTRY AIRCRAFT"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialHighValueVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="T3_UNIT"
-		ForbiddenKindOf="AIRCRAFT"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialMediumValueVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="T2_UNIT"
-		ForbiddenKindOf="AIRCRAFT"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialLowValueVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="VEHICLE"
-		ForbiddenKindOf="T2_UNIT T3_UNIT AIRCRAFT"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialMCVExpansionVehicleHeuristic"
+		id="ClosestFriendlyMCVExpansionVehicleUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="MCV"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
 		Relationship="ALLIES"
-		UnderAttack="false"
+		UnderAttack="true"
 		Location="Land Water"
 		SearchRange="9999.9"
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialNonMCVExpansionVehicleHeuristic"
+		id="ClosestFriendlyOutpostExpansionVehicleUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="EXPANSION_UNIT"
 		ForbiddenKindOf="MCV"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
 		Relationship="ALLIES"
-		UnderAttack="false"
+		UnderAttack="true"
 		Location="Land Water"
 		SearchRange="9999.9"
 		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialCommandoInfantryHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="COMMANDO"
-		ForbiddenKindOf="VEHICLE"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialStandardInfantryHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="INFANTRY"
-		ForbiddenKindOf="ENGINEER COMMANDO"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialEngineerInfantryHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="ENGINEER"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialCommandoVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="COMMANDO"
-		ForbiddenKindOf="INFANTRY"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialHighValueVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="T3_UNIT"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialMediumValueVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="T2_UNIT"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialLowValueVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="VEHICLE"
-		ForbiddenKindOf="T2_UNIT T3_UNIT"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialMCVExpansionVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="MCV"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialNonMCVExpansionVehicleHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="EXPANSION_UNIT"
-		ForbiddenKindOf="MCV"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialCommandoInfantryHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="COMMANDO"
-		ForbiddenKindOf="VEHICLE"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialStandardInfantryHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="INFANTRY"
-		ForbiddenKindOf="ENGINEER COMMANDO"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialEngineerInfantryHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="ENGINEER"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
+	
 	<AITargetingHeuristic
 		id="ClosestFriendlyCommandoVehicleUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
@@ -321,6 +125,7 @@
 		id="ClosestFriendlyHighValueVehicleUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
 		Relationship="ALLIES"
 		UnderAttack="true"
 		Location="Land Water"
@@ -331,6 +136,7 @@
 		id="ClosestFriendlyMediumValueVehicleUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
 		Relationship="ALLIES"
 		UnderAttack="true"
 		Location="Land Water"
@@ -341,28 +147,7 @@
 		id="ClosestFriendlyLowValueVehicleUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="VEHICLE"
-		ForbiddenKindOf="T2_UNIT T3_UNIT"
-		Relationship="ALLIES"
-		UnderAttack="true"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyMCVExpansionVehicleUnderAttackHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="MCV"
-		Relationship="ALLIES"
-		UnderAttack="true"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonMCVExpansionVehicleUnderAttackHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="EXPANSION_UNIT"
-		ForbiddenKindOf="MCV"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
 		Relationship="ALLIES"
 		UnderAttack="true"
 		Location="Land Water"
@@ -381,126 +166,117 @@
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyStandardInfantryUnderAttackHeuristic"
+		id="ClosestFriendlyNonCommandoInfantryUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="INFANTRY"
-		ForbiddenKindOf="ENGINEER COMMANDO"
-		Relationship="ALLIES"
-		UnderAttack="true"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyEngineerInfantryUnderAttackHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="ENGINEER"
+		ForbiddenKindOf="COMMANDO"
 		Relationship="ALLIES"
 		UnderAttack="true"
 		Location="Land Water"
 		SearchRange="9999.9"
 		SortType="Distance" />
 	
+	<!-- SURFACE HEURISTICS -->
 	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialCommandoVehicleUnderAttackHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="COMMANDO"
-		ForbiddenKindOf="INFANTRY AIRCRAFT"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="true"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialHighValueVehicleUnderAttackHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="T3_UNIT"
-		ForbiddenKindOf="AIRCRAFT"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="true"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialMediumValueVehicleUnderAttackHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="T2_UNIT"
-		ForbiddenKindOf="AIRCRAFT"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="true"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialLowValueVehicleUnderAttackHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="VEHICLE"
-		ForbiddenKindOf="T2_UNIT T3_UNIT AIRCRAFT"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="true"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialMCVExpansionVehicleUnderAttackHeuristic"
+		id="ClosestFriendlyMCVExpansionVehicleSurfaceHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="MCV"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
 		Relationship="ALLIES"
-		UnderAttack="true"
+		UnderAttack="false"
 		Location="Land Water"
 		SearchRange="9999.9"
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialNonMCVExpansionVehicleUnderAttackHeuristic"
+		id="ClosestFriendlyOutpostExpansionVehicleSurfaceHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="EXPANSION_UNIT"
 		ForbiddenKindOf="MCV"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
 		Relationship="ALLIES"
-		UnderAttack="true"
+		UnderAttack="false"
 		Location="Land Water"
 		SearchRange="9999.9"
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialCommandoInfantryUnderAttackHeuristic"
+		id="ClosestFriendlyCommandoVehicleSurfaceHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyHighValueVehicleSurfaceHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyMediumValueVehicleSurfaceHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyLowValueVehicleSurfaceHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoInfantrySurfaceHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="COMMANDO"
 		ForbiddenKindOf="VEHICLE"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
 		Relationship="ALLIES"
-		UnderAttack="true"
+		UnderAttack="false"
 		Location="Land Water"
 		SearchRange="9999.9"
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialStandardInfantryUnderAttackHeuristic"
+		id="ClosestFriendlyNonCommandoInfantrySurfaceHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="INFANTRY"
-		ForbiddenKindOf="ENGINEER COMMANDO"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
 		Relationship="ALLIES"
-		UnderAttack="true"
+		UnderAttack="false"
 		Location="Land Water"
 		SearchRange="9999.9"
 		SortType="Distance" />
-		
+	
 	<AITargetingHeuristic
-		id="ClosestFriendlyNonAerialEngineerInfantryUnderAttackHeuristic"
+		id="ClosestFriendlyMCVExpansionVehicleSurfaceUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
-		VitalKindOf="ENGINEER"
-		ForbiddenObjectStatus="AIRBORNE_TARGET"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
 		Relationship="ALLIES"
 		UnderAttack="true"
 		Location="Land Water"
@@ -508,7 +284,713 @@
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyAerialCommandoVehicleUnderAttackHeuristic"
+		id="ClosestFriendlyOutpostExpansionVehicleSurfaceUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoVehicleSurfaceUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyHighValueVehicleSurfaceUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyMediumValueVehicleSurfaceUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyLowValueVehicleSurfaceUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoInfantrySurfaceUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyNonCommandoInfantrySurfaceUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+	
+	<!-- LAND HEURISTICS -->
+	<AITargetingHeuristic
+		id="ClosestFriendlyMCVExpansionVehicleLandHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyOutpostExpansionVehicleLandHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoVehicleLandHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyHighValueVehicleLandHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyMediumValueVehicleLandHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyLowValueVehicleLandHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoInfantryLandHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyNonCommandoInfantryLandHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+	
+	<AITargetingHeuristic
+		id="ClosestFriendlyMCVExpansionVehicleLandUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyOutpostExpansionVehicleLandUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoVehicleLandUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyHighValueVehicleLandUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyMediumValueVehicleLandUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyLowValueVehicleLandUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoInfantryLandUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyNonCommandoInfantryLandUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		SortType="Distance" />
+	
+	<!-- WATER HEURISTICS -->
+	<AITargetingHeuristic
+		id="ClosestFriendlyMCVExpansionVehicleWaterHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyOutpostExpansionVehicleWaterHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoVehicleWaterHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyHighValueVehicleWaterHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyMediumValueVehicleWaterHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyLowValueVehicleWaterHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoInfantryWaterHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyNonCommandoInfantryWaterHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+	
+	<AITargetingHeuristic
+		id="ClosestFriendlyMCVExpansionVehicleWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyOutpostExpansionVehicleWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoVehicleWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyHighValueVehicleWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyMediumValueVehicleWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyLowValueVehicleWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoInfantryWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyNonCommandoInfantryWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+	
+	<!-- SUBMERGED HEURISTICS -->
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoVehicleSubmergedHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		VitalObjectStatus="SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyHighValueVehicleSubmergedHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyMediumValueVehicleSubmergedHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyLowValueVehicleSubmergedHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyNonCommandoInfantrySubmergedHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		VitalObjectStatus="SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+	
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoVehicleSubmergedUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		VitalObjectStatus="SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyHighValueVehicleSubmergedUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyMediumValueVehicleSubmergedUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyLowValueVehicleSubmergedUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyNonCommandoInfantrySubmergedUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		VitalObjectStatus="SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+	
+	<!-- AERIAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="ClosestFriendlyMCVExpansionVehicleAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyOutpostExpansionVehicleAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoVehicleAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyHighValueVehicleAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyMediumValueVehicleAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyLowValueVehicleAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoInfantryAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyNonCommandoInfantryAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+	
+	<AITargetingHeuristic
+		id="ClosestFriendlyMCVExpansionVehicleAerialUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyOutpostExpansionVehicleAerialUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestFriendlyCommandoVehicleAerialUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="COMMANDO"
 		ForbiddenKindOf="INFANTRY"
@@ -520,9 +1002,10 @@
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyAerialHighValueVehicleUnderAttackHeuristic"
+		id="ClosestFriendlyHighValueVehicleAerialUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
 		VitalObjectStatus="AIRBORNE_TARGET"
 		Relationship="ALLIES"
 		UnderAttack="true"
@@ -531,9 +1014,10 @@
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyAerialMediumValueVehicleUnderAttackHeuristic"
+		id="ClosestFriendlyMediumValueVehicleAerialUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
 		VitalObjectStatus="AIRBORNE_TARGET"
 		Relationship="ALLIES"
 		UnderAttack="true"
@@ -542,10 +1026,10 @@
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyAerialLowValueVehicleUnderAttackHeuristic"
+		id="ClosestFriendlyLowValueVehicleAerialUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="VEHICLE"
-		ForbiddenKindOf="T2_UNIT T3_UNIT"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
 		VitalObjectStatus="AIRBORNE_TARGET"
 		Relationship="ALLIES"
 		UnderAttack="true"
@@ -554,30 +1038,7 @@
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyAerialMCVExpansionVehicleUnderAttackHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="MCV"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="true"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialNonMCVExpansionVehicleUnderAttackHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="EXPANSION_UNIT"
-		ForbiddenKindOf="MCV"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="true"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialCommandoInfantryUnderAttackHeuristic"
+		id="ClosestFriendlyCommandoInfantryAerialUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="COMMANDO"
 		ForbiddenKindOf="VEHICLE"
@@ -589,21 +1050,10 @@
 		SortType="Distance" />
 		
 	<AITargetingHeuristic
-		id="ClosestFriendlyAerialStandardInfantryUnderAttackHeuristic"
+		id="ClosestFriendlyNonCommandoInfantryAerialUnderAttackHeuristic"
 		HeuristicType="FriendlyUnit"
 		VitalKindOf="INFANTRY"
-		ForbiddenKindOf="ENGINEER COMMANDO"
-		VitalObjectStatus="AIRBORNE_TARGET"
-		Relationship="ALLIES"
-		UnderAttack="true"
-		Location="Land Water"
-		SearchRange="9999.9"
-		SortType="Distance" />
-		
-	<AITargetingHeuristic
-		id="ClosestFriendlyAerialEngineerInfantryUnderAttackHeuristic"
-		HeuristicType="FriendlyUnit"
-		VitalKindOf="ENGINEER"
+		ForbiddenKindOf="COMMANDO"
 		VitalObjectStatus="AIRBORNE_TARGET"
 		Relationship="ALLIES"
 		UnderAttack="true"

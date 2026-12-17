@@ -31,7 +31,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestMoneyTechStructureHeuristic" 
+			TargetHeuristic="ClosestResourceTechStructureHeuristic" 
 			Priority="1"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestDefenseTechStructureHeuristic" 
@@ -177,15 +177,12 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestPowerTechStructureHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestRadarTechStructureHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestControlTechStructureHeuristic" 
+			TargetHeuristic="ClosestRadarTechStructureHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestResidualTechStructureHeuristic" 
+			TargetHeuristic="ClosestControlTechStructureHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="JapanCaptureLowPriorityTechWithEngineer" 

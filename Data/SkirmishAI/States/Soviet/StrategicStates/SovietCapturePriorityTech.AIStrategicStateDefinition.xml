@@ -31,7 +31,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestMoneyTechStructureHeuristic" 
+			TargetHeuristic="ClosestResourceTechStructureHeuristic" 
 			Priority="1"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestDefenseTechStructureHeuristic" 
@@ -177,15 +177,12 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestRadarTechStructureHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestControlTechStructureHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestPowerTechStructureHeuristic" 
+			TargetHeuristic="ClosestControlTechStructureHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestResidualTechStructureHeuristic" 
+			TargetHeuristic="ClosestPowerTechStructureHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="SovietCaptureLowPriorityTechWithEngineer" 

@@ -36,7 +36,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyResourceTechStructureHeuristic" 
 			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
@@ -66,43 +66,40 @@
 			TargetHeuristic="ClosestEnemyControlTechStructureHeuristic" 
 			Priority="7"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyResidualTechStructureHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
+			TargetHeuristic="ClosestEnemyRefineryStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
+			TargetHeuristic="ClosestEnemyPowerStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
+			TargetHeuristic="ClosestEnemyConstructionStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
+			TargetHeuristic="ClosestEnemyOutpostStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
+			TargetHeuristic="ClosestEnemySuperWeaponStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
+			TargetHeuristic="ClosestEnemyUltimateDefenseStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
+			TargetHeuristic="ClosestEnemyTechnologyStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
+			TargetHeuristic="ClosestEnemyFactoryStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyMCVExpansionVehicleHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyNonMCVExpansionVehicleHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
+			TargetHeuristic="ClosestEnemyBaseDefenseStructureHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="SovietLightAttackByMassAirTransportOfUnits" 
@@ -207,7 +204,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyResourceTechStructureHeuristic" 
 			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
@@ -237,43 +234,40 @@
 			TargetHeuristic="ClosestEnemyControlTechStructureHeuristic" 
 			Priority="7"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyResidualTechStructureHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
+			TargetHeuristic="ClosestEnemyRefineryStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
+			TargetHeuristic="ClosestEnemyPowerStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
+			TargetHeuristic="ClosestEnemyConstructionStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
+			TargetHeuristic="ClosestEnemyOutpostStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
+			TargetHeuristic="ClosestEnemySuperWeaponStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
+			TargetHeuristic="ClosestEnemyUltimateDefenseStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
+			TargetHeuristic="ClosestEnemyTechnologyStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
+			TargetHeuristic="ClosestEnemyFactoryStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyMCVExpansionVehicleHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyNonMCVExpansionVehicleHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
+			TargetHeuristic="ClosestEnemyBaseDefenseStructureHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="SovietMediumAttackByMassAirTransportOfUnits" 
@@ -375,7 +369,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyResourceTechStructureHeuristic" 
 			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
@@ -405,43 +399,40 @@
 			TargetHeuristic="ClosestEnemyControlTechStructureHeuristic" 
 			Priority="7"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyResidualTechStructureHeuristic" 
-			Priority="6"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
+			TargetHeuristic="ClosestEnemyRefineryStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
+			TargetHeuristic="ClosestEnemyPowerStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
+			TargetHeuristic="ClosestEnemyConstructionStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
+			TargetHeuristic="ClosestEnemyOutpostStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemySuperWeaponHeuristic" 
+			TargetHeuristic="ClosestEnemySuperWeaponStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
+			TargetHeuristic="ClosestEnemyUltimateDefenseStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
+			TargetHeuristic="ClosestEnemyTechnologyStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
+			TargetHeuristic="ClosestEnemyFactoryStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyMCVExpansionVehicleHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyNonMCVExpansionVehicleHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyBaseDefenseHeuristic" 
+			TargetHeuristic="ClosestEnemyBaseDefenseStructureHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="SovietHeavyAttackByMassAirTransportOfUnits" 

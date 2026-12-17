@@ -28,23 +28,41 @@
 		</Heuristic>
 
 		<TargetHeuristic 
-			TargetHeuristic="WaterExpansionHeuristic" 
+			TargetHeuristic="SafestToGroundExpansionPointClosestBaseWaterHeuristic" 
+			Priority="12"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestToGroundPointClosestBaseWaterHeuristic" 
+			Priority="11"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestToGroundExpansionPointLeastAttackedBaseWaterHeuristic" 
+			Priority="10"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestToGroundPointLeastAttackedBaseWaterHeuristic" 
+			Priority="9"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestToGroundExpansionPointOldestBaseWaterHeuristic" 
+			Priority="8"/>
+		<TargetHeuristic 
+			TargetHeuristic="SafestToGroundPointLeastOldestBaseWaterHeuristic" 
+			Priority="7"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestExpansionPointClosestBaseWaterHeuristic" 
 			Priority="6"/>
 		<TargetHeuristic 
-			TargetHeuristic="NearbyWaterPointHeuristic" 
+			TargetHeuristic="ClosestPointClosestBaseWaterHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="MediumDistanceWaterExpansionHeuristic" 
+			TargetHeuristic="ClosestExpansionPointLeastAttackedBaseWaterHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="MediumDistanceWaterPointHeuristic" 
+			TargetHeuristic="ClosestPointLeastAttackedBaseWaterHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
-			TargetHeuristic="DistantWaterExpansionHeuristic" 
+			TargetHeuristic="ClosestExpansionPointOldestBaseWaterHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="DistantWaterPointHeuristic" 
-			Priority="1" />
+			TargetHeuristic="ClosestPointLeastOldestBaseWaterHeuristic" 
+			Priority="1"/>	
 		<Tactic 
 			id="SovietEstablishNavalOutpostExpansionBase" 
 			Tactic="SimpleExpansion"

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- GENERAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="ClosestEnemyEngineerTentHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="VEHICLE STRUCTURE"
+		VitalObjectStatus="GENERIC_TOGGLE_STATE"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<AITargetingHeuristic
+		id="ClosestEnemyOccupiedTransportHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<!-- SURFACE HEURISTICS -->
+	<AITargetingHeuristic
+		id="ClosestEnemyOccupiedTransportSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+		
+	<!-- AERIAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="ClosestEnemyOccupiedTransportAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="AIRBORNE_TARGET CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		SortType="Distance" />
+</AssetDeclaration>

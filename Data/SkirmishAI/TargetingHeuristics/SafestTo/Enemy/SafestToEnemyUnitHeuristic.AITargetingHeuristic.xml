@@ -1,0 +1,1653 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- GENERAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMCVExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyOutpostExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+	
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyHighValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMediumValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyLowValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyNonCommandoInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMCVExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyOutpostExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyHighValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMediumValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyLowValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyNonCommandoInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMCVExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyOutpostExpansionVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyHighValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMediumValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyLowValueVehicleHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyNonCommandoInfantryHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<!-- SURFACE HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMCVExpansionVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyOutpostExpansionVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyHighValueVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMediumValueVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyLowValueVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoInfantrySurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyNonCommandoInfantrySurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMCVExpansionVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyOutpostExpansionVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyHighValueVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMediumValueVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyLowValueVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoInfantrySurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyNonCommandoInfantrySurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMCVExpansionVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyOutpostExpansionVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyHighValueVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMediumValueVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyLowValueVehicleSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoInfantrySurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyNonCommandoInfantrySurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<!-- LAND HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMCVExpansionVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyOutpostExpansionVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyHighValueVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMediumValueVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyLowValueVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoInfantryLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyNonCommandoInfantryLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMCVExpansionVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyOutpostExpansionVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyHighValueVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMediumValueVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyLowValueVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoInfantryLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyNonCommandoInfantryLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMCVExpansionVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyOutpostExpansionVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyHighValueVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMediumValueVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyLowValueVehicleLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoInfantryLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyNonCommandoInfantryLandHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<!-- WATER HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMCVExpansionVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyOutpostExpansionVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyHighValueVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMediumValueVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyLowValueVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoInfantryWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyNonCommandoInfantryWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMCVExpansionVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyOutpostExpansionVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyHighValueVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMediumValueVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyLowValueVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoInfantryWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyNonCommandoInfantryWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMCVExpansionVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyOutpostExpansionVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyHighValueVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMediumValueVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyLowValueVehicleWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoInfantryWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyNonCommandoInfantryWaterHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<!-- SUBMERGED HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyHighValueVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMediumValueVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyLowValueVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyNonCommandoInfantrySubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyHighValueVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMediumValueVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyLowValueVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyNonCommandoInfantrySubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyHighValueVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMediumValueVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyLowValueVehicleSubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyNonCommandoInfantrySubmergedHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		VitalObjectStatus="SUBMERGED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<!-- AERIAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMCVExpansionVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyOutpostExpansionVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyHighValueVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyMediumValueVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyLowValueVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyCommandoInfantryAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyNonCommandoInfantryAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMCVExpansionVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyOutpostExpansionVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyHighValueVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyMediumValueVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyLowValueVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyCommandoInfantryAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyNonCommandoInfantryAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMCVExpansionVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyOutpostExpansionVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="EXPANSION_UNIT"
+		ForbiddenKindOf="MCV"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="INFANTRY"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyHighValueVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T3_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyMediumValueVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="T2_UNIT"
+		ForbiddenKindOf="COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyLowValueVehicleAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="VEHICLE"
+		ForbiddenKindOf="T2_UNIT T3_UNIT COMMANDO EXPANSION_UNIT"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyCommandoInfantryAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="COMMANDO"
+		ForbiddenKindOf="VEHICLE"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyNonCommandoInfantryAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="INFANTRY"
+		ForbiddenKindOf="COMMANDO"
+		VitalObjectStatus="AIRBORNE_TARGET"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+</AssetDeclaration>

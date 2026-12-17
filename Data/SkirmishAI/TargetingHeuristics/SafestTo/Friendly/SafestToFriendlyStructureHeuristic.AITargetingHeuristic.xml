@@ -1,0 +1,2310 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- GENERAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyConstructionYardHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyCraneHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOutpostHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRefineryHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyPowerPlantHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlySuperWeaponHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyUltimateDefenseWeaponHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyTechnologyStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyFactoryHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyBaseDefenseHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRepairTurretHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyConstructionYardUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyCraneUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOutpostUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRefineryUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyPowerPlantUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlySuperWeaponUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyUltimateDefenseWeaponUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyTechnologyStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyFactoryUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyBaseDefenseUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRepairTurretUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyConstructionYardHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyCraneHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOutpostHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRefineryHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyPowerPlantHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlySuperWeaponHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyUltimateDefenseWeaponHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyTechnologyStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyFactoryHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyBaseDefenseHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRepairTurretHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyConstructionYardUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyCraneUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOutpostUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRefineryUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyPowerPlantUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlySuperWeaponUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyUltimateDefenseWeaponUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyTechnologyStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyFactoryUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyBaseDefenseUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRepairTurretUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyConstructionYardHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyCraneHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOutpostHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRefineryHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyPowerPlantHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlySuperWeaponHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyUltimateDefenseWeaponHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyTechnologyStructureHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyFactoryHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyBaseDefenseHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRepairTurretHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyConstructionYardUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyCraneUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOutpostUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRefineryUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyPowerPlantUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlySuperWeaponUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyUltimateDefenseWeaponUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyTechnologyStructureUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyFactoryUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyBaseDefenseUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRepairTurretUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<!-- LAND HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyConstructionYardLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyCraneLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOutpostLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRefineryLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyPowerPlantLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlySuperWeaponLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyUltimateDefenseWeaponLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyTechnologyStructureLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyFactoryLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyBaseDefenseLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRepairTurretLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyConstructionYardLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyCraneLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOutpostLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRefineryLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyPowerPlantLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlySuperWeaponLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyUltimateDefenseWeaponLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyTechnologyStructureLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyFactoryLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyBaseDefenseLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRepairTurretLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyConstructionYardLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyCraneLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOutpostLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRefineryLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyPowerPlantLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlySuperWeaponLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyUltimateDefenseWeaponLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyTechnologyStructureLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyFactoryLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyBaseDefenseLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRepairTurretLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyConstructionYardLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyCraneLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOutpostLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRefineryLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyPowerPlantLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlySuperWeaponLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyUltimateDefenseWeaponLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyTechnologyStructureLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyFactoryLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyBaseDefenseLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRepairTurretLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyConstructionYardLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyCraneLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOutpostLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRefineryLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyPowerPlantLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlySuperWeaponLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyUltimateDefenseWeaponLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyTechnologyStructureLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyFactoryLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyBaseDefenseLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRepairTurretLandHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyConstructionYardLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyCraneLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOutpostLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRefineryLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyPowerPlantLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlySuperWeaponLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyUltimateDefenseWeaponLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyTechnologyStructureLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyFactoryLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyBaseDefenseLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRepairTurretLandUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<!-- WATER HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyConstructionYardWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyCraneWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOutpostWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRefineryWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyPowerPlantWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlySuperWeaponWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyUltimateDefenseWeaponWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyTechnologyStructureWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyFactoryWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyBaseDefenseWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRepairTurretWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyConstructionYardWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyCraneWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOutpostWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRefineryWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyPowerPlantWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlySuperWeaponWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyUltimateDefenseWeaponWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyTechnologyStructureWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyFactoryWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyBaseDefenseWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyRepairTurretWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyConstructionYardWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyCraneWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOutpostWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRefineryWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyPowerPlantWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlySuperWeaponWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyUltimateDefenseWeaponWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyTechnologyStructureWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyFactoryWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyBaseDefenseWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRepairTurretWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyConstructionYardWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyCraneWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOutpostWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRefineryWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyPowerPlantWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlySuperWeaponWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyUltimateDefenseWeaponWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyTechnologyStructureWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyFactoryWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyBaseDefenseWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyRepairTurretWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyConstructionYardWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyCraneWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOutpostWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRefineryWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyPowerPlantWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlySuperWeaponWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyUltimateDefenseWeaponWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyTechnologyStructureWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyFactoryWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyBaseDefenseWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRepairTurretWaterHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyConstructionYardWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CONSTRUCTION_YARD"
+		ForbiddenKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyCraneWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CRANE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOutpostWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRefineryWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REFINERY"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyPowerPlantWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_POWER"
+		ForbiddenKindOf="NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlySuperWeaponWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyUltimateDefenseWeaponWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="REVEAL_TO_ALL"
+		ForbiddenKindOf="SUPER_WEAPON"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyTechnologyStructureWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_TECHNOLOGY"
+		ForbiddenKindOf="FS_FACTORY NEUTRAL_TECH"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyFactoryWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_FACTORY"
+		ForbiddenKindOf="CONSTRUCTION_YARD OUTPOST"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyBaseDefenseWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="FS_BASE_DEFENSE"
+		ForbiddenKindOf="NEUTRAL_TECH REVEAL_TO_ALL CAN_HEAL_ALLIES"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyRepairTurretWaterUnderAttackHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="INFANTRY VEHICLE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+</AssetDeclaration>

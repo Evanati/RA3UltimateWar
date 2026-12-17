@@ -32,7 +32,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestCivilianGarrisonHeuristic" 
+			TargetHeuristic="ClosestCivilianGarrisonNewestBaseHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="SovietGarrisonNearbyCivilianBuildingsForDefense" 
