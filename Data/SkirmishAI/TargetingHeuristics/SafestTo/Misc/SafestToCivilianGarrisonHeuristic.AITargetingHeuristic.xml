@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- GENERAL HEURISTICS -->
 	<AITargetingHeuristic
 		id="SafestToGroundCivilianGarrisonHeuristic"
 		HeuristicType="NeutralGarrison"
@@ -14,30 +15,6 @@
 		SortType="ThreatToGround" />
 	
 	<AITargetingHeuristic
-		id="SafestToWaterCivilianGarrisonHeuristic"
-		HeuristicType="NeutralGarrison"
-		VitalKindOf="GARRISON"
-		VitalObjectStatus="CAN_CONTEST_GARRISON"
-		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="1500.0"
-		SortType="ThreatToWater" />
-	
-	<AITargetingHeuristic
-		id="SafestToAirCivilianGarrisonHeuristic"
-		HeuristicType="NeutralGarrison"
-		VitalKindOf="GARRISON"
-		VitalObjectStatus="CAN_CONTEST_GARRISON"
-		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="2000.0"
-		SortType="ThreatToAir" />
-	
-	<AITargetingHeuristic
 		id="SafestToGroundCivilianGarrisonClosestBaseHeuristic"
 		HeuristicType="NeutralGarrison"
 		VitalKindOf="GARRISON"
@@ -46,46 +23,8 @@
 		Relationship="NEUTRAL"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="1000.0"
 		SortType="ThreatToGround">
-		
-		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
-			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_CLOSEST" />
-	</AITargetingHeuristic>
-	
-	<AITargetingHeuristic
-		id="SafestToWaterCivilianGarrisonClosestBaseHeuristic"
-		HeuristicType="NeutralGarrison"
-		VitalKindOf="GARRISON"
-		VitalObjectStatus="CAN_CONTEST_GARRISON"
-		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="0"
-		SortType="ThreatToWater">
-		
-		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
-			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_CLOSEST" />
-	</AITargetingHeuristic>
-	
-	<AITargetingHeuristic
-		id="SafestToAirCivilianGarrisonClosestBaseHeuristic"
-		HeuristicType="NeutralGarrison"
-		VitalKindOf="GARRISON"
-		VitalObjectStatus="CAN_CONTEST_GARRISON"
-		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="0"
-		SortType="ThreatToAir">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE"
@@ -103,46 +42,8 @@
 		Relationship="NEUTRAL"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="1000.0"
 		SortType="ThreatToGround">
-		
-		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
-			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_NEWEST" />
-	</AITargetingHeuristic>
-	
-	<AITargetingHeuristic
-		id="SafestToWaterCivilianGarrisonNewestBaseHeuristic"
-		HeuristicType="NeutralGarrison"
-		VitalKindOf="GARRISON"
-		VitalObjectStatus="CAN_CONTEST_GARRISON"
-		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="0"
-		SortType="ThreatToWater">
-		
-		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
-			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_NEWEST" />
-	</AITargetingHeuristic>
-	
-	<AITargetingHeuristic
-		id="SafestToAirCivilianGarrisonNewestBaseHeuristic"
-		HeuristicType="NeutralGarrison"
-		VitalKindOf="GARRISON"
-		VitalObjectStatus="CAN_CONTEST_GARRISON"
-		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="0"
-		SortType="ThreatToAir">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE"
@@ -160,46 +61,8 @@
 		Relationship="NEUTRAL"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="1000.0"
 		SortType="ThreatToGround">
-		
-		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
-			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_OLDEST" />
-	</AITargetingHeuristic>
-	
-	<AITargetingHeuristic
-		id="SafestToWaterCivilianGarrisonOldestBaseHeuristic"
-		HeuristicType="NeutralGarrison"
-		VitalKindOf="GARRISON"
-		VitalObjectStatus="CAN_CONTEST_GARRISON"
-		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="0"
-		SortType="ThreatToWater">
-		
-		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
-			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_OLDEST" />
-	</AITargetingHeuristic>
-	
-	<AITargetingHeuristic
-		id="SafestToAirCivilianGarrisonOldestBaseHeuristic"
-		HeuristicType="NeutralGarrison"
-		VitalKindOf="GARRISON"
-		VitalObjectStatus="CAN_CONTEST_GARRISON"
-		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="0"
-		SortType="ThreatToAir">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE"
@@ -217,46 +80,8 @@
 		Relationship="NEUTRAL"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="1000.0"
 		SortType="ThreatToGround">
-		
-		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
-			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_SMALLEST" />
-	</AITargetingHeuristic>
-	
-	<AITargetingHeuristic
-		id="SafestToWaterCivilianGarrisonSmallestBaseHeuristic"
-		HeuristicType="NeutralGarrison"
-		VitalKindOf="GARRISON"
-		VitalObjectStatus="CAN_CONTEST_GARRISON"
-		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="0"
-		SortType="ThreatToWater">
-		
-		<BaseSelection
-			ExcludedBaseTypes="ENEMIES_IN_BASE"
-			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
-			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
-			SortOrder="PREFER_SMALLEST" />
-	</AITargetingHeuristic>
-	
-	<AITargetingHeuristic
-		id="SafestToAirCivilianGarrisonSmallestBaseHeuristic"
-		HeuristicType="NeutralGarrison"
-		VitalKindOf="GARRISON"
-		VitalObjectStatus="CAN_CONTEST_GARRISON"
-		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
-		Relationship="NEUTRAL"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="0"
-		SortType="ThreatToAir">
 		
 		<BaseSelection
 			ExcludedBaseTypes="ENEMIES_IN_BASE"
@@ -274,7 +99,7 @@
 		Relationship="NEUTRAL"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="1000.0"
 		SortType="ThreatToGround">
 		
 		<BaseSelection
@@ -282,6 +107,94 @@
 			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
 			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterCivilianGarrisonHeuristic"
+		HeuristicType="NeutralGarrison"
+		VitalKindOf="GARRISON"
+		VitalObjectStatus="CAN_CONTEST_GARRISON"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+	
+	<AITargetingHeuristic
+		id="SafestToWaterCivilianGarrisonClosestBaseHeuristic"
+		HeuristicType="NeutralGarrison"
+		VitalKindOf="GARRISON"
+		VitalObjectStatus="CAN_CONTEST_GARRISON"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterCivilianGarrisonNewestBaseHeuristic"
+		HeuristicType="NeutralGarrison"
+		VitalKindOf="GARRISON"
+		VitalObjectStatus="CAN_CONTEST_GARRISON"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterCivilianGarrisonOldestBaseHeuristic"
+		HeuristicType="NeutralGarrison"
+		VitalKindOf="GARRISON"
+		VitalObjectStatus="CAN_CONTEST_GARRISON"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToWaterCivilianGarrisonSmallestBaseHeuristic"
+		HeuristicType="NeutralGarrison"
+		VitalKindOf="GARRISON"
+		VitalObjectStatus="CAN_CONTEST_GARRISON"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -293,7 +206,7 @@
 		Relationship="NEUTRAL"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="1500.0"
 		SortType="ThreatToWater">
 		
 		<BaseSelection
@@ -301,6 +214,94 @@
 			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
 			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
 			SortOrder="PREFER_LEAST_RECENTLY_ATTACKED" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirCivilianGarrisonHeuristic"
+		HeuristicType="NeutralGarrison"
+		VitalKindOf="GARRISON"
+		VitalObjectStatus="CAN_CONTEST_GARRISON"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+	
+	<AITargetingHeuristic
+		id="SafestToAirCivilianGarrisonClosestBaseHeuristic"
+		HeuristicType="NeutralGarrison"
+		VitalKindOf="GARRISON"
+		VitalObjectStatus="CAN_CONTEST_GARRISON"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_CLOSEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirCivilianGarrisonNewestBaseHeuristic"
+		HeuristicType="NeutralGarrison"
+		VitalKindOf="GARRISON"
+		VitalObjectStatus="CAN_CONTEST_GARRISON"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_NEWEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirCivilianGarrisonOldestBaseHeuristic"
+		HeuristicType="NeutralGarrison"
+		VitalKindOf="GARRISON"
+		VitalObjectStatus="CAN_CONTEST_GARRISON"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_OLDEST" />
+	</AITargetingHeuristic>
+	
+	<AITargetingHeuristic
+		id="SafestToAirCivilianGarrisonSmallestBaseHeuristic"
+		HeuristicType="NeutralGarrison"
+		VitalKindOf="GARRISON"
+		VitalObjectStatus="CAN_CONTEST_GARRISON"
+		ForbiddenObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="NEUTRAL"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir">
+		
+		<BaseSelection
+			ExcludedBaseTypes="ENEMIES_IN_BASE"
+			PreferredNotBaseTypes="MAIN_BASE UNDER_ATTACK"
+			PreferredBaseTypes="EXPANSION CAPTURED NO_BUILD_RADIUS"
+			SortOrder="PREFER_SMALLEST" />
 	</AITargetingHeuristic>
 	
 	<AITargetingHeuristic
@@ -312,7 +313,7 @@
 		Relationship="NEUTRAL"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="2000.0"
 		SortType="ThreatToAir">
 		
 		<BaseSelection

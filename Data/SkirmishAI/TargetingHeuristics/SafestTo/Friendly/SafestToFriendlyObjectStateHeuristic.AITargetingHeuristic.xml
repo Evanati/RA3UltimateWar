@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- GENERAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyEngineerTentHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="VEHICLE STRUCTURE"
+		VitalObjectStatus="GENERIC_TOGGLE_STATE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOccupiedTransportHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyEngineerTentUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="VEHICLE STRUCTURE"
+		VitalObjectStatus="GENERIC_TOGGLE_STATE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOccupiedTransportUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyEngineerTentHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="VEHICLE STRUCTURE"
+		VitalObjectStatus="GENERIC_TOGGLE_STATE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOccupiedTransportHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyEngineerTentUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="VEHICLE STRUCTURE"
+		VitalObjectStatus="GENERIC_TOGGLE_STATE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOccupiedTransportUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyEngineerTentHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="VEHICLE STRUCTURE"
+		VitalObjectStatus="GENERIC_TOGGLE_STATE"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOccupiedTransportHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyEngineerTentUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="VEHICLE STRUCTURE"
+		VitalObjectStatus="GENERIC_TOGGLE_STATE"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOccupiedTransportUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<!-- SURFACE HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOccupiedTransportSurfaceHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOccupiedTransportSurfaceUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOccupiedTransportSurfaceHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOccupiedTransportSurfaceUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOccupiedTransportSurfaceHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOccupiedTransportSurfaceUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<!-- AERIAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOccupiedTransportAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="AIRBORNE_TARGET CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundFriendlyOccupiedTransportAerialUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="AIRBORNE_TARGET CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOccupiedTransportAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="AIRBORNE_TARGET CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyOccupiedTransportAerialUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="AIRBORNE_TARGET CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOccupiedTransportAerialHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="AIRBORNE_TARGET CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyOccupiedTransportAerialUnderAttackHeuristic"
+		HeuristicType="FriendlyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="AIRBORNE_TARGET CONTAINER_OCCUPIED"
+		Relationship="ALLIES"
+		UnderAttack="true"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+</AssetDeclaration>

@@ -62,27 +62,37 @@
 		<Include type="all" source="DATA:SkirmishAI/States/Soviet/StrategicStates/SovietNavalOutpostExpansionBase.AIStrategicStateDefinition.xml"/>
 			
 		<!-- Targeting heuristics -->
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Enemy/ClosestEnemyGarrisonHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Enemy/ClosestEnemyCivilianGarrisonHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Enemy/ClosestEnemyObjectStateHeuristic.AITargetingHeuristic.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Enemy/ClosestEnemyStructureHeuristic.AITargetingHeuristic.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Enemy/ClosestEnemyTechStructureHeuristic.AITargetingHeuristic.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Enemy/ClosestEnemyUnitHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Friendly/ClosestFriendlyGarrisonHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Friendly/ClosestFriendlyCivilianGarrisonHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Friendly/ClosestFriendlyObjectStateHeuristic.AITargetingHeuristic.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Friendly/ClosestFriendlyStructureHeuristic.AITargetingHeuristic.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Friendly/ClosestFriendlyTechStructureHeuristic.AITargetingHeuristic.xml"/>
 		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Friendly/ClosestFriendlyUnitHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Other/ClosestExpansionPointHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Other/ClosestGarrisonHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Other/ClosestTechStructureHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Enemy/SafestEnemyGarrisonHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Enemy/SafestEnemyStructureHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Enemy/SafestEnemyTechStructureHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Enemy/SafestEnemyUnitHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Friendly/SafestFriendlyGarrisonHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Friendly/SafestFriendlyStructureHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Friendly/SafestFriendlyTechStructureHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Friendly/SafestFriendlyUnitHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Other/SafestExpansionPointHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Other/SafestGarrisonHeuristic.AITargetingHeuristic.xml"/>
-		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Safest/Other/SafestTechStructureHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Misc/ClosestCivilianGarrisonHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Misc/ClosestExpansionPointHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Misc/ClosestPointHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/Closest/Misc/ClosestTechStructureHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/ClosestTo/Misc/ClosestToCivilianGarrisonHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/ClosestTo/Misc/ClosestToExpansionPointHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/ClosestTo/Misc/ClosestToPointHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/ClosestTo/Misc/ClosestToTechStructureHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Enemy/SafestToEnemyCivilianGarrisonHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Enemy/SafestToEnemyObjectStateHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Enemy/SafestToEnemyStructureHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Enemy/SafestToEnemyTechStructureHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Enemy/SafestToEnemyUnitHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Friendly/SafestToFriendlyCivilianGarrisonHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Friendly/SafestToFriendlyObjectStateHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Friendly/SafestToFriendlyStructureHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Friendly/SafestToFriendlyTechStructureHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Friendly/SafestToFriendlyUnitHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Misc/SafestToCivilianGarrisonHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Misc/SafestToExpansionPointHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Misc/SafestToPointHeuristic.AITargetingHeuristic.xml"/>
+		<Include type="all" source="DATA:SkirmishAI/TargetingHeuristics/SafestTo/Misc/SafestToTechStructureHeuristic.AITargetingHeuristic.xml"/>
     </Includes>
 </AssetDeclaration>

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- GENERAL HEURISTICS -->
 	<AITargetingHeuristic
 		id="SafestToGroundFriendlyCivilianGarrisonHeuristic"
 		HeuristicType="FriendlyStructure"
@@ -9,31 +10,9 @@
 		UnderAttack="false"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="1000.0"
 		SortType="ThreatToGround" />
-	
-	<AITargetingHeuristic
-		id="SafestToWaterFriendlyCivilianGarrisonHeuristic"
-		HeuristicType="FriendlyStructure"
-		VitalKindOf="GARRISON"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="0"
-		SortType="ThreatToWater" />
-	
-	<AITargetingHeuristic
-		id="SafestToAirFriendlyCivilianGarrisonHeuristic"
-		HeuristicType="FriendlyStructure"
-		VitalKindOf="GARRISON"
-		Relationship="ALLIES"
-		UnderAttack="false"
-		Location="Land Water"
-		SearchRange="9999.9"
-		ThreatFinderRange="0"
-		SortType="ThreatToAir" />
-	
+		
 	<AITargetingHeuristic
 		id="SafestToGroundFriendlyCivilianGarrisonUnderAttackHeuristic"
 		HeuristicType="FriendlyStructure"
@@ -42,9 +21,20 @@
 		UnderAttack="true"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="1000.0"
 		SortType="ThreatToGround" />
-	
+		
+	<AITargetingHeuristic
+		id="SafestToWaterFriendlyCivilianGarrisonHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="GARRISON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
 	<AITargetingHeuristic
 		id="SafestToWaterFriendlyCivilianGarrisonUnderAttackHeuristic"
 		HeuristicType="FriendlyStructure"
@@ -53,9 +43,20 @@
 		UnderAttack="true"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="1500.0"
 		SortType="ThreatToWater" />
-	
+		
+	<AITargetingHeuristic
+		id="SafestToAirFriendlyCivilianGarrisonHeuristic"
+		HeuristicType="FriendlyStructure"
+		VitalKindOf="GARRISON"
+		Relationship="ALLIES"
+		UnderAttack="false"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
 	<AITargetingHeuristic
 		id="SafestToAirFriendlyCivilianGarrisonUnderAttackHeuristic"
 		HeuristicType="FriendlyStructure"
@@ -64,6 +65,6 @@
 		UnderAttack="true"
 		Location="Land Water"
 		SearchRange="9999.9"
-		ThreatFinderRange="0"
+		ThreatFinderRange="2000.0"
 		SortType="ThreatToAir" />
 </AssetDeclaration>

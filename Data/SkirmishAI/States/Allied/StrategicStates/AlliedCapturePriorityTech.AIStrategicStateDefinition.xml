@@ -31,7 +31,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestMoneyTechStructureHeuristic" 
+			TargetHeuristic="ClosestResourceTechStructureHeuristic" 
 			Priority="1"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestDefenseTechStructureHeuristic" 
@@ -163,7 +163,7 @@
 				<ObjectFilter
 					Rule="ANY"
 					Relationship="NEUTRAL ENEMIES"
-					Include="FS_RADAR FS_POWER CASTLE_CENTER NEUTRAL_TECH">
+					Include="FS_RADAR FS_POWER CASTLE_CENTER">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
 			<PathToTargetHeuristic 
@@ -177,15 +177,12 @@
 		
 		<TargetHeuristic 
 			TargetHeuristic="ClosestControlTechStructureHeuristic" 
-			Priority="4"/>
-		<TargetHeuristic 
-			TargetHeuristic="ClosestPowerTechStructureHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestRadarTechStructureHeuristic" 
+			TargetHeuristic="ClosestPowerTechStructureHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestResidualTechStructureHeuristic" 
+			TargetHeuristic="ClosestRadarTechStructureHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="AlliedCaptureLowPriorityTechWithEngineer" 

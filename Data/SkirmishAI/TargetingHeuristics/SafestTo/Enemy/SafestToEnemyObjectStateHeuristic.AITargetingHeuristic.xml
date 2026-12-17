@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- GENERAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyEngineerTentHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="VEHICLE STRUCTURE"
+		VitalObjectStatus="GENERIC_TOGGLE_STATE"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyOccupiedTransportHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyEngineerTentHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="VEHICLE STRUCTURE"
+		VitalObjectStatus="GENERIC_TOGGLE_STATE"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyOccupiedTransportHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyEngineerTentHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="CAN_HEAL_ALLIES"
+		ForbiddenKindOf="VEHICLE STRUCTURE"
+		VitalObjectStatus="GENERIC_TOGGLE_STATE"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyOccupiedTransportHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<!-- SURFACE HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyOccupiedTransportSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyOccupiedTransportSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyOccupiedTransportSurfaceHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="AIRBORNE_TARGET SUBMERGED UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+		
+	<!-- AERIAL HEURISTICS -->
+	<AITargetingHeuristic
+		id="SafestToGroundEnemyOccupiedTransportAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="AIRBORNE_TARGET CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1000.0"
+		SortType="ThreatToGround" />
+		
+	<AITargetingHeuristic
+		id="SafestToWaterEnemyOccupiedTransportAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="AIRBORNE_TARGET CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="1500.0"
+		SortType="ThreatToWater" />
+		
+	<AITargetingHeuristic
+		id="SafestToAirEnemyOccupiedTransportAerialHeuristic"
+		HeuristicType="EnemyUnit"
+		VitalKindOf="TRANSPORT"
+		VitalObjectStatus="AIRBORNE_TARGET CONTAINER_OCCUPIED"
+		ForbiddenObjectStatus="UNATTACKABLE UNDER_IRON_CURTAIN"
+		Relationship="ENEMIES"
+		Location="Land Water"
+		SearchRange="9999.9"
+		ThreatFinderRange="2000.0"
+		SortType="ThreatToAir" />
+</AssetDeclaration>

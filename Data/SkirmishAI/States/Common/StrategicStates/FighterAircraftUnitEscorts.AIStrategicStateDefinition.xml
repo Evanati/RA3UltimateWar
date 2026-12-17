@@ -53,13 +53,22 @@
 		</Heuristic>
 		
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyCommandoBomberAircraftHeuristic"
+			TargetHeuristic="ClosestFriendlyCommandoVehicleAerialUnderAttackHeuristic"
+			Priority="6" />
+		<TargetHeuristic
+			TargetHeuristic="ClosestFriendlyCommandoVehicleAerialHeuristic"
+			Priority="5" />
+		<TargetHeuristic
+			TargetHeuristic="ClosestFriendlyHighValueVehicleAerialUnderAttackHeuristic"
+			Priority="4" />
+		<TargetHeuristic
+			TargetHeuristic="ClosestFriendlyHighValueVehicleAerialHeuristic"
 			Priority="3" />
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyNonCommandoBomberAircraftHeuristic"
+			TargetHeuristic="ClosestFriendlyOccupiedTransportAerialUnderAttackHeuristic"
 			Priority="2" />
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyOccupiedTransportAircraftHeuristic"
+			TargetHeuristic="ClosestFriendlyOccupiedTransportAerialHeuristic"
 			Priority="1" />
 		<Tactic
 			id="EscortHighValueAircraftWithFighterAircrafts"

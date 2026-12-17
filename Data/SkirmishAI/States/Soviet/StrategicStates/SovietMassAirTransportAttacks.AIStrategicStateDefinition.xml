@@ -36,7 +36,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyResourceTechStructureHeuristic" 
 			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
@@ -66,16 +66,16 @@
 			TargetHeuristic="ClosestEnemyControlTechStructureHeuristic" 
 			Priority="7"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyResidualTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
 			Priority="6"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
-			Priority="5"/>
-		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
-			Priority="5"/>
+			Priority="6"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyCraneHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
@@ -87,16 +87,16 @@
 			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
+			TargetHeuristic="ClosestEnemyTechnologyStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyMCVExpansionVehicleHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyOutpostExpansionVehicleHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
@@ -207,7 +207,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyResourceTechStructureHeuristic" 
 			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
@@ -237,16 +237,16 @@
 			TargetHeuristic="ClosestEnemyControlTechStructureHeuristic" 
 			Priority="7"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyResidualTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
 			Priority="6"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
-			Priority="5"/>
-		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
-			Priority="5"/>
+			Priority="6"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyCraneHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
@@ -258,16 +258,16 @@
 			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
+			TargetHeuristic="ClosestEnemyTechnologyStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyMCVExpansionVehicleHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyOutpostExpansionVehicleHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
@@ -375,7 +375,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMoneyTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyResourceTechStructureHeuristic" 
 			Priority="8"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyDefenseTechStructureHeuristic" 
@@ -405,16 +405,16 @@
 			TargetHeuristic="ClosestEnemyControlTechStructureHeuristic" 
 			Priority="7"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyResidualTechStructureHeuristic" 
+			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
 			Priority="6"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyRefineryHeuristic" 
-			Priority="5"/>
-		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyPowerPlantHeuristic" 
-			Priority="5"/>
+			Priority="6"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyConstructionYardHeuristic" 
+			Priority="5"/>
+		<TargetHeuristic 
+			TargetHeuristic="ClosestEnemyCraneHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyOutpostHeuristic" 
@@ -426,16 +426,16 @@
 			TargetHeuristic="ClosestEnemyUltimateDefenseWeaponHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyTechnologyHeuristic" 
+			TargetHeuristic="ClosestEnemyTechnologyStructureHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyFactoryHeuristic" 
 			Priority="5"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyMCVExpansionVehicleHeuristic" 
 			Priority="4"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestEnemyNonMCVExpansionUnitHeuristic" 
+			TargetHeuristic="ClosestEnemyOutpostExpansionVehicleHeuristic" 
 			Priority="3"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestEnemyCivilianGarrisonHeuristic" 
