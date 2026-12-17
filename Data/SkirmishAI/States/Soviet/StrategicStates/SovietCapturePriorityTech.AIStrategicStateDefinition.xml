@@ -18,7 +18,7 @@
 				<ObjectFilter
 					Rule="ANY"
 					Relationship="NEUTRAL ENEMIES"
-					Include="SUPPLY_SOURCE">
+					Include="SUPPLY_SOURCE FS_BASE_DEFENSE">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
 			<PathToTargetHeuristic 
@@ -86,7 +86,7 @@
 				<ObjectFilter
 					Rule="ANY"
 					Relationship="NEUTRAL ENEMIES"
-					Include="FS_BASE_DEFENSE GRANTS_VETERANCY SIEGE_TOWER CAVALRY MONSTER CASTLE_KEEP">
+					Include="GRANTS_VETERANCY SIEGE_TOWER CAVALRY MONSTER CASTLE_KEEP">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
 			<PathToTargetHeuristic 
@@ -163,7 +163,7 @@
 				<ObjectFilter
 					Rule="ANY"
 					Relationship="NEUTRAL ENEMIES"
-					Include="FS_RADAR FS_POWER CASTLE_CENTER NEUTRAL_TECH">
+					Include="FS_RADAR FS_POWER CASTLE_CENTER">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
 			<PathToTargetHeuristic 

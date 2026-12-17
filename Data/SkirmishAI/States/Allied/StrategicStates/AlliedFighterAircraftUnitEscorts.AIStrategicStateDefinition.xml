@@ -61,13 +61,22 @@
 		</Heuristic>
 		
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyAerialCommandoVehicleHeuristic"
+			TargetHeuristic="ClosestFriendlyCommandoVehicleAerialUnderAttackHeuristic"
+			Priority="6" />
+		<TargetHeuristic
+			TargetHeuristic="ClosestFriendlyCommandoVehicleAerialHeuristic"
+			Priority="5" />
+		<TargetHeuristic
+			TargetHeuristic="ClosestFriendlyHighValueVehicleAerialUnderAttackHeuristic"
+			Priority="4" />
+		<TargetHeuristic
+			TargetHeuristic="ClosestFriendlyHighValueVehicleAerialHeuristic"
 			Priority="3" />
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyAerialHighValueVehicleHeuristic"
+			TargetHeuristic="ClosestFriendlyOccupiedTransportAerialUnderAttackHeuristic"
 			Priority="2" />
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyOccupiedTransportAircraftHeuristic"
+			TargetHeuristic="ClosestFriendlyOccupiedTransportAerialHeuristic"
 			Priority="1" />
 		<Tactic
 			id="AlliedEscortHighValueAircraftWithFighterAircrafts"
@@ -162,13 +171,22 @@
 		</Heuristic>
 		
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyAerialCommandoVehicleHeuristic"
+			TargetHeuristic="ClosestFriendlyCommandoVehicleAerialUnderAttackHeuristic"
+			Priority="6" />
+		<TargetHeuristic
+			TargetHeuristic="ClosestFriendlyCommandoVehicleAerialHeuristic"
+			Priority="5" />
+		<TargetHeuristic
+			TargetHeuristic="ClosestFriendlyHighValueVehicleAerialUnderAttackHeuristic"
+			Priority="4" />
+		<TargetHeuristic
+			TargetHeuristic="ClosestFriendlyHighValueVehicleAerialHeuristic"
 			Priority="3" />
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyAerialHighValueVehicleHeuristic"
+			TargetHeuristic="ClosestFriendlyOccupiedTransportAerialUnderAttackHeuristic"
 			Priority="2" />
 		<TargetHeuristic
-			TargetHeuristic="ClosestFriendlyOccupiedTransportAircraftHeuristic"
+			TargetHeuristic="ClosestFriendlyOccupiedTransportAerialHeuristic"
 			Priority="1" />
 		<Tactic
 			id="AlliedEscortHighValueAircraftWithStealthFighterAircrafts"

@@ -36,7 +36,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestFriendlyRepairTurretStructureLandHeuristic" 
+			TargetHeuristic="ClosestFriendlyRepairTurretLandHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="RepairVehiclesByFriendlyAlliedRepairTurretsOnLand" 
@@ -115,7 +115,7 @@
 		</Heuristic>
 		
 		<TargetHeuristic 
-			TargetHeuristic="ClosestFriendlyRepairTurretStructureWaterHeuristic" 
+			TargetHeuristic="ClosestFriendlyRepairTurretWaterHeuristic" 
 			Priority="1"/>
 		<Tactic 
 			id="RepairVehiclesByFriendlyAlliedRepairTurretsOnWater" 

@@ -163,7 +163,7 @@
 				<ObjectFilter
 					Rule="ANY"
 					Relationship="NEUTRAL ENEMIES"
-					Include="FS_RADAR FS_POWER CASTLE_CENTER NEUTRAL_TECH">
+					Include="FS_RADAR FS_POWER CASTLE_CENTER">
 				</ObjectFilter>
 			</ObjectOfTypeExistsHeuristic>
 			<PathToTargetHeuristic 

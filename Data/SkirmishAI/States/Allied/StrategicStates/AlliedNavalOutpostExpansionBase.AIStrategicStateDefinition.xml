@@ -44,7 +44,7 @@
 			TargetHeuristic="SafestToGroundExpansionPointOldestBaseWaterHeuristic" 
 			Priority="8"/>
 		<TargetHeuristic 
-			TargetHeuristic="SafestToGroundPointLeastOldestBaseWaterHeuristic" 
+			TargetHeuristic="SafestToGroundPointOldestBaseWaterHeuristic" 
 			Priority="7"/>
 		<TargetHeuristic 
 			TargetHeuristic="ClosestExpansionPointClosestBaseWaterHeuristic" 
@@ -62,8 +62,8 @@
 			TargetHeuristic="ClosestExpansionPointOldestBaseWaterHeuristic" 
 			Priority="2"/>
 		<TargetHeuristic 
-			TargetHeuristic="ClosestPointLeastOldestBaseWaterHeuristic" 
-			Priority="1"/>				
+			TargetHeuristic="ClosestPointOldestBaseWaterHeuristic" 
+			Priority="1"/>			
 		<Tactic 
 			id="AlliedEstablishNavalOutpostExpansionBase" 
 			Tactic="SimpleExpansion"
